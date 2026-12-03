@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.621
+Idea. Think of a menu. You find the dish, then read across to its price. VLOOKUP does this. It searches the first column of a table for a key, and returns a value from another column.
+
+00:00:13.200 --> 00:00:24.526
+A function is a ready made formula. SUM adds a range. AVERAGE gives the mean. COUNTIF counts cells that match a condition. IF picks one of two answers.
+
+00:00:25.100 --> 00:00:39.807
+Use cell references, not typed numbers, so answers update. A dollar sign locks a reference, which is called absolute. Without it, the reference slides when you copy the formula down. That copying is called replication.
+
+00:00:40.400 --> 00:00:46.115
+In Paper two, you build formulae for one row, replicate them, then add totals below.
+
+00:00:47.250 --> 00:00:59.011
+Method. Step one: find the lookup table. Step two: write the VLOOKUP with four parts: the key cell, the locked table range, the column number, and FALSE for an exact match.
+
+00:00:59.600 --> 00:01:10.629
+Step three: build calculations from cell references, with brackets. Put the IF test first, then both outcomes. Step four: replicate down to the last row.
+
+00:01:11.200 --> 00:01:17.373
+Step five: enter the totals over the full range. Step six: check the values and resave.
+
+00:01:18.500 --> 00:01:31.500
+Worked example. Here is a real task from June twenty twenty four. Maria hires out cars. You build formulae for client A B one one, replicate them, then add totals. Fifteen marks.
+
+00:01:32.050 --> 00:01:41.116
+The rates are on the INFORMATION worksheet. The car type is the key. Cost per day is column two, and insurance cost is column three.
+
+00:01:41.700 --> 00:01:53.332
+In D four, type equals VLOOKUP, open bracket, C four, comma, the INFORMATION table A two to C five with dollar signs, comma, two, comma, FALSE, close bracket.
+
+00:01:53.900 --> 00:01:59.129
+In F four, do the same, but use column three. This gives the insurance cost.
+
+00:01:59.700 --> 00:02:13.363
+Cost of hire is cost per day times days, plus insurance. In G four, type the multiplication in brackets, then add F four. Two hundred and fifty times seven, plus fifty, is eighteen hundred.
+
+00:02:13.950 --> 00:02:28.008
+Now one IF for the total cost. If G four is more than fifteen hundred, take off the discount held in INFORMATION B eight. Otherwise keep G four. Eighteen hundred less ninety is seventeen hundred and ten.
+
+00:02:28.600 --> 00:02:38.060
+A tempting wrong route is to type the rate, five per cent, into the formula. Reject it. The rate is stored in a cell, so use that cell, locked.
+
+00:02:38.650 --> 00:02:43.535
+Select D four to H four, and drag the fill handle down to row forty one.
+
+00:02:44.100 --> 00:03:00.703
+Last, the totals. SUM adds H four to H forty one. COUNTIF counts Large SUV in column C. AVERAGE of column D gives the average per day. This explanation is by olevels dot com, not an official mark scheme.
+
+00:03:01.850 --> 00:03:13.048
+Common mistake. The most common mistake is forgetting the dollar signs on the lookup table. When you replicate, the table slides down, and later rows return wrong answers.
+
+00:03:14.150 --> 00:03:26.111
+Your turn. Now you try. This is from November twenty twenty three. Clara runs fitness classes. Write the lookups and the IF. Write your answer, then choose Continue to Answer.
+
+00:03:27.250 --> 00:03:38.391
+Answer. Two lookups, with A eleven as the key and the locked table A two to E twenty eight. Duration is column three. Cost is column four. Both end with FALSE.
+
+00:03:38.950 --> 00:03:49.433
+For the message, test D seventeen. If it is greater than or equal to one hundred, show the quoted text. Otherwise use empty quotes, so the cell stays blank.
+
+00:03:50.000 --> 00:03:58.318
+A common wrong answer is B ten greater than one hundred. That leaves out a total of exactly one hundred, which should get the message.
+
+00:03:58.900 --> 00:04:03.491
+So remember the method. Lookup, calculate, replicate, then total.

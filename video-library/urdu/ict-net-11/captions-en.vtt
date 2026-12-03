@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:20.514
+Imagine going to a library. The road gets you there. The shelves hold the books. The librarian helps you find one, and a guard stops some books being taken out. Online, four things do these jobs: an ISP, a web browser, a search engine and filter software.
+
+00:00:21.100 --> 00:00:42.884
+An internet service provider, or ISP, gives users access to the internet, usually for a fee. A web browser is software that requests web pages and displays them, for example when you type an address. To show a page, the browser asks a DNS server for the IP address of the website, fetches the page, reads the HTML and displays it.
+
+00:00:43.450 --> 00:00:58.267
+A search engine is a website. It finds web pages that match the words you type, and ranks them. So the browser displays pages, and the search engine finds them. They are not the same job.
+
+00:00:58.850 --> 00:01:23.872
+Filter software compares a requested web address, called a URL, or the words on a page, against a list of blocked sites or keywords. If it matches, the page is stopped. Families and schools use filters so that children do not see unsuitable content. An email filter can also stop spam. Questions ask for the job of each, or how one works.
+
+00:01:25.000 --> 00:01:42.745
+Step one, match the word in the question to its job: connection, display, find or block. Step two, for a describe question, give two linked points in order. Step three, for an explain question, say what it blocks and who it protects.
+
+00:01:43.300 --> 00:01:53.557
+Here is the trap. The ISP gives access to the internet. The browser does not. The browser only displays pages once you are connected.
+
+00:01:54.700 --> 00:02:08.694
+Here is a real question from June twenty twenty four. Joe connects to the Internet. Describe the role of a web browser when connecting to the Internet. Two marks.
+
+00:02:09.250 --> 00:02:19.410
+Two marks means two linked steps, in the right order. We plan the journey of one web page, from the address you type to the page you see.
+
+00:02:20.000 --> 00:02:28.982
+Step one. The user types a URL. The browser sends a request to a DNS server to get the IP address of the web server.
+
+00:02:29.550 --> 00:02:36.944
+Step two. The browser fetches the page from the web server, interprets the HTML, and displays the page to the user.
+
+00:02:37.500 --> 00:02:48.899
+A tempting wrong route is to write only that the browser opens the website. It misses the DNS step and the HTML, so it gives no detail. Reject it.
+
+00:02:49.450 --> 00:02:55.833
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:56.950 --> 00:03:08.674
+A common mistake is to say a browser searches for information. Searching is the job of a search engine. The browser displays the page that you find.
+
+00:03:09.800 --> 00:03:28.756
+Now you try. This is from June twenty twenty two. Letta uses the Internet for work. Describe how filter software works. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:29.900 --> 00:03:41.197
+The filter checks each website address, or the words on the page, against a list of blocked sites or keywords. If the address or word is on the list, the filter blocks the page.
+
+00:03:41.750 --> 00:03:51.326
+A common wrong answer is that a filter removes viruses. That is anti malware software. A filter blocks content that appears on its list.
+
+00:03:51.900 --> 00:03:59.934
+So remember: match the word to its job, give linked points in order, and say what is checked and who it protects.

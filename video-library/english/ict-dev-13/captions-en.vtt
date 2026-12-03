@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:11.087
+Idea. A computer only understands ones and zeros. Each one or zero is called a bit. Eight bits together make one byte. A byte is enough to store one letter.
+
+00:00:11.650 --> 00:00:26.411
+Bigger amounts need bigger units. These are the kibibyte, mebibyte, gibibyte and tebibyte. Each one is one thousand and twenty four times the unit below it. It is not one thousand, because computers count in twos.
+
+00:00:27.000 --> 00:00:39.984
+From smallest to largest, the order is byte, kibibyte, mebibyte, gibibyte, tebibyte. Remember the letters K, M, G, T. To compare two sizes, change both into the same unit first.
+
+00:00:40.550 --> 00:00:55.696
+Questions of this type ask you to build an expression for the bits in a capacity, to say how many files fit, or to put units in order. To get bits, multiply by one thousand and twenty four for each step down to bytes, then by eight.
+
+00:00:56.800 --> 00:01:11.911
+Method. Step one: write the ladder. Step two: count the steps from your unit down to bytes. That is how many times you multiply by one thousand and twenty four. Step three: multiply by eight, to turn bytes into bits.
+
+00:01:12.500 --> 00:01:23.389
+To find how many files fit, change the capacity into the unit of one file. Then divide by the size of one file. The units must match before you divide.
+
+00:01:23.950 --> 00:01:33.283
+Here are the traps. Use one thousand and twenty four, never one thousand. Show one full expression, with every multiplication on the same line.
+
+00:01:34.400 --> 00:01:49.491
+Worked example. Here is a real exam question from November twenty twenty five. We must construct an expression for the number of bits in two hundred and fifty six gibibytes. We do not have to work out the answer. It is three marks.
+
+00:01:50.050 --> 00:02:03.733
+First, count the steps down to bytes. Gibibytes to mebibytes is one step. Mebibytes to kibibytes is two. Kibibytes to bytes is three. So we multiply by one thousand and twenty four, three times.
+
+00:02:04.300 --> 00:02:09.390
+Next, bytes to bits. Every byte is eight bits, so we multiply by eight.
+
+00:02:09.950 --> 00:02:18.622
+Now join everything into one expression. Two hundred and fifty six, times one thousand and twenty four three times, times eight.
+
+00:02:19.200 --> 00:02:30.794
+A tempting wrong route is to use one thousand for each step, or to forget the eight. Reject both. One thousand is not accepted, and leaving out the eight gives bytes, not bits.
+
+00:02:31.350 --> 00:02:44.839
+Here is the exam ready answer. One mark for the eight, one for one thousand and twenty four, and one for the full expression. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:45.950 --> 00:03:01.564
+Common mistake. A common mistake is to divide before the units match. Suppose a card holds a hundred gibibytes and each video is four mebibytes. Dividing a hundred by four is wrong. Change the gibibytes into mebibytes first.
+
+00:03:02.700 --> 00:03:22.756
+Your turn. Now you try. This is from June twenty twenty two. Letta has a camera with a one hundred and twenty eight gibibyte memory card. Each photograph uses three mebibytes. Construct an expression for how many photographs can be stored. It is two marks. Write your answer, then choose Continue to Answer.
+
+00:03:23.900 --> 00:03:40.218
+Answer. Change gibibytes into mebibytes by multiplying by one thousand and twenty four. Then divide by three. The expression is open bracket, one hundred and twenty eight times one thousand and twenty four, close bracket, divided by three.
+
+00:03:40.800 --> 00:03:52.499
+The most common wrong answer is one hundred and twenty eight divided by three. That divides gibibytes by mebibytes, so the units do not match. It earns at most one of the two marks.
+
+00:03:53.050 --> 00:04:04.549
+So remember the method. Write the ladder, count the steps, multiply by one thousand and twenty four for each, and by eight for bits. For files, match the units, then divide.

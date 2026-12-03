@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.977
+Imagine a list of three hundred students, and your teacher wants only the year ten students who play football. You pick out just the rows that match. In a database, that is called a query.
+
+00:00:14.550 --> 00:00:30.541
+A record is one row, such as one booking. A field is one column, such as the holiday date. A criterion is a condition a field must meet, such as ten nights. You build the query in design view, which is a grid with one column for each field.
+
+00:00:31.100 --> 00:00:46.335
+Criteria on the same row mean and, so every condition must be true. Criteria on different rows mean or. To sort, you set ascending, which is smallest or earliest first, or descending, which is the opposite.
+
+00:00:46.900 --> 00:00:55.121
+In Paper two you build the query, sort it, show only the fields asked for, and paste two screenshots into your evidence document.
+
+00:00:56.250 --> 00:01:13.433
+Step one: create a query in design view, add the tables named, and check the join line. Step two: add the fields in the exact order given. A field used only for a condition or sort goes at the end, with Show unticked.
+
+00:01:14.000 --> 00:01:27.460
+Step three: type each criterion under its own field, all on one row. Step four: set the sort. Step five: save with the given name, take both screenshots, with the columns widened.
+
+00:01:28.600 --> 00:01:46.117
+Here is a real task from June twenty twenty five. Kimora, who runs cruises, wants guests who booked a cruise in March, for ten nights, in a suite. The list shows four fields, sorted by holiday date. Five marks.
+
+00:01:46.700 --> 00:01:57.710
+First, the data we need. The holiday date and number of nights are in the BOOKING table. The cabin choice is in the GUEST table. The two tables are joined by GUEST ID.
+
+00:01:58.300 --> 00:02:10.951
+Now the grid. Add booking ID, cruise ID, email and last name, in that order. Then add holiday date, holiday length and cabin choice at the end, because they are needed for the conditions and the sort.
+
+00:02:11.550 --> 00:02:26.290
+Next, the criteria, all on one row. Under holiday date, type Between, then the first of March, And the thirty first of March, with each date inside hash signs. Under holiday length, type ten. Under cabin choice, type suite.
+
+00:02:26.850 --> 00:02:40.411
+A tempting wrong route is to type only greater than or equal to the first of March. That also finds every later month. Reject it. You need both ends of the month.
+
+00:02:41.000 --> 00:02:58.551
+Finally, set Sort to ascending under holiday date, and untick Show for the three extra fields. Save as MARCH QUERY, screenshot the design, run it, widen the columns, and screenshot the results. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:59.700 --> 00:03:15.221
+The most common mistake is putting each criterion on a different row. That means or, so the list shows every March booking, every ten night booking and every suite. The criteria marks are lost.
+
+00:03:16.350 --> 00:03:39.719
+Now you try. This is from June twenty twenty three. Lucienne wants canal holidays booked for September twenty twenty three, with fewer than forty locks, booked for three nights. Show five fields in order, sorted by holiday date, newest first. Write your answer, then choose Continue to Answer.
+
+00:03:40.850 --> 00:04:02.454
+Join the tables on canal ID. Add the five fields in order, then holiday length, with Show unticked. On one row: Between the first and the thirtieth of September twenty twenty three under holiday date, less than forty under number of locks, and three under holiday length. Sort holiday date descending.
+
+00:04:03.050 --> 00:04:12.993
+A common wrong answer is less than or equal to forty for the locks. Fewer than forty does not include forty itself, so that criterion loses the mark.
+
+00:04:13.550 --> 00:04:23.159
+So remember the method. Add and join the tables, add the fields in order, put every criterion on one row, set the sort, and take both screenshots.

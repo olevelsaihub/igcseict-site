@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:26.800
+Imagine sending a postcard. Anyone who handles it can read it. A sealed envelope is safer. On a network, data can be intercepted, which means caught on its way. Encryption scrambles the data using a key. Anyone who intercepts the data cannot understand it without the key. This matters for things like payments and passwords.
+
+00:00:27.400 --> 00:00:46.752
+HTTPS is a protocol that encrypts data between a web browser and a web server. You see it as a padlock in the address bar. WEP and WPA are security protocols for wireless networks. WEP is the older one. WPA is the stronger one.
+
+00:00:47.350 --> 00:01:04.328
+A VPN is a virtual private network. It uses tunnelling to give an encrypted connection to a private LAN across a public network, such as the internet. A teacher working from home can reach the files on the school network securely, as if sitting in the school.
+
+00:01:04.900 --> 00:01:22.088
+Questions ask what encryption does, why a VPN is used, or what HTTPS or WPA protects. Remember that GPS, USB and Ethernet are not security methods, but HTTPS and WPA are. A VPN is one too.
+
+00:01:23.200 --> 00:01:40.571
+Step one, identify the technology. Step two, say how it works: it scrambles data with a key, makes a tunnel, or is a stronger version of an older protocol. Step three, say the result, and link it to the person in the question.
+
+00:01:41.150 --> 00:01:48.962
+Here is the trap. Encryption does not stop data being stolen. It stops stolen data being understood.
+
+00:01:50.100 --> 00:02:07.158
+Here is a real question from June twenty twenty four. Joe connects to a radio station's network. Explain one benefit to Joe of using a VPN to connect to the radio station's network. Two marks.
+
+00:02:07.750 --> 00:02:17.071
+Two marks means a benefit, then because, then the reason. We choose a benefit that fits Joe, who is connecting to a radio station from outside.
+
+00:02:17.650 --> 00:02:20.731
+The benefit. It increases security.
+
+00:02:21.300 --> 00:02:30.881
+The reason. All the data sent between Joe and the radio station's network is encrypted, so it cannot be understood if someone intercepts it.
+
+00:02:31.450 --> 00:02:44.824
+A tempting wrong route is to say a VPN changes his location. A VPN can do that, but it does not answer this question, which needs security and the radio station's network. Reject it.
+
+00:02:45.400 --> 00:02:51.272
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:52.400 --> 00:03:08.112
+A common mistake is to write more secure and stop. That earns one mark at most. Always add the reason, such as the data is encrypted, because the second mark is for what makes it secure.
+
+00:03:09.250 --> 00:03:30.056
+Now you try. This is from November twenty twenty three. Gail uploads new images for a website. Explain why WPA is better than WEP for uploading data. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:31.200 --> 00:03:49.989
+WPA is more secure than WEP. This is because it has more options for the key, so the key is harder to guess, and it makes a new key for each packet sent. So the data Gail uploads cannot be understood if it is intercepted.
+
+00:03:50.550 --> 00:04:02.089
+A common wrong answer is that WPA is newer, or just better. Neither says why it is better. Newer is not a reason, so the second mark is lost.
+
+00:04:02.650 --> 00:04:11.021
+So remember: identify the technology, say how it works, then say the protective result, and keep it linked to the situation in the question.

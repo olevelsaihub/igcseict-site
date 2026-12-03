@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:23.262
+Idea. You press play on a video. Two things decide how it goes. How much data can arrive each second, and how long the data takes to arrive. Think of a water pipe. A wider pipe carries more water each second. That is bandwidth. Bandwidth is the largest amount of data a connection can move in a set time, such as one second. It is measured in megabits per second.
+
+00:00:23.850 --> 00:00:38.611
+Latency is different. Latency is the delay between data being sent and arriving. Think of shouting across a field and waiting for the echo. A long wait is high latency. Very little delay is low latency.
+
+00:00:39.200 --> 00:00:56.020
+Low bandwidth means not enough data arrives each second. The user sees buffering, which is the video stopping to wait for more data. The picture may be pixelated, which means made of visible blocks, or lower in quality. Uploads and downloads are slow.
+
+00:00:56.600 --> 00:01:12.311
+High latency means a long delay. The user hears delayed sound, sees lag, or finds that their video is out of sync with other people in a call. On a shared connection, the bandwidth is split between users, so each user gets less.
+
+00:01:13.450 --> 00:01:32.649
+Method. Step one: write what the property means. Bandwidth is the amount of data per second, and latency is the delay. Step two: name what the user sees or hears, such as buffering, lower quality, lag or out of sync sound. Step three: give the cause. Effect first, then cause.
+
+00:01:33.200 --> 00:01:41.774
+Here is the trap. Do not swap the terms. Buffering comes from low bandwidth. Lag and out of sync sound come from high latency.
+
+00:01:42.900 --> 00:01:58.119
+Worked example. This is a real exam question from June twenty twenty four. Joe streams a radio show. He checks his new connection and gets two results. Explain the impact on the experience of his audience. Two marks.
+
+00:01:58.700 --> 00:02:09.505
+Here are the results drawn as bars. The download is twenty one point six five megabits per second. The upload is nought point nought seven. The upload is tiny.
+
+00:02:10.100 --> 00:02:20.190
+Which figure matters? Joe sends his show out to listeners. Sending is uploading. So it is the upload figure that matters for his audience, not the download.
+
+00:02:20.750 --> 00:02:30.999
+Nought point nought seven is very low. Only a tiny amount of data can be sent each second. So the audience gets pauses and buffering, and lower quality sound.
+
+00:02:31.550 --> 00:02:42.477
+A tempting answer is that the audience will get lag, because of high latency. Reject it. The figures show an amount of data per second. That is bandwidth, not delay.
+
+00:02:43.050 --> 00:03:03.838
+Here is the exam ready answer. The audience will get pauses and buffering, and lower quality sound, because Joe's upload speed of nought point nought seven megabits per second is very low. Only a small amount of data can be sent each second. This explanation is by olevels dot com, not an official mark scheme.
+
+00:03:04.950 --> 00:03:16.266
+Common mistake. A common mistake is to define bandwidth as speed. That loses the mark. Bandwidth is the largest amount of data a connection can move in a set time.
+
+00:03:17.400 --> 00:03:35.027
+Your turn. Now you try. This is from November twenty twenty. Ashan makes an online video call on his smartphone at the office. Describe how high latency affects his experience of the video call. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:36.150 --> 00:03:50.147
+Answer. High latency is a long delay between data being sent and arriving. So Ashan hears the other person's words late, and the sound and picture lag. The call can be out of sync, so people talk over each other.
+
+00:03:50.700 --> 00:04:01.417
+A common wrong answer is that the video buffers or looks pixelated. That is low bandwidth, not high latency. It loses the marks, because the terms are swapped.
+
+00:04:02.000 --> 00:04:08.857
+So remember the method. Say what the property means, name what the user sees or hears, then give the cause.

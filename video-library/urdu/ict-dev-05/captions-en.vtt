@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:18.864
+Think about a phone that turns the screen sideways when you tilt it. Something inside noticed the movement. That part is a sensor. A sensor measures a physical quantity, such as movement, light, distance, pressure or rain, and sends the reading to a processor.
+
+00:00:19.450 --> 00:00:36.659
+Phones and tablets are full of sensors. An accelerometer detects movement, so it can turn the screen, count steps or switch the phone off when dropped. A proximity sensor detects a nearby object, and a light sensor measures brightness.
+
+00:00:37.250 --> 00:00:54.708
+Cars use sensors too, to improve safety and convenience. A tyre pressure sensor detects the air pressure. A distance sensor detects objects nearby. A rain sensor detects water on the windscreen, and a light sensor detects darkness.
+
+00:00:55.300 --> 00:01:09.785
+The processor compares each reading with a stored value, then causes an action. The action is only worth a mark when it is linked to a condition: if this happens, then that happens. Questions of this type ask you to describe one of these.
+
+00:01:10.900 --> 00:01:29.311
+Step one: name the sensor and say what it detects. Step two: say the reading goes to the processor, which compares it with a stored limit. Step three: state the automatic action. Step four: for a discussion, give gains and risks, then a conclusion.
+
+00:01:29.900 --> 00:01:40.337
+Here is the trap. An action on its own earns nothing. The car warns the driver is not enough. Say when it warns the driver.
+
+00:01:41.450 --> 00:02:03.287
+Here is a real exam question from November twenty twenty five. Ed works as a taxi driver. Cars use an anti lock braking system, called ABS, to make braking more stable. We must describe how one other sensor can improve vehicle safety. Two marks.
+
+00:02:03.850 --> 00:02:16.788
+Two marks means two linked points. First the sensor and what it detects. Then the action it causes. We will choose a rain sensor, because it clearly improves safety.
+
+00:02:17.350 --> 00:02:26.713
+Mark one. A rain sensor detects water on the windscreen. Its reading goes to the processor, which compares it with a stored value.
+
+00:02:27.300 --> 00:02:39.756
+Mark two. If the processor finds there is water, the wipers are turned on automatically. So the driver can see clearly and keeps both hands on the wheel. That is the improvement to safety.
+
+00:02:40.350 --> 00:02:51.751
+A tempting wrong route is to write about ABS, because we already know it. Reject it. The question asks for one other sensor, and ABS is given in the question.
+
+00:02:52.350 --> 00:03:06.892
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. A rain sensor detects water on the windscreen. The car then turns the wipers on automatically, so the driver can see clearly.
+
+00:03:08.000 --> 00:03:20.973
+A common mistake is to say the sensor decides. A sensor only measures. The processor takes the reading, compares it with a stored value, and makes the decision.
+
+00:03:22.100 --> 00:03:45.781
+Now you try. This is from June twenty twenty three. Camille uses digital devices for work. A distance sensor is used as an input for an embedded system in a car. Describe how a distance sensor is used by the embedded system. Write your answer, then choose Continue to Answer.
+
+00:03:46.900 --> 00:04:01.778
+Mark one: the sensor detects how far away an object is, such as another car, and sends the reading to the processor. Mark two: if the object is too close, the processor sounds a warning to the driver or applies the brakes.
+
+00:04:02.350 --> 00:04:12.871
+A common wrong answer is it beeps. An output with no condition earns no mark. The answer must say when it beeps: when an object is too close.
+
+00:04:13.450 --> 00:04:23.282
+So remember the method. Name the sensor and what it detects. Say the processor compares the reading. Then give the linked action.

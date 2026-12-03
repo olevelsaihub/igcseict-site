@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>June 2022 · Paper 2 · Question 4 · olevels.com ICT</title><link rel="icon" href="/igcseict/teach-me/assets/brand/favicon.png"><link rel="stylesheet" href="/igcseict/assets/course.css?v=91a2ec7661">
+<style id="olv-student-visibility">[data-olv-placeholder],[data-olv-access="teacher"],.ms,#msimg,#mspdf{display:none!important}</style>
+<script id="olv-student-guard">
+(function(){
+ const file=/(?:^|[\/\s_.-])(?:mark[\s_-]*schemes?|answers?|solutions?|ms)(?:[/\s_.-]|$)|(?:^|\/)story(?:book|figs|text|[-.])/i;
+ const student=/(?:^|\/)workbooks\/types\/[a-z0-9-]+-ms\.pdf$/i;
+ const label=/mark\s*schemes?|marking\s*schemes?|answer\s*(?:key|sheet)s?|^(?:[✅📄\s]*)(?:answers?|solutions?|marks)(?:\s*(?:PDF|\(teacher.*\)))?$|(?:show|reveal|view)\b.{0,25}\b(?:answer|solution)s?/i;
+ function forbidden(el){
+  if(el.hasAttribute('data-olv-placeholder'))return false;
+  if(el.getAttribute('data-olv-access')==='teacher')return true;
+  if(el.tagName==='BUTTON'&&(el.hasAttribute('data-show-response')||el.hasAttribute('data-download-paper')))return false;
+  if(el.tagName==='A'){try{if(student.test(decodeURIComponent(new URL(el.getAttribute('href')||'',document.baseURI).pathname)))return false;}catch(_){}}
+  if(el.tagName==='DETAILS'){if(el.hasAttribute('data-student-response'))return false;const s=el.querySelector('summary');return s&&label.test(s.textContent);}
+  if((el.tagName==='A'||el.tagName==='BUTTON')&&label.test(el.textContent.trim()))return true;
+  return ['href','src','data-src','data'].some(k=>{let v=el.getAttribute(k);if(!v)return false;try{const q=decodeURIComponent(new URL(v,document.baseURI).pathname);return file.test(q)&&!student.test(q);}catch(_){return true;}});
+ }
+ function clean(root){
+  const els=[];if(root.nodeType===1)els.push(root);
+  if(root.querySelectorAll)els.push(...root.querySelectorAll('a,button,details,img,source,iframe,object,embed,[data-olv-access]'));
+  els.forEach(el=>{if(!forbidden(el))return;el.hidden=true;el.setAttribute('data-olv-placeholder','');el.style.setProperty('display','none','important');
+   ['href','src','data-src','data','srcset','onclick'].forEach(k=>el.removeAttribute(k));el.replaceChildren();});
+ }
+ new MutationObserver(rows=>rows.forEach(r=>{if(r.type==='attributes')clean(r.target);else r.addedNodes.forEach(clean);})).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href','src','data-src','data-olv-access']});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>clean(document));else clean(document);
+})();
+</script>
+<script src="/igcseict/assets/course.js?v=91a2ec7661" defer></script><link rel="stylesheet" href="/igcseict/assets/bank.css?v=91a2ec7661"><link rel="stylesheet" href="/igcseict/assets/practice-hub.css?v=91a2ec7661"><link rel="stylesheet" href="/igcseict/assets/question-hint.css?v=91a2ec7661"><link rel="stylesheet" href="/igcseict/assets/practice-focus.css?v=91a2ec7661"><link rel="stylesheet" href="/igcseict/assets/response-checker.css?v=91a2ec7661"><script src="/igcseict/assets/practice-focus.js?v=91a2ec7661" defer></script><script src="/igcseict/assets/bank.js?v=91a2ec7661" defer></script><script src="/igcseict/assets/practice-hub.js?v=91a2ec7661" defer></script><script type="module" src="/igcseict/assets/response-checker.js?v=91a2ec7661"></script><script src="/igcseict/assets/olv-marking-adapter.js?v=91a2ec7661" defer></script><link rel="stylesheet" href="/igcseict/assets/ict.css?v=91a2ec7661"><script src="/igcseict/assets/ict.js?v=91a2ec7661" defer></script><script src="/igcseict/video-library/student-videos.js?v=91a2ec7661" defer></script></head><body><a href="#main" class="skip">Skip to content</a><header class="ol-bar"><a class="ol-logo" href="/igcseict/"><img src="/igcseict/teach-me/assets/brand/olevels-logo.png" alt="olevels.com School" width="145" height="57"></a><div class="brand-sub"><strong>ICT</strong>International GCSE · 4IT1</div></header><nav class="course-nav" aria-label="Course navigation"><a class="nav-home" href="/igcseict/?view=plans" data-course-link="plans">Study plans</a><a class="nav-primary" href="/igcseict/?view=types" data-course-link="types">All Question Types</a><a class="nav-primary" href="/igcseict/?view=practice" data-course-link="practice">Question Bank &amp; Papers</a><details class="nav-dropdown"><summary>Open a plan</summary><div class="nav-menu" aria-label="Choose a study plan"><a href="/igcseict/plans/a-grade/">A-Grade Plan</a><a href="/igcseict/plans/grade-8/">Grade 8 Plan</a><a href="/igcseict/plans/grade-9/">Grade 9 Plan</a><a href="/igcseict/plans/top-world/">Top in the World Plan</a><a href="/igcseict/plans/top-world-master/">Top in the World Master Plan</a><a href="/igcseict/plans/pass/">Pass Plan</a><a href="/igcseict/plans/grade-7-execution/">Grade 7 Execution</a></div></details><details class="nav-dropdown nav-resources"><summary>Resources</summary><div class="nav-menu" aria-label="Learning resources"><a href="/igcseict/?view=types">Knowledge &amp; methods</a><a href="/igcseict/?view=practice">Practice &amp; results</a><a href="/igcseict/?view=types">Question types</a><a href="/igcseict/?view=practice&amp;tab=bank">Question bank</a><a href="/igcseict/syllabus.html">Syllabus</a><a href="/igcseict/topics.html">Topics</a><a href="/igcseict/key-facts.html">Key facts &amp; formulas</a><a href="/igcseict/?view=practice&amp;tab=papers">Past papers</a><a href="/igcseict/video-library/lessons.html">Teach Me</a></div></details></nav><main id="main"><div class="breadcrumb"><a href="/igcseict/index.html">ICT</a> / June 2022 · Paper 2 · Question 4</div><p class="eyebrow">Pearson Edexcel · International GCSE ICT · 4IT1</p><h1>June 2022 · Paper 2 · Question 4</h1><p class="question-meta">June 2022 · Paper 2 · Question 4 · 25 marks in this whole question</p><p class="muted">Counted in the 2019–2025 frequency stars.</p><div class="actions"><a class="button secondary" href="/igcseict/?view=practice&amp;tab=bank">Back to question bank</a><button class="secondary" data-print>Print question</button></div><div class="question-viewport" tabindex="0" role="region" aria-label="Complete original question 4; scroll to see every part"><img class="question-img" src="/igcseict/question-images/4IT1-2022-JUN-02-standard-Q04-SEG01.png" width="1191" height="1548" loading="lazy" alt="Original June 2022 · Paper 2 question 4, image 1 of 3"><img class="question-img" src="/igcseict/question-images/4IT1-2022-JUN-02-standard-Q04-SEG02.png" width="1191" height="1684" loading="lazy" alt="Original June 2022 · Paper 2 question 4, image 2 of 3"><img class="question-img" src="/igcseict/question-images/4IT1-2022-JUN-02-standard-Q04-SEG03.png" width="1191" height="640" loading="lazy" alt="Original June 2022 · Paper 2 question 4, image 3 of 3"></div><p class="source-note">The complete original question is kept, including shared case material. Select the part you are practising below.</p><h2>Parts and their types</h2><p>Each part keeps its own type and plan.</p><ol class="part-index"><li id="part-4IT1-2022-JUN-02-standard-Q04-a"><strong>Part (a)</strong> · 7 marks · Practical · <a href="/igcseict/types/ict-ss-01.html">Spreadsheet: format the heading row, add the date and header or footer</a> · <a href="/igcseict/plans/a-grade/">A-Grade Plan</a> · <span class="muted">practice</span><details><summary>Read part (a) as text</summary><p class="question-text">Task B1a
+(i)	 Insert a new row at the top of the spreadsheet and enter the heading
+‘Income from Party Costs’ in cell B1
+(1)
+(ii)	 Merge and centre cells B1 to H1
+(1)
+(iii)	Use a spreadsheet function to insert an automated date and time in cell A1
+(1)
+(iv)	Set the formatting of the heading row to:
+•
+shading – dark
+font colour – white
+•
+•
+font enhancement – bold and underline
+•
+row height – 28
+•
+text alignment – vertically centred.
+(4)
+P71376RA
+14
+
+
+
+</p><p class="muted">Automatic text extract; the original image above is the authority.</p></details><details class="question-hint" data-question-hint="4IT1-2022-JUN-02-standard-Q04-a"><summary>Hint for part (a)</summary><p data-hint-text>Select the exact heading range in the question and apply the merge, shading and font settings in the order listed. Enter the date function in the named cell, check the header or footer part, then save with the given file name and screenshot every change.</p></details><section class="answer-checker" data-answer-checker data-part-id="4IT1-2022-JUN-02-standard-Q04-a" data-type-id="ICT-SS-01" data-marks="7" data-check-kind="self"><div class="answer-checker-header"><div><h3>Your answer</h3><p>Write your answer first. Feedback and progress stay on this device.</p></div><span class="answer-mode">Written-answer check</span></div><label for="answer-4IT1-2022-JUN-02-standard-Q04-a">Write your answer<textarea id="answer-4IT1-2022-JUN-02-standard-Q04-a" data-answer-input rows="10" maxlength="6000" placeholder="Write the answer you would give in the examination."></textarea></label><p class="answer-save-status" data-answer-save-status aria-live="polite"></p><div class="answer-actions"><button type="button" data-check-answer>Check my answer</button></div><div class="answer-feedback" data-answer-feedback hidden aria-live="polite"><p data-answer-message></p><section class="student-response" data-student-response="4IT1-2022-JUN-02-standard-Q04-a" hidden aria-labelledby="correct-4IT1-2022-JUN-02-standard-Q04-a"></section></div></section></li><li id="part-4IT1-2022-JUN-02-standard-Q04-b"><strong>Part (b)</strong> · 14 marks · Practical · <a href="/igcseict/types/ict-ss-03.html">Spreadsheet: lookup, IF, SUM, COUNTIF and replication</a> · <a href="/igcseict/plans/a-grade/">A-Grade Plan</a> · <span class="muted">practice</span><details><summary>Read part (b) as text</summary><p class="question-text">Task B1b
+Brogan wants you to use spreadsheet tools to analyse the data in the spreadsheet.
+New customers are given a discount on their party booking.
+(i)	 Use one spreadsheet function to display the Cost per guest for Customer ID
+GRE112024.
+(4)
+(ii)	 Enter a formula to calculate the:
+Cost of party for Customer ID GRE112024
+•
+(1)
+Total with discount for Customer ID GRE112024 (with new customer
+•
+discount included).
+(3)
+(iii)	Replicate the calculations for all customers.
+(1)
+(iv)	Use one spreadsheet function to calculate the Total cost of all parties including
+all discounts.
+(1)
+(v)	 Use spreadsheet functions to display the:
+Number of Premium W packages
+•
+(2)
+Highest number of guests.
+•
+(1)
+(vi)	Sort the data into descending order of Total with discount.
+(1)
+P71376RA
+15
+Turn over
+
+
+
+</p><p class="muted">Automatic text extract; the original image above is the authority.</p></details><details class="question-hint" data-question-hint="4IT1-2022-JUN-02-standard-Q04-b"><summary>Hint for part (b)</summary><p data-hint-text>Set absolute references for the lookup table before you copy the formula down, and use the comparison direction from the rule exactly. Replicate to the last row and check the summary totals cover the full data range. Save, check against values shown, then screenshot.</p></details><section class="answer-checker" data-answer-checker data-part-id="4IT1-2022-JUN-02-standard-Q04-b" data-type-id="ICT-SS-03" data-marks="14" data-check-kind="self"><div class="answer-checker-header"><div><h3>Your answer</h3><p>Write your answer first. Feedback and progress stay on this device.</p></div><span class="answer-mode">Written-answer check</span></div><label for="answer-4IT1-2022-JUN-02-standard-Q04-b">Write your answer<textarea id="answer-4IT1-2022-JUN-02-standard-Q04-b" data-answer-input rows="10" maxlength="6000" placeholder="Write the answer you would give in the examination."></textarea></label><p class="answer-save-status" data-answer-save-status aria-live="polite"></p><div class="answer-actions"><button type="button" data-check-answer>Check my answer</button></div><div class="answer-feedback" data-answer-feedback hidden aria-live="polite"><p data-answer-message></p><section class="student-response" data-student-response="4IT1-2022-JUN-02-standard-Q04-b" hidden aria-labelledby="correct-4IT1-2022-JUN-02-standard-Q04-b"></section></div></section></li><li id="part-4IT1-2022-JUN-02-standard-Q04-c"><strong>Part (c)</strong> · 4 marks · Practical · <a href="/igcseict/types/ict-ss-02.html">Spreadsheet: currency, text wrap, borders and print settings</a> · <a href="/igcseict/plans/a-grade/">A-Grade Plan</a> · <span class="muted">practice</span><details><summary>Read part (c) as text</summary><p class="question-text">Task B1c
+Format the COSTS worksheet so that:
+•
+currency values show the currency symbol (£) with two decimal places
+(1)
+cell H2 (Heading – Total with discount) uses text wrap to use the space efficiently
+•
+(1)
+•
+gridlines are displayed when the spreadsheet is printed
+(1)
+•
+all data is visible.
+(1)
+SAVE the spreadsheet as TASK B1
+(Total for Task B1 = 25 marks)</p><p class="muted">Automatic text extract; the original image above is the authority.</p></details><details class="question-hint" data-question-hint="4IT1-2022-JUN-02-standard-Q04-c"><summary>Hint for part (c)</summary><p data-hint-text>Apply the currency format only to the money columns, then turn on wrap text for the headings before autofitting rows. Set borders to the exact range, tick the print options asked for, then save and screenshot the result.</p></details><section class="answer-checker" data-answer-checker data-part-id="4IT1-2022-JUN-02-standard-Q04-c" data-type-id="ICT-SS-02" data-marks="4" data-check-kind="self"><div class="answer-checker-header"><div><h3>Your answer</h3><p>Write your answer first. Feedback and progress stay on this device.</p></div><span class="answer-mode">Written-answer check</span></div><label for="answer-4IT1-2022-JUN-02-standard-Q04-c">Write your answer<textarea id="answer-4IT1-2022-JUN-02-standard-Q04-c" data-answer-input rows="10" maxlength="6000" placeholder="Write the answer you would give in the examination."></textarea></label><p class="answer-save-status" data-answer-save-status aria-live="polite"></p><div class="answer-actions"><button type="button" data-check-answer>Check my answer</button></div><div class="answer-feedback" data-answer-feedback hidden aria-live="polite"><p data-answer-message></p><section class="student-response" data-student-response="4IT1-2022-JUN-02-standard-Q04-c" hidden aria-labelledby="correct-4IT1-2022-JUN-02-standard-Q04-c"></section></div></section></li></ol></main><footer class="footer"><a href="/igcseict/?view=plans">Study plans</a><a href="/igcseict/coverage.html">Course coverage</a><a href="/igcseict/?view=practice&amp;tab=papers">Source papers</a><a href="/igcseict/?view=types">Canonical methods</a><p>Pearson Edexcel International GCSE ICT (4IT1), linear qualification. Course materials by olevels.com. Original exam material © Pearson Education Ltd. Worked and model answers on this site are written by olevels.com; they are not official Pearson mark schemes.</p></footer><script type="application/json" id="olv-rules">{"4IT1-2022-JUN-02-standard-Q04-a":{"mode":"self","max":7,"ideal":"Insert a row at the top. Put Income from Party Costs in B1 and merge and centre B1:H1. Put =NOW() or =TODAY() in A1. Format the heading row with dark shading, white bold underlined text, row height 28 and vertical centre.","checklist":[{"point":"New top row inserted with heading Income from Party Costs in B1","marks":1},{"point":"B1 to H1 merged and centred","marks":1},{"point":"A1 has =NOW() or =TODAY()","marks":1},{"point":"Heading row has dark shading","marks":1},{"point":"Heading font is white, bold and underlined","marks":1},{"point":"Row height set to 28 (or clearly taller than other rows)","marks":1},{"point":"Text is vertically centred","marks":1}],"levels":null,"self_mark_tip":"Click each cell and check the formula bar and the format settings.","practical_kind":"spreadsheet"},"4IT1-2022-JUN-02-standard-Q04-b":{"mode":"self","max":14,"ideal":"Cost per guest: =VLOOKUP(C3,Details!A$4:B$18,2,0). Cost of party: =D3*E3. Total with discount: =IF(G3=\"Yes\",F3-F3*Details!$F$4,F3), filled down. Total of all: =SUM(H3:H22). Premium W count: =COUNTIF(C3:C22,\"Premium W\"). Highest guests: =MAX(E3:E22). Sort descending on the Total with discount column.","checklist":[{"point":"VLOOKUP (or LOOKUP) function used for cost per guest","marks":1},{"point":"Lookup value is C3 (the package cell)","marks":1},{"point":"Table array is the Details range, e.g. Details!A$4:B$18","marks":1},{"point":"Column index 2 (or the correct result vector)","marks":1},{"point":"Cost of party formula =D3*E3","marks":1},{"point":"IF function that tests G3=\"Yes\"","marks":1},{"point":"Discount calculated as F3-F3*Details!$F$4","marks":1},{"point":"Discount refers to Details!$F$4, not a typed 10% or 0.9","marks":1},{"point":"Formulas replicated for all customers","marks":1},{"point":"Total of all discounted costs =SUM(H3:H22)","marks":1},{"point":"COUNTIF counts Premium W in C3:C22","marks":1},{"point":"The COUNTIF range and criteria are correct","marks":1},{"point":"MAX used on the guests column E3:E22","marks":1},{"point":"Data sorted in descending order of Total with discount","marks":1}],"levels":null,"self_mark_tip":"Click each result cell and compare the formula with the ideal answer. Different but working ranges are fine.","practical_kind":"spreadsheet"},"4IT1-2022-JUN-02-standard-Q04-c":{"mode":"self","max":4,"ideal":"Currency cells show £ with 2 decimal places. Cell H2 uses wrap text. Gridlines are set to print. Every column is wide enough to show all the data.","checklist":[{"point":"Currency values show £ with 2 decimal places","marks":1},{"point":"H2 has text wrap on","marks":1},{"point":"Gridlines set to print","marks":1},{"point":"All data and headings fully visible","marks":1}],"levels":null,"self_mark_tip":"Check print preview for gridlines and look for ### or cut-off text.","practical_kind":"spreadsheet"},"_skip":["a","about","accept","add","added","adds","after","all","also","an","and","answer","answers","any","applic","application","applied","applies","apply","appropriate","are","as","at","award","be","because","been","before","being","between","both","by","can","candidat","candidate","candidates","clear","clearly","comment","comments","conclud","conclude","concludes","conclusion","consider","considered","considers","contrast","contrasting","correct","could","credit","describ","describe","describes","develop","developed","develops","did","do","does","e","each","eg","either","etc","evalu","evaluat","evaluate","evaluates","evaluation","exampl","example","examples","explain","explained","explains","figure","first","for","four","fourth","from","further","g","give","gives","giving","had","has","have","he","her","his","how","i.e","idea","ideas","identified","identifies","identify","ie","if","in","into","is","it","its","judgement","judgment","know","knowledge","least","less","link","linked","links","made","make","makes","many","mark","marks","match","matching","may","mention","mentions","might","more","most","much","must","named","no","not","note","notes","of","on","one","only","or","other","our","out","over","overall","own","per","point","points","possib","possibly","reason","reasons","recognis","recognise","recognises","recogniz","recognize","recognizes","refer","refers","relevant","say","says","scenario","second","she","should","show","shows","so","some","stat","state","stated","states","such","suggest","suggests","support","supported","term","terms","than","that","the","their","them","then","there","these","they","third","this","those","three","to","two","under","up","use","uses","using","valid","very","vs","was","way","ways","we","were","what","when","where","which","while","who","whom","why","will","with","word","words","would","you","your"],"_self_check":"points you judge yourself against the model answer and checklist"}</script></body></html>

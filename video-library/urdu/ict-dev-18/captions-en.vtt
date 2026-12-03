@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:24.851
+Imagine a series of books, with each book put in any gap on the shelf. Book one is at one end, and book two is in the middle. Finding the whole series takes ages. A file on a disk is stored in small pieces called blocks. When the blocks of one file are scattered around the disk, the file is fragmented.
+
+00:00:25.450 --> 00:00:35.676
+This happens as files are saved, changed and deleted. Gaps appear that are too small for a whole file, so the file is split across the gaps.
+
+00:00:36.250 --> 00:00:46.925
+Defragmentation is a utility. It moves the blocks of each file next to each other, in order. It also moves all the empty blocks together at one end of the disk.
+
+00:00:47.500 --> 00:01:09.310
+On a hard disk, a head moves and the disk spins to reach each block. With the blocks together, the head moves less, so the file loads faster. An SSD has no moving parts, so it gains nothing. Questions ask you to redraw a diagram, name the storage, or explain the benefit.
+
+00:01:10.450 --> 00:01:29.896
+Step one: list each file's blocks from the diagram and count them. Step two: write each file's blocks next to each other, in order. Step three: put all the empty blocks together at the end. Step four: check that every block appears once.
+
+00:01:30.450 --> 00:01:44.417
+For an explain question, say the blocks are next to each other, so the head moves less and access is faster. The trap is leaving gaps between files, or writing blocks out of order, such as X two before X one.
+
+00:01:45.550 --> 00:02:00.301
+Here is a real exam question from June twenty twenty five. A hard drive stores four files, W, X, Y and Z, in blocks. We must show the disk after defragmentation. It is two marks.
+
+00:02:00.900 --> 00:02:05.697
+Here is the disk, with sixteen blocks. Free means an empty block.
+
+00:02:06.250 --> 00:02:14.212
+Count the blocks. W has two, X has two, Y has three and Z has two. That is nine blocks, so seven are free.
+
+00:02:14.800 --> 00:02:24.045
+Now write each file in one run, in order, with no gaps. W one, W two, X one, X two, Y one, Y two, Y three, Z one, Z two.
+
+00:02:24.600 --> 00:02:30.922
+Then put all the empty blocks together after the last file. That is seven free blocks in a row.
+
+00:02:31.500 --> 00:02:42.451
+A tempting wrong route is to leave the gaps where they are and just move a few blocks. Reject it. Gaps between files mean the free space is not together.
+
+00:02:43.050 --> 00:02:55.483
+Here is the exam ready answer. One mark for every file together and in order, and one for the free blocks together. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:56.600 --> 00:03:17.423
+A common mistake is to say that SSDs need defragmenting. An SSD has no moving parts, so it reaches every block equally fast. Defragmentation is for magnetic hard disks only. Another mistake is to say it deletes unneeded files. It does not delete anything.
+
+00:03:18.550 --> 00:03:39.531
+Now you try. This is from June twenty twenty three. Four files, A, B, C and D, are stored in blocks on a disk, as shown. Complete the diagram to show the disk after defragmentation. It is two marks. Write your answer, then choose Continue to Answer.
+
+00:03:40.650 --> 00:03:54.766
+Count first. A has two blocks, B two, C three and D two. That is nine blocks, so seven are free. Write each file together in order, then put all seven free blocks at the end.
+
+00:03:55.350 --> 00:04:11.117
+The most common wrong answer leaves gaps in the middle, or writes blocks out of order, such as B two before B one. Gaps mean the free space is not together, and the order must be kept. Both lose a mark.
+
+00:04:11.700 --> 00:04:19.960
+So remember the method. List and count the blocks, group each file in order, put the free blocks together, and check.

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:29.263
+You press play on a video. Two things decide how it goes. How much data can arrive each second, and how long the data takes to arrive. Think of a water pipe. A wider pipe carries more water each second. That is bandwidth. Bandwidth is the largest amount of data a connection can move in a set time, such as one second. It is measured in megabits per second.
+
+00:00:29.850 --> 00:00:45.494
+Latency is different. Latency is the delay between data being sent and arriving. Think of shouting across a field and waiting for the echo. A long wait is high latency. Very little delay is low latency.
+
+00:00:46.050 --> 00:01:04.567
+Low bandwidth means not enough data arrives each second. The user sees buffering, which is the video stopping to wait for more data. The picture may be pixelated, which means made of visible blocks, or lower in quality. Uploads and downloads are slow.
+
+00:01:05.150 --> 00:01:21.066
+High latency means a long delay. The user hears delayed sound, sees lag, or finds that their video is out of sync with other people in a call. On a shared connection, the bandwidth is split between users, so each user gets less.
+
+00:01:22.200 --> 00:01:43.518
+Step one: write what the property means. Bandwidth is the amount of data per second, and latency is the delay. Step two: name what the user sees or hears, such as buffering, lower quality, lag or out of sync sound. Step three: give the cause. Effect first, then cause.
+
+00:01:44.100 --> 00:01:54.146
+Here is the trap. Do not swap the terms. Buffering comes from low bandwidth. Lag and out of sync sound come from high latency.
+
+00:01:55.250 --> 00:02:13.259
+This is a real exam question from June twenty twenty four. Joe streams a radio show. He checks his new connection and gets two results. Explain the impact on the experience of his audience. Two marks.
+
+00:02:13.850 --> 00:02:25.169
+Here are the results drawn as bars. The download is twenty one point six five megabits per second. The upload is nought point nought seven. The upload is tiny.
+
+00:02:25.750 --> 00:02:37.020
+Which figure matters? Joe sends his show out to listeners. Sending is uploading. So it is the upload figure that matters for his audience, not the download.
+
+00:02:37.600 --> 00:02:49.360
+Nought point nought seven is very low. Only a tiny amount of data can be sent each second. So the audience gets pauses and buffering, and lower quality sound.
+
+00:02:49.950 --> 00:03:02.373
+A tempting answer is that the audience will get lag, because of high latency. Reject it. The figures show an amount of data per second. That is bandwidth, not delay.
+
+00:03:02.950 --> 00:03:22.346
+Here is the exam ready answer. The audience will get pauses and buffering, and lower quality sound, because Joe's upload speed of nought point nought seven megabits per second is very low. Only a small amount of data can be sent each second. This explanation is by olevels dot com, not an official mark scheme.
+
+00:03:23.450 --> 00:03:35.938
+A common mistake is to define bandwidth as speed. That loses the mark. Bandwidth is the largest amount of data a connection can move in a set time.
+
+00:03:37.050 --> 00:03:58.506
+Now you try. This is from November twenty twenty. Ashan makes an online video call on his smartphone at the office. Describe how high latency affects his experience of the video call. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:59.650 --> 00:04:16.716
+High latency is a long delay between data being sent and arriving. So Ashan hears the other person's words late, and the sound and picture lag. The call can be out of sync, so people talk over each other.
+
+00:04:17.300 --> 00:04:28.873
+A common wrong answer is that the video buffers or looks pixelated. That is low bandwidth, not high latency. It loses the marks, because the terms are swapped.
+
+00:04:29.450 --> 00:04:36.070
+So remember the method. Say what the property means, name what the user sees or hears, then give the cause.

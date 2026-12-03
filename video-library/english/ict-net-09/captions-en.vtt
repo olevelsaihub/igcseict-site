@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:19.819
+Idea. Picture a school with a thousand students. Each one has a name and a number on an ID card. A network has the same job. Many devices are connected, and data must reach the right one. So devices are identified in three ways: an IP address, a MAC address, and a device name.
+
+00:00:20.400 --> 00:00:40.313
+MAC stands for Media Access Control. A MAC address is set by the manufacturer inside the network interface card, the part that connects a device to a network. It is fixed, and it is unique to that device. The first half shows the manufacturer. The second half shows the individual card.
+
+00:00:40.900 --> 00:01:00.691
+An IP address stands for Internet Protocol. It is given to a device by the network, so it can change. It has two parts. The network part says which network. The host part says which device on that network. In one nine two dot one six eight dot one dot thirty four, the host part is thirty four.
+
+00:01:01.250 --> 00:01:21.505
+A device name is chosen by a person, so two devices can share a name. That makes it the least reliable. We identify devices so data goes to the right one, so unwanted devices can be blocked, and so activity can be tracked. Questions ask you to name identifiers, explain their parts, or compare them.
+
+00:01:22.650 --> 00:01:41.681
+Method. Step one, name the identifier the question asks about. Step two, give its key fact: a MAC address is fixed and unique, an IP address is given and can change, a device name may repeat. Step three, for an explain question, add the word because and the result.
+
+00:01:42.250 --> 00:01:52.723
+Here is the trap. Do not mix up MAC and IP. A MAC address is fixed to the card. An IP address is given by the network and can change.
+
+00:01:53.850 --> 00:02:07.373
+Worked example. Here is a real question from June twenty twenty four. Joe connects to the Internet. We must explain one benefit of using a MAC address rather than an IP address. Two marks.
+
+00:02:07.950 --> 00:02:12.387
+Two marks means two linked points. First the benefit, then the reason.
+
+00:02:12.950 --> 00:02:18.355
+The benefit. A MAC address is a more reliable way to identify a device.
+
+00:02:18.950 --> 00:02:29.913
+The reason. It is hard coded into the network interface card, so it is fixed and unique to that device. An IP address can be changed or given to another device.
+
+00:02:30.500 --> 00:02:42.541
+A tempting wrong route is to write that a MAC address is more secure. It sounds good, but it gives no reason, so it earns nothing. Use more reliable, with hard coded as the reason.
+
+00:02:43.100 --> 00:02:50.300
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:51.400 --> 00:02:59.911
+Common mistake. A common mistake is to say MAC stands for machine access code. It stands for Media Access Control.
+
+00:03:01.050 --> 00:03:21.496
+Your turn. Now you try. This is from June twenty twenty three. Camille designs controllers for a games console. Here is an IP address. Part one is the first three numbers. Part two is the last number. State what the labelled parts are used for. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:22.600 --> 00:03:34.719
+Answer. Part one is the network ID. It identifies which network the device is on. Part two is the host ID. It identifies the individual device on that network.
+
+00:03:35.300 --> 00:03:45.080
+A common wrong answer is manufacturer and card. That describes the two halves of a MAC address, not an IP address, so it loses the marks.
+
+00:03:45.650 --> 00:03:52.411
+So remember: name the identifier, give its key fact, then add the reason or the meaning of its parts.

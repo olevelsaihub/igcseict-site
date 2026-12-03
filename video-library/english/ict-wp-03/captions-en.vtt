@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:16.838
+Idea. Think of a letter from your bank. It has a logo, the date, a greeting, a subject line, the message, and a polite ending with a name. These are letter conventions, the standard places for each item. They make a letter look professional and easy to read.
+
+00:00:17.400 --> 00:00:32.929
+The close depends on the greeting. If the greeting names the person, such as Dear Mr Khan, the close is Yours sincerely. If it says Dear Sir or Madam, the close is Yours faithfully. Under the close go the sender's name and job role.
+
+00:00:33.500 --> 00:00:51.754
+Now, one letter to many customers. Mail merge joins a main document, which is the letter, with a data source, such as a database table. It makes one personalised letter for each record. Merge fields are the placeholders that take each customer's details from the data source.
+
+00:00:52.350 --> 00:00:57.017
+In Paper two, you edit the letter, add merge fields, then merge and save.
+
+00:00:58.150 --> 00:01:12.368
+Method. Step one: add each convention in its place, such as the logo in the header on the side stated. Step two: apply any formatting asked, such as bullets. Step three: add the close, name and job role.
+
+00:01:12.950 --> 00:01:25.892
+Step four: on the Mailings menu, choose the recipient list, then insert a merge field for each bracket. Step five: merge to a new document and check it. The trap is typing names by hand.
+
+00:01:27.000 --> 00:01:42.630
+Worked example. Here is a real task from June twenty twenty two. Brogan manages a party company. Her letter must go to three customers listed in a table called ADDRESS. We edit it, add merge fields, and merge. Thirteen marks.
+
+00:01:43.200 --> 00:01:54.006
+Part one. Put the logo in the header, aligned right. Put the date above the greeting. Add a subject line between the greeting and the text. Then bullet the discount lines.
+
+00:01:54.600 --> 00:02:04.962
+Now the close. The greeting names the person, so we write Yours sincerely. Under it, type the sender's name, Brogan Saravanan, and the job role, Manager.
+
+00:02:05.550 --> 00:02:14.248
+Part two. On the Mailings menu, choose Select Recipients, then use an existing list. Open CONTACT, and choose the ADDRESS table.
+
+00:02:14.800 --> 00:02:29.219
+Replace each bracket with its field. Title, first name and surname for the name. Address one, address two and post code for the address. Party type in the sentence about the party. Resave the letter, with the fields showing.
+
+00:02:29.800 --> 00:02:37.925
+A tempting wrong route is typing each customer's name by hand. The field marks are lost. Reject it, and insert the fields.
+
+00:02:38.500 --> 00:02:53.773
+Part three. Finish and Merge into a new document. Check there are three letters, no brackets, and good spaces. Save it as MERGE, and as a PDF. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:54.900 --> 00:03:07.143
+Common mistake. A common mistake is leaving the bracketed text beside the merge field. Then each letter reads like Dear title Mr Khan. Delete the brackets, and check the merged letters.
+
+00:03:08.250 --> 00:03:22.951
+Your turn. Now you try. This is from November twenty twenty. Lucia wants to send a letter to customers. Explain one benefit to Lucia of using mail merge to do this. Write your answer, then choose Continue to Answer.
+
+00:03:24.100 --> 00:03:40.593
+Answer. Mail merge makes many personalised letters from one template, so it is quick. Each letter takes its name and address from the data source, so there are fewer mistakes than typing each one. First mark, the benefit. Second mark, the reason it helps.
+
+00:03:41.150 --> 00:03:55.292
+A common wrong answer is that mail merge is quick and saves paper. Saving paper is not a benefit of merging, and quick needs the reason with it. A personalised letter with fewer errors is what earns the marks.
+
+00:03:55.850 --> 00:04:03.976
+So remember the method. Edit the letter with each convention, add a merge field for each bracket, then merge, check and save.

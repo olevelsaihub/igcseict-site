@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:21.263
+Think about doing homework at your desk. Your desk holds the books you are using right now. When you finish, you clear the desk. A computer has a desk too. It is called main memory, and it holds the programs and data the processor is using at this moment.
+
+00:00:21.850 --> 00:00:38.421
+There are two types of main memory. RAM stands for Random Access Memory. ROM stands for Read Only Memory. Random means any place in the memory can be reached directly. It does not mean chosen by chance.
+
+00:00:39.000 --> 00:00:58.416
+RAM is volatile. Volatile means its contents are lost when the power is turned off. ROM is non volatile, so its contents stay. ROM also cannot normally be changed. That is why it holds the start up instructions, which the computer needs every time it is switched on.
+
+00:00:59.000 --> 00:01:08.916
+Questions of this type ask you to name RAM or ROM, give a characteristic, or explain how a characteristic affects what the memory is used for.
+
+00:01:10.050 --> 00:01:31.574
+Step one: write the full name if it is asked. Step two: choose a characteristic, such as volatility, or whether the contents can change. Step three: say what it means, then link it to the use. For example, volatile, so data is lost without power, so RAM only holds work in progress.
+
+00:01:32.150 --> 00:01:47.908
+Here is the trap. RAM is volatile and ROM is non volatile is only one characteristic, seen from two sides. It earns marks once. For a second characteristic, pick a different idea, such as ROM cannot be changed.
+
+00:01:49.050 --> 00:02:10.337
+Here is a real exam question from November twenty twenty. Sachini is buying a laptop. The question says RAM can be increased, so we cannot use that. We must describe how two other characteristics of RAM and ROM affect their use. Four marks.
+
+00:02:10.900 --> 00:02:18.179
+Four marks means two characteristics, and each one needs its effect on use. So we plan two pairs.
+
+00:02:18.750 --> 00:02:31.174
+Characteristic one. RAM is volatile, so its contents are lost when the power is turned off. This means RAM is only used for the programs and data being used at the moment.
+
+00:02:31.750 --> 00:02:43.262
+Characteristic two. ROM cannot be changed by programs. This means it is used to hold the fixed start up instructions, which must be there every time the computer starts.
+
+00:02:43.850 --> 00:02:57.028
+A tempting wrong route is to write ROM is non volatile as the second characteristic. It sounds new, but it is the same idea as RAM being volatile. Reject it, and use cannot be changed instead.
+
+00:02:57.600 --> 00:03:07.422
+Here is the exam ready answer. Two characteristics, each with its effect on use. This explanation is by olevels dot com, not an official mark scheme.
+
+00:03:08.550 --> 00:03:22.171
+A common mistake is to mix up RAM and storage. RAM does not keep your saved files. Files are saved on storage, such as a hard disk, because storage keeps data without power.
+
+00:03:23.300 --> 00:03:47.081
+Now you try. This is from June twenty twenty four. Joe streams a radio show. His computer has eight gibibytes of RAM, and each recording uses three hundred mebibytes. State two benefits of using storage, rather than RAM, to save the radio shows. Write your answer, then choose Continue to Answer.
+
+00:03:48.200 --> 00:04:04.905
+Benefit one: storage is non volatile, so the shows are kept when the computer is turned off. Benefit two: storage holds much more than RAM, so many more shows can be saved. Eight gibibytes of RAM would fill up after about twenty seven recordings.
+
+00:04:05.500 --> 00:04:13.652
+A common wrong answer is storage is faster. RAM is faster than storage, so that answer is wrong and loses the mark.
+
+00:04:14.250 --> 00:04:20.694
+So remember the method. Name the memory, give a characteristic, then link it to what the memory is used for.

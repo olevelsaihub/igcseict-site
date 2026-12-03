@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.412
+Idea. Imagine the school office printing a neat list of year ten pupils, grouped by form. They do not print the whole database. They pick the records they want, then lay them out. The picking is a query, and the printed layout is a report.
+
+00:00:16.000 --> 00:00:29.193
+A report should be built on a saved query, so it shows only the records and fields you need. A title in the report header says what the list is about. Grouping puts records with the same value under one heading.
+
+00:00:29.750 --> 00:00:42.537
+Headers and footers are the top and bottom bands. Report header and report footer print once, at the start and end. Page header and page footer print on every page. Use the one the question names.
+
+00:00:43.100 --> 00:00:52.677
+In Paper two you build the query, make the report, and screenshot it as proof. No truncation means every title and value can be read in full.
+
+00:00:53.800 --> 00:01:09.819
+Method. Step one: build the query with only the fields asked, put every criterion on one row, and save it with the name given. Step two: start the Report Wizard on that query, add the grouping field, and choose landscape if the fields are wide.
+
+00:01:10.400 --> 00:01:22.002
+Step three: in design view, set a suitable title, then add the footer text and the date where asked. Step four: widen the controls. The trap is putting text in the wrong footer.
+
+00:01:23.150 --> 00:01:35.159
+Worked example. Here is a real task from November twenty twenty five. Ayoki wants a list of clients who booked direct and completed a medical form, then a report. Eight marks.
+
+00:01:35.750 --> 00:01:50.451
+First the query. Add the four fields, then booking method and medical form. Under booking method type Direct. Under medical form type Yes. Both on the same row. Untick Show for those two, and save as CLIENT QUERY.
+
+00:01:51.050 --> 00:01:59.215
+Now the report. Start the Report Wizard on CLIENT QUERY. Choose the four fields, group on ALLERGIES, and choose landscape.
+
+00:01:59.800 --> 00:02:09.931
+In design view, type a suitable title in the report header, such as Direct clients with a completed medical form. The title must say what the list shows.
+
+00:02:10.500 --> 00:02:21.483
+Now the footers. Put the text Clifftop Spa Retreat in the report footer. Put the date text box in the page footer, and click Align Right. Delete the page number box.
+
+00:02:22.050 --> 00:02:29.867
+A tempting wrong route is to put Clifftop Spa Retreat in the page footer. The question says report footer, so reject it.
+
+00:02:30.450 --> 00:02:47.738
+Last, widen every control so nothing is cut off, and save as CLIENT REPORT. Screenshot design view, and report view showing all seven records. Paste both into EVIDENCE. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:48.850 --> 00:02:58.461
+Common mistake. A common mistake is building the report on the table, not the saved query. Then the wrong records, or extra fields, appear.
+
+00:02:59.600 --> 00:03:16.899
+Your turn. Now you try. This is from June twenty twenty four. Maria runs car hire. Her CLIENTS table has client ID, client name, insurance and deposit paid. Build the query and the report. Write your answer, then choose Continue to Answer.
+
+00:03:18.000 --> 00:03:43.767
+Answer. Query: add deposit paid, client ID and client name in order, then insurance. On one row, type greater than seventy five under deposit paid, and Yes under insurance. Untick Show for insurance. Report: a title about insurance, in a serif font, size twenty four, group on deposit paid, delete the date and page number, and type Insurance and deposit in the page footer.
+
+00:03:44.350 --> 00:03:53.937
+A common wrong answer is to put the text in the report footer, or to leave the date in place. The question names the page footer, so both lose marks.
+
+00:03:54.500 --> 00:04:04.354
+So remember the method. Build and save the query, run the Report Wizard on it, set the title and footers, widen the controls, and take the screenshots.

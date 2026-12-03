@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.099
+Idea. A list of numbers is hard to compare at a glance. A chart turns them into pictures. A column chart draws one bar for each category, so you can see which is biggest straight away.
+
+00:00:12.650 --> 00:00:22.825
+Choose the chart to suit the data. A column or bar chart compares amounts. A pie chart shows parts of a whole. A line chart shows change over time.
+
+00:00:23.400 --> 00:00:38.183
+Each chart feature has a name. The chart title says what the chart shows. Axis titles name the categories and the values. A legend, or series name, says what each colour means. Data labels print the value on each bar.
+
+00:00:38.750 --> 00:00:45.041
+In Paper two, you pick the data, insert a suitable chart, and add each feature the question lists.
+
+00:00:46.150 --> 00:00:58.112
+Method. Step one: if the question says to filter, filter first. Then select only the label cells and the value cells. Step two: insert the chart type that suits the data.
+
+00:00:58.700 --> 00:01:07.049
+Step three: add a title that says what the chart shows. Step four: add a title to both axes, naming the item and the measure.
+
+00:01:07.600 --> 00:01:18.298
+Step five: add each extra setting asked, such as a legend, data labels, a border or colours. Step six: make the chart big enough to read, and resave.
+
+00:01:19.400 --> 00:01:33.723
+Worked example. Here is a real task from November twenty twenty five. Ayoki runs a spa. You filter the facial treatments, then chart the number sold, with a title, axis titles and a border. Four marks.
+
+00:01:34.300 --> 00:01:45.734
+First save the file as FILTER AND CHART. Here are example rows from DETAILS. Filter the type column, and tick only Facial. The five highlighted facial rows are left.
+
+00:01:46.300 --> 00:01:56.645
+Select the treatment names and the number sold. Open Insert, Chart, and choose Column. Comparing amounts for each treatment is just what a column chart does.
+
+00:01:57.200 --> 00:02:08.749
+Add the title Number of facial treatments sold. Add the x axis title, Type of treatment. Add the y axis title, Number sold. Now every label says what it shows.
+
+00:02:09.300 --> 00:02:19.814
+A tempting shortcut is to leave the default title Chart, and call the axes X and Y. Reject that. They do not say what is shown, so the marks are lost.
+
+00:02:20.400 --> 00:02:34.342
+Last, select the data series, open Format Data Series, choose a solid border, and set the width to two points. Then resave. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:35.450 --> 00:02:47.993
+Common mistake. The most common mistake is charting all the data when the question says to chart the filtered data. Massage treatments appear, and the chart is wrong. Filter first, then chart.
+
+00:02:49.100 --> 00:03:01.943
+Your turn. Now you try. This is from November twenty twenty four. A stationery company wants a column chart. Notice the two label settings. Write your answer, then choose Continue to Answer.
+
+00:03:03.050 --> 00:03:15.113
+Answer. Select the item names and the number sold. Insert a column chart. Add a title such as Number of items sold. Name the x axis Item, and the y axis Number sold.
+
+00:03:15.700 --> 00:03:26.803
+Now add data labels. Set the position to Inside End, which puts them inside the column at the top. In Format Data Labels, set the text black and the fill white.
+
+00:03:27.400 --> 00:03:36.540
+A common wrong answer is leaving the labels in the default place and colours. The question names the position and the colours, so each is missed.
+
+00:03:37.100 --> 00:03:46.216
+So remember the method. Select, insert the right chart, add a real title and both axis titles, then each extra setting, and resave.

@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:18.772
+Idea. Think of a post office. A sorting office reads the address on each parcel and sends it on its way. A network has its own hardware, the physical devices that carry data, and each piece has one job. Today we meet the router, gateway, switch, access point, booster and modem.
+
+00:00:19.350 --> 00:00:37.813
+A router reads the destination IP address of each data packet and forwards it along the best route, using a routing table. A gateway joins two networks of different types, such as a LAN and a WAN, and translates between their protocols. They are not the same device.
+
+00:00:38.400 --> 00:00:54.421
+A switch joins the devices inside a LAN and sends data only to the device that needs it. A wireless access point gives wireless devices a link into a wired network. A booster extends the range of a wireless signal.
+
+00:00:55.000 --> 00:01:13.067
+A modem connects a network to the line from the internet service provider. A network interface card lets a device connect. So to get a laptop online, you need a way into the network, a card, a router and a modem. Questions ask for a device's role, or which components are needed.
+
+00:01:14.200 --> 00:01:27.933
+Method. Step one, find the device the question names. Step two, state its main job. Step three, add how it does it, or what it joins. The first mark is the job, and the second mark is the detail.
+
+00:01:28.500 --> 00:01:41.615
+Here is the trap. Learners often swap these two, but a gateway is not a router. A router forwards packets by IP address. A gateway joins different types of network and translates between them.
+
+00:01:42.750 --> 00:01:53.105
+Worked example. Here is a real question from June twenty twenty five. Viren accesses data on a network. Describe the role of a gateway. Two marks.
+
+00:01:53.700 --> 00:02:01.197
+Two marks means two linked points, so we plan two sentences. First what it joins. Second what it does with the data.
+
+00:02:01.750 --> 00:02:10.250
+What it joins. A gateway joins two networks of different types, such as a home LAN and the internet, which is a WAN.
+
+00:02:10.800 --> 00:02:18.127
+What it does. It translates the data between the protocols used on the two networks, so that they can understand each other.
+
+00:02:18.700 --> 00:02:26.997
+A tempting wrong route is to say it sends data along the best route. That is the job of a router, not a gateway. Reject it.
+
+00:02:27.550 --> 00:02:34.750
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:35.850 --> 00:02:52.558
+Common mistake. A common mistake is to name a device the question already gave. Suppose a laptop already uses a wireless access point, and you must state two additional components. Do not name the access point again. Name the router and the modem.
+
+00:02:53.700 --> 00:03:08.379
+Your turn. Now you try. This is from June twenty nineteen. Zara uses her tablet computer to watch television online. Describe the function of a router. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:09.500 --> 00:03:22.107
+Answer. The router receives data packets and reads the destination IP address of each one. It uses its routing table to forward each packet along the best route to its destination.
+
+00:03:22.700 --> 00:03:32.661
+A common wrong answer is a router routes data. That repeats the name and gives no job. Always say it reads the IP address and forwards the packet.
+
+00:03:33.250 --> 00:03:43.297
+So remember: find the device, state its main job, then add how it does it or what it joins. Never repeat a device that the question has already named.

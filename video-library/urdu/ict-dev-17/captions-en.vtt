@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:22.152
+Think of a school caretaker. The caretaker does not teach lessons. They keep the building working, by fixing, cleaning and locking up. Utility software is the caretaker of a computer. It is system software that manages, maintains or improves the computer. It is not used to make a document or any other product.
+
+00:00:22.750 --> 00:00:40.830
+Here are four main utilities. Compression makes files smaller. Backup makes copies of files, so they can be restored if the originals are lost. Anti-malware finds and removes malicious software. Encryption scrambles data, so it cannot be understood without the key.
+
+00:00:41.400 --> 00:00:58.328
+Two more. Formatting prepares a drive by setting up its file system. Defragmentation reorganises the blocks of files on a magnetic disk. If a question asks for the type of software that compresses, encrypts or copies files, the answer is utility.
+
+00:00:58.900 --> 00:01:08.116
+Questions of this type ask for the purpose of utility software, for the type of software that does a job, or to match a utility to its purpose.
+
+00:01:09.250 --> 00:01:26.695
+Step one: ask whether the job looks after the computer, rather than makes something for the user. Step two: match the job to its utility. Step three: for a purpose question, write that it manages or maintains the computer, not just an example.
+
+00:01:27.250 --> 00:01:42.786
+Here is the trap. In a matching question, draw only one line from each box. Two lines from one box earn no marks. Do not mix up encryption, which protects data, with compression, which makes files smaller.
+
+00:01:43.900 --> 00:02:03.042
+Here is a real exam question from June twenty twenty one. Eunice installs software on her laptop. We must match three utilities to their purposes. There are five purposes, so two are left over. It is three marks, one for each correct line.
+
+00:02:03.600 --> 00:02:09.934
+First, compression. It makes files smaller, so it matches reduce file sizes.
+
+00:02:10.500 --> 00:02:16.921
+Next, backup. It makes copies of files, so it matches create copies of files.
+
+00:02:17.500 --> 00:02:24.014
+Last, anti-malware. It finds and removes malicious software, so it matches protect from viruses.
+
+00:02:24.600 --> 00:02:39.021
+Two purposes are left over, block IP addresses and convert file types. They are tempting, but they match none of our three utilities. Reject them. Blocking addresses is a firewall job.
+
+00:02:39.600 --> 00:02:48.859
+Here is the exam ready answer. One line from each utility, three lines in all. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:50.000 --> 00:03:10.336
+A common mistake is to give an example when the question asks for the purpose. Compression is an example. The purpose is to manage or maintain the computer system. Another is writing that it carries out a task for the user. That describes application software.
+
+00:03:11.450 --> 00:03:33.769
+Now you try. This is from June twenty twenty three. Camille designs controllers for a games console. Defragmentation is a type of utility software. State two other types of utility software. It is two marks. Write your answer, then choose Continue to Answer.
+
+00:03:34.900 --> 00:03:47.641
+Any two utilities other than defragmentation earn the marks. For example, compression and encryption. Backup, anti-malware and disk cleanup would also be accepted. That is one mark for each.
+
+00:03:48.200 --> 00:04:01.658
+The most common wrong answer repeats defragmentation, or names an application such as a word processor. The question already gave defragmentation, so it earns nothing. A word processor is application software, not a utility.
+
+00:04:02.250 --> 00:04:12.945
+So remember the method. Ask if the job looks after the computer, match it to its utility, and for a purpose, say it manages and maintains the system.

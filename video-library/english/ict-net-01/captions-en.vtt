@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:17.152
+Idea. Look at the devices around you. Your phone plays music through headphones with no wire. It pays in a shop by touching a reader. A television gets its programmes from a dish on the roof. Each is a connection type: a way for devices to send data to each other.
+
+00:00:17.750 --> 00:00:32.427
+Wired means a cable carries the data, such as USB or Ethernet. Wireless means there is no cable. Wi Fi, Bluetooth and NFC send data as radio waves. Infra red sends it as invisible light.
+
+00:00:33.000 --> 00:00:53.819
+Wi Fi has a long range and a high bandwidth. Bandwidth is how much data a link can carry each second. Bluetooth is short range and low power, so it suits headphones or a watch. Infra red needs a clear line of sight between the two devices. NFC works over a few centimetres and is used to pay by phone.
+
+00:00:54.400 --> 00:01:06.581
+Cellular means the mobile phone network. Three G, four G and five G need a SIM card. GPS only receives signals from satellites, so it does not get you online.
+
+00:01:07.150 --> 00:01:12.589
+Questions of this type ask you to name a connection type, pick the right one, or compare two.
+
+00:01:13.700 --> 00:01:32.459
+Method. Step one: read the device and the situation. Step two: choose from the list, and never repeat a technology the question already gives you. Step three: to compare, name a property that differs, such as range, line of sight or bandwidth, and then say what it means for the user.
+
+00:01:33.050 --> 00:01:44.962
+Here is the trap. If the question asks for a wireless type, a cable such as USB gets no mark. WPA and WEP are security, not connection types.
+
+00:01:46.100 --> 00:02:02.845
+Worked example. This is a real exam question from June twenty twenty five. Vasu pays for cloud based storage. Cloud storage means files kept on servers on the internet. The question asks why Bluetooth cannot be used to reach it. Two marks.
+
+00:02:03.400 --> 00:02:09.547
+First, where is cloud storage? On servers on the internet. So can Bluetooth reach the internet?
+
+00:02:10.100 --> 00:02:19.122
+Point one. Bluetooth cannot connect a device to the internet. On its own it only links nearby devices, such as a phone and headphones.
+
+00:02:19.700 --> 00:02:30.514
+Point two is the reason. Bluetooth is short range, and it does not use the protocols the internet needs. A protocol is an agreed set of rules for sending data.
+
+00:02:31.100 --> 00:02:39.600
+A tempting answer is that Bluetooth is too slow. Reject it. Speed is not the reason. Bluetooth cannot reach the internet at all.
+
+00:02:40.150 --> 00:02:59.817
+Here is the exam ready answer. Cloud storage is on servers on the internet. Bluetooth cannot connect a device to the internet, because it only works over short distances and does not use the protocols needed to reach it. This explanation is by olevels dot com, not an official mark scheme.
+
+00:03:00.950 --> 00:03:12.211
+Common mistake. A common mistake is to write faster or better with no property. That earns nothing. Name a property, such as range or bandwidth, then say what it means.
+
+00:03:13.350 --> 00:03:31.772
+Your turn. Now you try. This is from June twenty nineteen. Ruwan wears a smartwatch when he exercises, and a health monitor sends data to it by Bluetooth. Explain why Bluetooth rather than infra red is used. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:32.900 --> 00:03:49.291
+Answer. Infra red needs a clear line of sight between the devices. Bluetooth does not, so the watch and monitor stay connected even when Ruwan moves his arm. Line of sight is not always possible when exercising, and that is the reason to give.
+
+00:03:49.850 --> 00:03:58.797
+A common wrong answer is that Bluetooth is faster. It names no property of the connection and does not answer why. It loses both marks.
+
+00:03:59.350 --> 00:04:05.917
+So remember the method. Read the situation, choose from the list, then give a property and what it means.

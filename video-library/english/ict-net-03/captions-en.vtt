@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:18.237
+Idea. Imagine your home broadband stops working, but your phone still has signal. You switch on one setting, and your laptop gets online through your phone. This is tethering. Tethering means using a smartphone's mobile broadband connection to give another device internet access.
+
+00:00:18.800 --> 00:00:33.039
+The phone is the host. The tablet or laptop is the client. The phone reaches the internet through the mobile network and a phone mast, using three G, four G or five G. That is called mobile broadband.
+
+00:00:33.600 --> 00:00:49.343
+The phone and the client can be joined in three ways. By Wi Fi, which is called a mobile hotspot. By Bluetooth. Or by a USB cable. The client then uses the phone's mobile data, so it needs no router and no fixed line.
+
+00:00:49.900 --> 00:01:04.853
+To set it up, switch on the hotspot on the phone, then choose its network name on the client. Sharing splits the phone's bandwidth, so each device can be slower. Questions of this type ask you to define tethering, describe it, or draw it.
+
+00:01:06.000 --> 00:01:26.994
+Method. Step one: name the host, a smartphone with mobile data, and the client, a tablet or laptop. Step two: name the link between them, Wi Fi hotspot, Bluetooth or USB. Step three: say the client uses the phone's mobile broadband. For a diagram, draw the internet or mast, then the phone, then the tablet.
+
+00:01:27.550 --> 00:01:38.951
+Here is the trap. Put each label on the right line. Four G belongs between the mast and the phone. Between the phone and the tablet it is Wi Fi, Bluetooth or USB.
+
+00:01:40.100 --> 00:01:57.559
+Worked example. Here is a real exam question from November twenty twenty five. Ed has a tablet but no internet connection. Billie can share the connection from her smartphone. Draw a diagram and label each component and the connectivity it would use. Three marks.
+
+00:01:58.150 --> 00:02:07.893
+Step one: find the host. Billie's smartphone has mobile data, so it is the host. Ed's tablet has no internet of its own, so it is the client.
+
+00:02:08.450 --> 00:02:15.804
+Step two: draw the components in a line. The internet, a mobile phone mast, Billie's smartphone and Ed's tablet.
+
+00:02:16.400 --> 00:02:29.572
+Step three: label each link. The mast to the smartphone is four G mobile broadband. The smartphone to the tablet is a Wi Fi hotspot. Bluetooth or a USB cable would also be right.
+
+00:02:30.150 --> 00:02:39.515
+A tempting mistake is to join the tablet straight to the internet. Reject it. Ed has no connection of his own, so the phone must sit in the middle.
+
+00:02:40.100 --> 00:02:51.341
+Here is the exam ready diagram. Every component is named, and both links are labelled. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:52.450 --> 00:03:03.510
+Common mistake. A common mistake is to say that tethering is just sharing the internet. That leaves out the key point. Say that it uses the smartphone's mobile broadband.
+
+00:03:04.650 --> 00:03:24.743
+Your turn. Now you try. This is from June twenty twenty four. Joe's laptop uses broadband, and his smartphone has mobile broadband. The laptop loses its connection. Describe one method Joe could use to keep the laptop online. Two marks. Write your answer, then choose Continue to Answer.
+
+00:03:25.850 --> 00:03:42.228
+Answer. Joe can tether his laptop to his smartphone. He switches on the hotspot on the phone and joins the laptop to it. The laptop then uses the phone's mobile broadband to reach the internet. Bluetooth or a USB cable would also work.
+
+00:03:42.800 --> 00:03:54.821
+A common wrong answer is connect the laptop to Wi Fi. The question gives no router, and it does not use the smartphone, so it loses the marks. Always use the phone's mobile data.
+
+00:03:55.400 --> 00:04:02.600
+So remember the method. Name the host and the client, name the link, and say the client uses mobile broadband.

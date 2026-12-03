@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:21.139
+Think about a school office. One person reads each instruction, does it, then moves on to the next one. In a computer, that person is the CPU. CPU stands for central processing unit, also called the processor. It carries out program instructions and processes data.
+
+00:00:21.700 --> 00:00:41.793
+The CPU works to a clock that ticks. Each tick is one cycle, and the speed is the number of cycles in one second. It is measured in hertz, written H z. One hertz is one cycle a second. A megahertz is a million. A gigahertz is a billion.
+
+00:00:42.350 --> 00:00:56.959
+A faster clock means more instructions every second. So programs open quicker, and games and video run more smoothly. But there are drawbacks: more heat, more power used, and a shorter battery life.
+
+00:00:57.550 --> 00:01:08.704
+Questions of this type ask you to state the function of the CPU, to convert a speed such as gigahertz into a number, or to explain what a faster processor means for the user.
+
+00:01:09.850 --> 00:01:32.043
+Step one: read the unit, megahertz or gigahertz. Step two: convert. Multiply megahertz by a million, and gigahertz by a billion. Step three: write the answer in full numbers or in words. Step four: for effect questions, say more instructions per second, then the result for the user.
+
+00:01:32.600 --> 00:01:42.136
+Here is the trap. Do not write only faster or quicker. Say more instructions every second, and then say what the user notices.
+
+00:01:43.250 --> 00:01:59.108
+Here is a real exam question from November twenty twenty five. Ed buys a tablet computer. We must describe what is meant by a clock speed of two point four gigahertz. Two marks.
+
+00:01:59.700 --> 00:02:12.831
+First read the unit. G means giga, which means billion. H z means per second. So two point four gigahertz means two point four billion cycles every second.
+
+00:02:13.400 --> 00:02:25.140
+Now convert. Multiply two point four by one billion. That gives two billion, four hundred million. In these questions, each cycle is one instruction.
+
+00:02:25.700 --> 00:02:37.388
+A tempting wrong route is to treat G as a million. That gives two point four million, which is a thousand times too small. Giga is a billion, so reject it.
+
+00:02:37.950 --> 00:02:45.709
+Check the marks. One mark for the number of cycles, two point four billion. One mark for saying every second.
+
+00:02:46.300 --> 00:03:02.129
+Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. A clock speed of two point four gigahertz means the processor can carry out two point four billion cycles, or instructions, every second.
+
+00:03:03.250 --> 00:03:16.546
+A common mistake is to say a processor is measured in bytes or gigabytes. Those measure storage and memory. The speed of a processor is measured in hertz, which is cycles per second.
+
+00:03:17.650 --> 00:03:37.981
+Now you try. This is from June twenty twenty three. Camille uses digital devices for work. State the number of instructions that can be executed every second by a three point two megahertz processor. Write your answer, then choose Continue to Answer.
+
+00:03:39.100 --> 00:03:50.721
+M means mega, which means million. So multiply three point two by one million. The answer is three million, two hundred thousand instructions every second.
+
+00:03:51.300 --> 00:04:03.825
+A common wrong answer is three point two billion. That treats mega as giga, so the number is a thousand times too big, and it loses the mark. Check the unit before you multiply.
+
+00:04:04.400 --> 00:04:13.194
+So remember the method. Read the unit. Convert by multiplying. Then write the answer in full, with per second.

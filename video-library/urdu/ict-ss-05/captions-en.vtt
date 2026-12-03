@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:17.264
+Imagine a drawer labelled Maths books instead of drawer three. You find things faster. A named range does this for cells. It is a block of cells given a name, and the name shows in the name box above the sheet.
+
+00:00:17.850 --> 00:00:34.725
+SUM adds numbers. PRODUCT multiplies them. COUNTIF counts the cells that meet a condition. LEN counts the characters in a cell, including spaces. Muscle Factory has thirteen letters and one space, so LEN gives fourteen.
+
+00:00:35.300 --> 00:00:51.440
+An absolute reference has dollar signs and does not change when the formula is copied. Replication copies a formula down a column. Multiple worksheets keep information organised. A header repeats text on every printed page.
+
+00:00:52.000 --> 00:00:59.885
+In Paper two, you answer short questions in a document called EVIDENCE. You name, state, describe or explain.
+
+00:01:01.000 --> 00:01:17.983
+Step one: read each question and spot the command word. Identify needs the exact name. State and give need one short point. Describe says what happens. Explain needs a benefit and a reason.
+
+00:01:18.550 --> 00:01:28.795
+Step two: for a function, say what it does, then work out the result from the cells shown. Step three: name a feature with its exact term, such as named range, not label.
+
+00:01:29.350 --> 00:01:37.908
+Step four: type each answer in EVIDENCE under its question number, then resave. Only the saved evidence is marked.
+
+00:01:39.050 --> 00:01:49.300
+Here is a real task from June twenty twenty four. There are three short questions, four marks in all. Let us look at the sheet first.
+
+00:01:49.900 --> 00:01:59.196
+Here is the extract. Label A points to the name box, which reads CAR_INFORMATION. The cells below it, from A one to C five, are selected.
+
+00:01:59.750 --> 00:02:10.297
+Part one. A name given to a block of cells is a named range. Write exactly that. Do not write cell reference or label, which are not the specification term.
+
+00:02:10.850 --> 00:02:23.475
+Part two. Think about what happens if all the data sits on one sheet. It becomes crowded and hard to find things. So separate sheets keep each topic apart.
+
+00:02:24.050 --> 00:02:33.889
+Part three needs two marks. A tempting answer is just, replication is quicker. Reject it, because it is a benefit with no reason.
+
+00:02:34.450 --> 00:02:51.388
+So the full answer is: named range. Multiple worksheets stop one sheet being cluttered. Replication saves time because the formula is keyed in once, and it also reduces errors. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:52.500 --> 00:03:05.508
+The most common mistake is saying a function counts, without saying what it counts. COUNTIF counts only the cells that meet the condition, and the answer must say so.
+
+00:03:06.650 --> 00:03:19.568
+Now you try. This is from November twenty twenty one. Look at the small spreadsheet in the question. Write your answer, then choose Continue to Answer.
+
+00:03:20.700 --> 00:03:30.518
+Here is Figure one redrawn. LEN counts every character in cell A one, including the spaces. The answer is twenty six.
+
+00:03:31.100 --> 00:03:43.842
+PRODUCT multiplies everything it is given. It multiplies the numbers in A four to C four, which are four, three and three, and then also multiplies by two. Thirty six times two is seventy two.
+
+00:03:44.400 --> 00:03:52.032
+For the benefit, say a function saves time, or it simplifies a long formula. One clear benefit is enough.
+
+00:03:52.600 --> 00:04:01.009
+A common wrong answer to part one is twenty two, counting only the letters. LEN counts the four spaces too, so that loses the mark.
+
+00:04:01.600 --> 00:04:09.420
+So remember the method. Spot the command word, say what the function does, work out the result, and give a reason with because.

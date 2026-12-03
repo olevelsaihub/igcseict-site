@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:20.114
+Think of a class register with every student listed. You only want the students called Sol, so you look at those rows and skip the others. A filter does this. It shows only the rows that match and hides the rest. It does not delete them.
+
+00:00:20.700 --> 00:00:33.571
+Filtering is for rows. Hiding is for columns. To show only some columns, you hide the others. The column letters stay visible, so a marker can see what is hidden.
+
+00:00:34.150 --> 00:00:46.257
+For two conditions, such as forty five minutes and the instructor Sol, filter two different columns, one after the other. Both filters stay on, so a row must match both to be shown.
+
+00:00:46.850 --> 00:00:54.011
+In Paper two, you save the file under a new name, filter the rows, then hide the columns you were not asked for.
+
+00:00:55.150 --> 00:01:06.746
+Step one: save the spreadsheet under the file name given, before you change anything. Step two: click a cell in the heading row and turn on the filter.
+
+00:01:07.300 --> 00:01:16.626
+Step three: open the arrow for each column in the condition, and tick only the value asked for. Every condition in the sentence needs its own filter.
+
+00:01:17.200 --> 00:01:27.033
+Step four: select the columns not asked for, right click the letters, and choose Hide. Step five: check, then resave.
+
+00:01:28.150 --> 00:01:43.831
+Here is a real task from November twenty twenty three. Clara runs fitness classes. You filter classes by length and instructor, then show only three columns. Four marks.
+
+00:01:44.400 --> 00:01:55.972
+First, save the spreadsheet as FILTER. Here is the INFORMATION worksheet, drawn with example rows. It has five columns: class ID, class, minutes, cost and instructor.
+
+00:01:56.550 --> 00:02:02.023
+Click a heading cell and turn the filter on. An arrow appears on every heading.
+
+00:02:02.600 --> 00:02:14.269
+On the minutes column, tick only forty five. On the instructor column, tick only Sol. Three rows are left, shown highlighted: C one, C three and C six.
+
+00:02:14.850 --> 00:02:25.162
+A tempting shortcut is to filter only the minutes. Reject it, because Mia's forty five minute class would stay in the list. Both conditions are needed.
+
+00:02:25.750 --> 00:02:36.499
+Now select the class column and the minutes column, right click their letters, and choose Hide. Only class ID, cost and instructor remain, which is what the question asked for.
+
+00:02:37.050 --> 00:02:46.747
+This is the result: three columns, three rows. Resave FILTER. This explanation is by olevels dot com, not an official mark scheme.
+
+00:02:47.850 --> 00:03:01.224
+The most common mistake is deleting the unwanted rows or columns. A filter and Hide keep the data safe, and the question asks for them. Deleting loses the marks.
+
+00:03:02.350 --> 00:03:18.156
+Now you try. This is from June twenty twenty four. Maria wants to see the Large SUVs hired for a set number of days. Write your answer, then choose Continue to Answer.
+
+00:03:19.300 --> 00:03:32.066
+Save as FILTER. Turn on the filter. On the car type column, tick only Large SUV. On the number of days hire column, tick only seven.
+
+00:03:32.650 --> 00:03:44.371
+Select every column except client ID and total cost. Right click the letters, and choose Hide. Then resave FILTER, because marks are given for the saved file.
+
+00:03:44.950 --> 00:03:54.625
+A common wrong answer is filtering only the car type. Large SUVs hired for other numbers of days stay visible, so the filter mark is lost.
+
+00:03:55.200 --> 00:04:02.707
+So remember the method. Save, switch on the filter, tick the values, hide the other columns, and resave.
