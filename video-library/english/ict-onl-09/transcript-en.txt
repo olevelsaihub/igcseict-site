@@ -1,11 +1,21 @@
-Idea. Think of a school noticeboard where anyone can pin a note and others can reply. An online community is the same idea on the internet. It is a group of people who share, talk or work together online. There are many types. Each type has its own job. A wiki is edited by many users, and it keeps a page history. A forum is for threaded discussions. A blog is a dated set of posts, with comments from readers. Social bookmarking lets users save, tag and share links. A social network has features. A profile says who you are. A friends list links you to people. You can like, comment, share and tag. A feed shows you new posts. Features change reach. Reach means how many people see a post. When someone shares a post, their own friends see it as well, so the reach grows. Questions on this topic ask you to choose the right type for a purpose, name a feature, or describe a feature and its benefit.
-
-Method. Step one: pick the type that fits the purpose. Step two: name the feature, such as share, tag, thread, edit or comment. Step three: say what users do with it. Step four: give the benefit. Here is the trap. Do not repeat what the question already names. Writing sharing for a video sharing site earns nothing, because the name says it. And do not use a wiki to save links. That is social bookmarking.
-
-Worked example. Here is a real exam question from June twenty twenty four. Joe posts a link to his radio shows on an online community. Describe one way the features of an online community can improve the reach of his post. It is worth two marks. Describe needs a feature and then what it does. So we plan one pair: the feature, then the result for reach. The feature is sharing. Another user can share Joe's post to their own page. Now the result. The post is seen by that friend's own friends and followers, who are outside Joe's own community. More people see it. A tempting wrong route is to write that the post becomes popular. That names no feature, so it earns nothing. Reject it, and name sharing first. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. Other users can share the post, so that it is seen by their friends and followers, who are outside Joe's own community.
-
-Common mistake. A common mistake is to write sharing as a feature of a video sharing site. The name already says it, so it earns no mark. Choose a different feature, such as comments or playlists.
-
-Your turn. Now you try. This is from November twenty twenty. Kasuni studies online. Describe how the key features of social bookmarking could be used by students completing a research project. It is four marks. Write your answer, then choose Continue to Answer.
-
-Answer. Students store the URLs of useful pages in one place. Feature one: tagging. They add keywords to each saved link, so they can find their sources again by topic. Feature two: sharing. Group members can see each other's saved links, so nobody repeats the same search. A common wrong answer is that students can search the web. That is a search engine, not a feature of social bookmarking, so it loses the marks. So remember the method. Pick the type, name the feature, say what users do with it, then give the benefit.
+Think about a big school ground at break time. Many groups, and each group does something different. Online, these groups are called communities. People join them to share things, and to meet others who like the same things.
+In the exam, you write: social network... wiki... forum... and blog.
+You post a photo, and all your friends see it. A social network lets you like, share, and comment. In the exam, you write: Like... Share... Comment... and Tagging.
+And one post can reach many people, even in other cities. In the exam, you write: reach a wider audience, because people can share them.
+A wiki is like a class chart that everyone may fix. In the exam, you write: users have edit rights to all wiki content, and the content is linked together by hyperlinks.
+A blog is like a diary that anyone can read. The newest page is on top, and the oldest is at the bottom. In the exam, you write: timeline of posts.
+A game with friends teaches teamwork, because you must talk and plan together. In the exam, you write: people can work as a team, to develop collaboration skills. Collaboration means working together.
+Copy these into your notes. The types: social network, wiki, forum, blog, video sharing, social bookmarking.
+The features are like, share, comment and tagging. And the benefit: reach a wider audience.
+Now, the method. Step one. Read the story, and name the community type that fits it.
+Step two. Name the feature, like edit rights, or tagging, or a timeline of posts.
+Step three. Say what the feature lets users do. That is the second mark. Do not stop after the name.
+Exam trap! Social media is not accepted for social network. Write social network.
+And on a describe question, a feature alone is only one mark. Users have edit rights... that is the first mark. To all wiki content... that is the second.
+Now, a real exam question, from June twenty twenty-two, Paper one. Describe one key feature of a wiki that is different from the key features of a forum. Two marks.
+Let us work it out. A forum is a timeline of posts. In a wiki, you can edit what others wrote. That is the feature.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-one, Paper one. State two key features of a blog that are different from the key features of a website. Two marks.
+Say your answers. When you are ready, choose Continue to Answer.
+Answer. Any two from these. A timeline of posts... presented in reverse chronological order... a single page... or dynamic and interactive. Perfect!
+Remember. Name the type, then the feature. Then say what it lets users do.

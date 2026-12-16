@@ -1,11 +1,21 @@
-Idea. Think about the internet at home and on a train. At home, a cable or a fibre line comes into the building. On the train, your phone gets online with no cable at all. Fixed broadband reaches a building through a cable or fibre line, so it is tied to one place. It usually gives a higher, steadier bandwidth and a lower latency. Mobile broadband gives internet access over the mobile phone network. It uses a SIM, radio waves and a phone mast. It works on the move, and where there is no cabled line. But it needs signal coverage, and the data can cost more. A cellular network is the network of masts and cells that the mobile phone system uses. Three G, four G and five G are generations of it. Four G has greater bandwidth and lower latency than three G, and five G improves on four G again. Here are fixed and mobile side by side. Questions of this type ask how a connection gives access, why four G beats three G, or which suits a traveller or a village.
-
-Method. Step one: say which connection is meant, and how it reaches the user. That is a cable or fibre line, or the phone network and masts. Step two: give a feature, such as portability, bandwidth, latency, cost or coverage. Step three: for explain, add the cause, joined by because. For a discussion, give a benefit and a drawback for each connection. Link each one to the scenario, such as a travelling musician or a rural village. Then end with a reasoned conclusion. Here is the trap. Write about how the connection works. Do not write about the benefits of having the internet, such as sharing files.
-
-Worked example. Here is a real exam question from June twenty twenty five. Viren pays for cloud based storage. Explain why four G is a better choice than three G to access it. Two marks. Plan the marks. Two marks means a benefit for Viren, and then the cause of that benefit. The benefit is that files in cloud storage are accessed and transferred faster, or with less delay. The cause is that four G has a greater bandwidth than three G. So more data can be sent each second. A tempting answer is that four G is better because it is wireless. Reject it. Three G is wireless too, so it is not a difference. Use bandwidth instead. Here is the exam ready answer. Files in cloud storage can be accessed and transferred faster over four G, because four G has a greater bandwidth than three G, so more data can be sent each second. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say four G is faster, with no reason. Always add the cause. Four G transfers faster because it has a greater bandwidth, or a lower latency.
-
-Your turn. Now you try. This is from November twenty twenty four. Jan buys a new computer. Describe how four G allows people to work from anywhere. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Four G is mobile broadband. A laptop or phone connects to the mobile phone network through a phone mast, using a SIM. It needs no Wi Fi and no cabled line, so people can get online and work from anywhere with coverage. A common wrong answer is that they can use cloud storage and share files. That describes the internet, not how four G gives access, so it loses the marks. So remember the method. Say how the connection reaches the user, give a feature, then add the cause.
+Think of the internet at home, on your father's laptop. A cable comes into the house... and it stays in the house. You cannot carry it onto a train.
+In the exam, you write about broadband: bandwidth and latency... and stability. Bandwidth is the data each second. Latency is the delay. And digging cables into a village is costly. Cost of infrastructure.
+Now, on a train, your phone is still online, with no cable at all. It talks by radio waves to a tall phone mast.
+In the exam, you write: the mobile phone network... provides access to the Internet. Three G, four G and five G are the generations of that network. A bigger number is newer.
+So it works while you travel, in a car or on a bus, or in a village where nobody has laid a cable. In the exam, you write: access the Internet when on the move... and lack of wired infrastructure.
+Why is four G better than three G? Think of a road. A wider road lets more cars through every second.
+In the exam, you write: it has greater bandwidth. That gives quicker access to files... faster data transfer speeds... and lower latency.
+Copy these exam words into your notes. Broadband: bandwidth and latency... and stability.
+Mobile broadband: you access the Internet when on the move, using the mobile phone network.
+Now, the method. Step one. Say how the connection works. A cable line... or the mobile phone network.
+Step two. Give a feature. Bandwidth, latency, on the move, or lack of wired infrastructure.
+Step three. For an explain question, add the cause. Quicker access to files, because it has greater bandwidth.
+Exam trap! If the question asks how four G lets people work anywhere, do not write the benefits of four G. Fast speeds do not earn the mark. The mark is: access the internet without needing Wi-Fi. Wi-Fi is the wireless signal inside a building.
+And do not write what the internet can do, like cloud storage, or working with colleagues. Say what the connection uses: the mobile broadband network.
+Now, a real exam question, from June twenty twenty-five, Paper one. Explain why 4G is a better choice than 3G to access cloud storage. Cloud storage means keeping your files on the internet, not on your device. Two marks.
+Two marks means a benefit, and then the cause. The benefit is quicker access to files. The cause is that it has greater bandwidth.
+That is the mark scheme.
+Your turn! Describe how mobile broadband can be used to provide access to cloud-based services. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The mobile phone network... provides access to the Internet. Two marks!
+Remember. Say how the connection works. And four G has greater bandwidth than three G.

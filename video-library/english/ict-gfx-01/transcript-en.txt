@@ -1,11 +1,24 @@
-Idea. Zoom in on a photo on your phone until it goes blocky. Each block is a pixel, a tiny coloured square. An image made from a grid of pixels is called a bitmap. A vector image is different. It is made from shapes, such as lines, curves and rectangles, stored as mathematical descriptions. The computer redraws the shapes at any size you ask for. This gives each type its strengths. Enlarge a bitmap, and it looks blocky. Enlarge a vector, and it stays sharp. Bitmaps suit photos. Vectors suit logos, and their files are usually small. In Paper two, you may be asked to give a feature, a benefit or a drawback of one type. Or to explain why a type suits a logo or a photo. Give needs a short statement. Explain needs the feature and its result.
-
-Method. Step one: decide which type the question is about, and what it is used for, a logo or a photograph. Step two: pick one clear feature of that type, such as made of pixels, or resizes without losing quality. Step three, for an Explain question: add the result for the user, using because or so. Step four: link it to the use in the question, such as a logo printed on many documents. The trap is giving the same idea twice in a Give two answer, such as scalable and can be enlarged. That is one idea, so it earns one mark.
-
-Worked example. Here is a real task from June twenty nineteen. Simon runs a diving company, and needs a logo for his documents. Explain one drawback of using a bitmap image for a logo. Two marks. The word is bitmap, so the feature is the pixels. The word is logo, so the use is a picture that is resized for many documents. Put those together to find the drawback. A tempting wrong route is to write that a bitmap is poor quality. Reject it. It is vague, and a bitmap can be very sharp. You must say what happens when it is enlarged. Now write it. The drawback is that the logo looks blocky or blurred when it is made bigger. The reason is that a bitmap is made of pixels, so enlarging it only stretches them. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is mixing up the two types. A student writes that a bitmap is made from shapes and formulas. That is a vector, so the answer is wrong.
-
-Your turn. Now you try. This is from June twenty twenty five. Kimora owns a cruise company and needs a logo. Give two reasons why a logo is usually created using vector graphics. Write your answer, then choose Continue to Answer.
-
-Answer. Two different reasons. One: a vector can be made bigger or smaller with no loss of quality, so one logo fits a small card and a large sign. Two: vector files are usually small, and each shape can be edited on its own. A common wrong answer is that vector images are better quality. That is too vague. A vector is not sharper at its normal size. The point is that it does not lose quality when resized. So remember the method. Name the type, give one clear feature, then add the result for the user.
+Zoom in on a photo on your phone... until it goes blocky. Each block is a pixel, a tiny coloured square.
+In the exam, you write: bitmap images are made up of tiny dots called pixels. And when you make them bigger, the dots only stretch. Bitmap images are pixelated when enlarged.
+And every pixel must be stored. So bitmap images have a large file size. They take up more storage space.
+A vector image is different. Think of a cricket team badge, drawn with a circle and a square. The computer does not store dots. It stores the shapes. In the exam, you write: made up of lines, curves, points, shapes.
+Each shape is saved as a few numbers. In the exam, you write: based on mathematical equations. It uses co-ordinates. Co-ordinates are numbers that give a position, like a seat number in the cinema.
+Now the same badge on a small cap... and on a huge stadium banner. A vector stays sharp. In the exam, you write: the image can be enlarged without loss of quality.
+It can also be made smaller without loss of detail. And with only shapes to store, it has a small file size.
+So which one for a holiday photo? A photo has thousands of colours and tiny details. In the exam, you write: bitmap images look realistic, as they represent lots of colours.
+But a vector has a limit. It is less suitable for complex graphic displays, and has limited colour options.
+Copy these exam words. Bitmap: tiny dots called pixels... pixelated when enlarged... a large file size.
+Vector: shapes, mathematical equations... enlarged without loss of quality... and a small file size.
+Now, the method, in the software. Step one. Open the document the question names, and click in the answer box.
+Step two. Find the type... bitmap or vector... and the use. A logo, or a photograph.
+Step three. Type the feature. For an explain question, add the result. Then save the document again.
+Exam trap! In a give two answer, larger and smaller are one idea. Resizing. You still need a different second reason.
+And do not mix the two types up. Shapes and equations belong to the vector. Pixels belong to the bitmap.
+Now, a real exam question, from November twenty twenty-one, Paper two. Explain one reason why bitmaps are suitable for photographic images. Two marks.
+We answer in the document. Type the reason, then because. A photograph needs detail. Detail comes from a high pixel count.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-five, Paper two. Give two reasons why a logo is usually created using vector graphics. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Reason one, a logo gets resized. It can be made larger without distortion... or made smaller without loss of detail.
+Reason two, a different idea. It has a small file size. Perfect!
+Remember. Bitmap means pixels. Vector means shapes. Give the feature, then the result for the use.

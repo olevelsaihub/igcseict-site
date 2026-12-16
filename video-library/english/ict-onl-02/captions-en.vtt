@@ -1,52 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:19.954
-Idea. Your front door has a lock, so only people with a key can come in. Computers need locks too. Access control means controlling who can get into a device, an account or a file. There are several methods: passwords, PINs, biometrics, two step checks, CAPTCHA tests and file permissions.
+00:00:01.200 --> 00:00:12.529
+Think about your front door. It has a lock, so only people with a key can come in. A computer needs a lock too! In the exam, you write: Password.
 
-00:00:20.550 --> 00:00:34.927
-A strong password has at least eight characters. It mixes upper and lower case letters, numbers and symbols. It is not a common word or a personal detail. A single dictionary word, such as aeroplane, is weak.
+00:00:13.129 --> 00:00:23.143
+A strong password is not easy to guess. In the exam, you write: minimum eight characters. And a mixture of letters and numbers.
 
-00:00:35.500 --> 00:00:50.847
-A PIN works by comparison. The system stores the PIN. The number you enter is compared with it. Access is allowed only if they match. Biometrics use a unique body feature, such as a fingerprint or face.
+00:00:23.743 --> 00:00:31.852
+Your pet's name is easy to guess. In the exam, you write: not a recognisable word or name.
 
-00:00:51.400 --> 00:01:10.157
-Compare biometrics with passwords. A password needs no extra hardware, and can be changed if it is stolen. A biometric is hard to copy or steal, but it needs a scanner and it cannot be changed. Questions of this type ask how a method protects data, or which is better.
+00:00:32.802 --> 00:00:44.695
+A phone also has a PIN. The phone keeps your secret number. When you type a number, it checks yours against the secret one. In the exam, you write: PIN is stored.
 
-00:01:11.300 --> 00:01:31.368
-Method. Step one, name the access method. Step two, say what the user gives: something known, something held, or something physical. Step three, explain the check. For permissions, name the right, such as read only, and say what others can and cannot do. For compare questions, give an advantage with a reason.
+00:00:45.295 --> 00:00:58.661
+Then the phone compares. In the exam, you write: user input is compared. If it is a match, data is accessible. If not... no data access.
 
-00:01:31.950 --> 00:01:40.135
-Here is the trap. Never say biometrics cannot be hacked. They are harder to copy, but not impossible. Choose careful words.
+00:00:59.611 --> 00:01:11.077
+What if you use your own body? Your finger and your face are only yours. In the exam, you write: fingerprint recognition... and facial recognition.
 
-00:01:41.250 --> 00:01:56.811
-Worked example. Here is a real exam question from June twenty twenty five. Viren is choosing a new laptop. He ensures data is secure. We must explain one reason why biometrics are more secure than passwords. Two marks.
+00:01:11.677 --> 00:01:24.396
+Banks also send a code to your phone. Only you hold that phone. In the exam, you write: a second form of authentication. Authentication means proving who you are.
 
-00:01:57.400 --> 00:02:03.223
-The command word is explain, so I need a reason and a cause. One linked sentence will do.
+00:01:25.346 --> 00:01:39.306
+In class, the teacher lets you read the notice board, but not change it. In the exam, you write: read-only access. Users cannot alter, edit or delete the data.
 
-00:02:03.800 --> 00:02:10.219
-Step two, the advantage. Biometrics are harder to copy or steal than a typed password.
+00:01:39.906 --> 00:01:49.696
+But if everyone can write, someone can spoil it. In the exam, you write: accidental, malicious or unauthorised changes.
 
-00:02:10.800 --> 00:02:20.973
-Step three, the cause. Biometrics use a unique physical feature of the user, such as a fingerprint or a face. That is why they are hard to copy.
+00:01:52.096 --> 00:02:01.709
+Copy these into your notes. Strong password: minimum eight characters, a mixture of letters and numbers, not a recognisable word.
 
-00:02:21.550 --> 00:02:29.602
-A tempting wrong route is to write that biometrics are better. It is the question's own word, with no reason. Reject it.
+00:02:02.309 --> 00:02:07.256
+PIN: the input is compared... and access only on a match.
 
-00:02:30.200 --> 00:02:47.731
-Here is the exam ready answer. Biometrics are harder to copy or steal than a password, because they use a unique physical feature of the user, such as a fingerprint or face. This explanation is by olevels dot com, not an official mark scheme.
+00:02:09.656 --> 00:02:17.438
+Now, the method. Step one. Name the method, like password, PIN, or fingerprint recognition.
 
-00:02:48.850 --> 00:03:05.232
-Common mistake. A common mistake is to write only that a strong password is long. You must give detail. At least eight characters, a mix of upper and lower case letters, numbers and symbols, and not a common word. Each separate feature earns a mark.
+00:02:18.038 --> 00:02:25.483
+Step two. Say how the check works. The input is compared, and access is allowed only on a match.
 
-00:03:06.350 --> 00:03:23.395
-Your turn. Now you try. This is from June twenty twenty five, the regional paper. Vasu ensures data is secure. Explain one advantage of using passwords rather than biometrics. Two marks. Write your answer, then choose Continue to Answer.
+00:02:26.083 --> 00:02:31.796
+Step three. Give the reason, with the word because. Say what it stops.
 
-00:03:24.500 --> 00:03:40.560
-Answer. The advantage: passwords need no extra hardware. The cause: they are typed on the keyboard, but biometrics need a scanner. Another correct pair is that a password can be changed if it is stolen, but a fingerprint cannot be changed.
+00:02:34.196 --> 00:02:43.250
+Exam trap! Memorable is not a feature of a strong password. An easy to remember password is easy to guess.
 
-00:03:41.150 --> 00:03:53.723
-A common wrong answer is that passwords are more secure. That is the opposite of the usual view, and it has no cause, so the mark is lost. Choose cost, hardware or being able to change it.
+00:02:43.850 --> 00:02:51.549
+And a CAPTCHA test is for humans. In the exam, you write: human readable, not machine readable.
 
-00:03:54.300 --> 00:04:02.011
-So remember the method. Name the method. Say what the user gives and how the check works. Then give the reason with because.
+00:02:53.949 --> 00:03:03.579
+Now, a real exam question, from June twenty twenty-two, Paper one. Give two features of a strong password. Two marks.
+
+00:03:04.179 --> 00:03:10.164
+Two features means two marks. I think of length... and of the mix of characters.
+
+00:03:10.764 --> 00:03:12.422
+That is the mark scheme.
+
+00:03:14.822 --> 00:03:27.417
+Your turn! A real question, from June twenty twenty-five, the regional Paper one R. Explain one advantage of using passwords rather than biometrics. Two marks.
+
+00:03:28.017 --> 00:03:32.264
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:37.664 --> 00:03:48.848
+Answer. Passwords are easier to manage, because passwords can be updated or changed. Biometrics are fixed. They cannot be changed.
+
+00:03:49.448 --> 00:03:57.515
+Remember. Name the method, then say how the check works. Always give the reason with because.

@@ -1,52 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.509
-Idea. Think about doing homework at your desk. Your desk holds the books you are using right now. When you finish, you clear the desk. A computer has a desk too. It is called main memory, and it holds the programs and data the processor is using at this moment.
+00:00:01.200 --> 00:00:08.496
+Think about your study desk. When you do homework, you keep the books you need right now... on the desk.
 
-00:00:17.100 --> 00:00:31.626
-There are two types of main memory. RAM stands for Random Access Memory. ROM stands for Read Only Memory. Random means any place in the memory can be reached directly. It does not mean chosen by chance.
+00:00:09.096 --> 00:00:23.537
+A computer has a desk too! In the exam, you write: main memory. It stores the data and instructions for the CPU. The CPU is the brain of the computer... the part that does the work.
 
-00:00:32.200 --> 00:00:51.078
-RAM is volatile. Volatile means its contents are lost when the power is turned off. ROM is non volatile, so its contents stay. ROM also cannot normally be changed. That is why it holds the start up instructions, which the computer needs every time it is switched on.
+00:00:24.137 --> 00:00:34.914
+There are two types of main memory. RAM... stands for Random Access Memory. And ROM... stands for Read Only Memory.
 
-00:00:51.650 --> 00:01:01.739
-Questions of this type ask you to name RAM or ROM, give a characteristic, or explain how a characteristic affects what the memory is used for.
+00:00:35.864 --> 00:00:45.720
+RAM is like a whiteboard. You write on it, rub it out, and write again. In the exam, you write: RAM can be changed.
 
-00:01:02.850 --> 00:01:22.977
-Method. Step one: write the full name if it is asked. Step two: choose a characteristic, such as volatility, or whether the contents can change. Step three: say what it means, then link it to the use. For example, volatile, so data is lost without power, so RAM only holds work in progress.
+00:00:46.320 --> 00:00:50.884
+But when the light goes... everything on the RAM is wiped clean.
 
-00:01:23.550 --> 00:01:39.709
-Here is the trap. RAM is volatile and ROM is non volatile is only one characteristic, seen from two sides. It earns marks once. For a second characteristic, pick a different idea, such as ROM cannot be changed.
+00:00:51.484 --> 00:00:52.628
+Like load shedding.
 
-00:01:40.850 --> 00:01:59.910
-Worked example. Here is a real exam question from November twenty twenty. Sachini is buying a laptop. The question says RAM can be increased, so we cannot use that. We must describe how two other characteristics of RAM and ROM affect their use. Four marks.
+00:00:57.228 --> 00:01:03.871
+In the exam, you write: RAM is volatile. The contents are lost when not powered.
 
-00:02:00.500 --> 00:02:06.855
-Four marks means two characteristics, and each one needs its effect on use. So we plan two pairs.
+00:01:04.471 --> 00:01:15.599
+ROM is like the words printed in your textbook. You can read them... but you cannot change them. In the exam, you write: ROM cannot be changed.
 
-00:02:07.450 --> 00:02:19.555
-Characteristic one. RAM is volatile, so its contents are lost when the power is turned off. This means RAM is only used for the programs and data being used at the moment.
+00:01:16.199 --> 00:01:29.590
+And the print is still there tomorrow, even with no light. In the exam, you write: ROM is non-volatile. Data is retained when the power is off. Retained means kept.
 
-00:02:20.150 --> 00:02:31.583
-Characteristic two. ROM cannot be changed by programs. This means it is used to hold the fixed start up instructions, which must be there every time the computer starts.
+00:01:30.540 --> 00:01:36.301
+So what is kept in ROM? The first instructions a computer needs when you press the power button.
 
-00:02:32.150 --> 00:02:46.535
-A tempting wrong route is to write ROM is non volatile as the second characteristic. It sounds new, but it is the same idea as RAM being volatile. Reject it, and use cannot be changed instead.
+00:01:36.901 --> 00:01:38.526
+Like switching on a laptop.
 
-00:02:47.100 --> 00:02:57.819
-Here is the exam ready answer. Two characteristics, each with its effect on use. This explanation is by olevels dot com, not an official mark scheme.
+00:01:42.926 --> 00:01:51.435
+In the exam, you write: ROM is used to store startup instructions. There is no need for the instructions to change.
 
-00:02:58.950 --> 00:03:13.200
-Common mistake. A common mistake is to mix up RAM and storage. RAM does not keep your saved files. Files are saved on storage, such as a hard disk, because storage keeps data without power.
+00:01:52.035 --> 00:02:03.384
+And why is RAM called random? It does not mean by chance. The computer can jump straight to any place, like opening a book straight at page fifty.
 
-00:03:14.300 --> 00:03:35.989
-Your turn. Now you try. This is from June twenty twenty four. Joe streams a radio show. His computer has eight gibibytes of RAM, and each recording uses three hundred mebibytes. State two benefits of using storage, rather than RAM, to save the radio shows. Write your answer, then choose Continue to Answer.
+00:02:03.984 --> 00:02:12.808
+In the exam, you write: data does not have to be stored sequentially. Sequentially means in order, one after another.
 
-00:03:37.100 --> 00:03:54.883
-Answer. Benefit one: storage is non volatile, so the shows are kept when the computer is turned off. Benefit two: storage holds much more than RAM, so many more shows can be saved. Eight gibibytes of RAM would fill up after about twenty seven recordings.
+00:02:15.208 --> 00:02:21.378
+Copy these exam words into your notes. RAM: volatile... and it can be changed.
 
-00:03:55.450 --> 00:04:03.843
-A common wrong answer is storage is faster. RAM is faster than storage, so that answer is wrong and loses the mark.
+00:02:21.978 --> 00:02:28.016
+ROM: non-volatile, it cannot be changed... and it stores the startup instructions.
 
-00:04:04.400 --> 00:04:11.333
-So remember the method. Name the memory, give a characteristic, then link it to what the memory is used for.
+00:02:30.416 --> 00:02:35.319
+Now, the method. Step one. Find the clue in the question.
+
+00:02:35.919 --> 00:02:48.494
+Step two. Power lost, or data in use... that is RAM. Startup, kept when the power is off, never changed... that is ROM.
+
+00:02:49.094 --> 00:02:57.665
+Step three. Write the exam word, and what it means. Volatile... so the contents are lost when not powered.
+
+00:03:00.065 --> 00:03:08.736
+Exam trap! Random does not mean by chance. The mark is: data does not have to be stored sequentially.
+
+00:03:09.336 --> 00:03:18.307
+And on a describe question, one word is not enough. Volatile is one mark. What it means is the second mark.
+
+00:03:20.707 --> 00:03:36.991
+Now, a real exam question, from June twenty twenty-five, Paper one. State one reason why read only memory is used to store the program needed to load the operating system. The operating system is the main program that runs the computer.
+
+00:03:37.591 --> 00:03:47.550
+Read only memory is ROM. This program is needed at startup... so it must still be there after the power was off. ROM is non-volatile.
+
+00:03:48.150 --> 00:03:49.808
+That is the mark scheme.
+
+00:03:52.208 --> 00:04:06.174
+Your turn! A smart TV is unplugged. Part A. State the type of memory that loses its data. Part B. State the type of memory that stores the TV's startup instructions.
+
+00:04:06.774 --> 00:04:11.125
+Say your answers. When you are ready, choose Continue to Answer.
+
+00:04:16.525 --> 00:04:26.761
+Answer. Part A is RAM, because RAM is volatile. Part B is ROM, because ROM is non-volatile. Perfect!
+
+00:04:27.361 --> 00:04:35.186
+Remember. RAM is volatile. ROM is non-volatile, and it stores the startup instructions.

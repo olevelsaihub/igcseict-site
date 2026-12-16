@@ -1,11 +1,20 @@
-Idea. Think of sending a video to a friend. Sometimes it arrives in seconds. Sometimes it takes ages. What changed? Data transfer speed is how quickly data moves from one device to another. Several things can change it. A wireless signal gets weaker the further a device is from the access point. Walls and floors weaken it too. A weak signal means some data packets are lost or damaged. A packet is a small piece of data. Lost packets must be sent again, and that slows the transfer. Interference is unwanted signals from other electrical equipment, such as a microwave oven. It can corrupt data in the air or in a cable. Long copper cable weakens the signal. Fibre optic cable sends data as light and is faster than copper. Shielded cable has a metal layer that blocks interference. A larger file has more data to send, so it takes longer. Compression reduces file size, by storing the data more efficiently or removing data that is not needed. The file is then quicker to send and uses less storage. Some compression loses quality.
-
-Method. Step one: name the factor, such as distance, obstacles, interference, cable type or file size. Step two: give the mechanism, which is why that factor changes the speed. For example, a weaker signal means packets are lost and sent again. Step three: for compression, say the file size is reduced, then give the gain. Here is the trap. If the question already says the transfer is quicker or slower, saying it again earns nothing. Write the cause instead.
-
-Worked example. Here is a real exam question from June twenty twenty three. Camille uploads photographs through a wireless access point. Explain one reason why moving closer to the access point reduces transfer time. Two marks. The question already says the time is reduced. So I must not just write that it is faster. I need the reason. Step one: what changes when Camille moves closer? The signal gets stronger. Step two: what does a stronger signal do to the data? Fewer data packets are lost or damaged. So fewer packets need to be sent again, and that saves time. A tempting answer is that moving closer makes the upload faster. Reject it. That only repeats the question, so it earns no mark. Here is the exam ready answer. The signal gets stronger when Camille is nearer the access point. This means fewer data packets are lost or damaged, so the data does not need to be sent again. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say that shielded cable conducts better. It does not. The shield blocks interference, so fewer errors happen and less data is sent again.
-
-Your turn. Now you try. This is from November twenty twenty. Kasuni needs to submit her project file online. Explain why she compresses her file before uploading it. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Compression reduces the size of the file. A smaller file has less data to send, so it uploads more quickly. It also uses less bandwidth and less storage. A common wrong answer is just that compression makes the file smaller. That is only the first half. It earns one mark. Add the gain, such as a quicker upload. So remember the method. Name the factor, give the mechanism, then state the gain. For compression, the size is reduced, so there is less to send.
+Think of your mother calling you from the far end of the street. The further away, the weaker her voice. So you shout, please say that again! Your phone does the same thing. It asks the router to send the missing pieces again, and that takes extra time.
+In the exam, you write: a signal degrades... it gets weaker as it travels. So more packets of data have to be requested again. A packet is a small piece of data.
+A thick wall can block the signal. And a microwave oven can mess it up. In the exam, you write: physical blockages... and electromagnetic signals from other sources. These can cause the signal quality to be degraded.
+Now packing a school bag. Too many books... and it is heavy and slow. Take out the extra, and the bag is small and light.
+In the exam, you write: compression reduces the file size... so there is less data to transfer, and it is sent more quickly. A file is one saved thing, like a photo.
+A small file also fits more photos on your phone. In the exam, you write: she can store, or take, more photos.
+Copy these exam words into your notes. Factors: range or distance... interference... physical blockages... and bandwidth.
+Compression: it reduces the file size, so it is sent more quickly... with less data to transfer.
+Now, the method. Step one. Name the factor. Is it distance, a wall, or another signal?
+Step two. Give the cause. More packets are requested again... because the signal degrades.
+Step three. For compression, say it reduces the file size... so there is less data to transfer.
+Exam trap! The question already says it is quicker. If you only write speed, or latency... that repeats the question. Write the cause.
+Another trap. Do not write the strength of the connection. Write signal strength. Those exact words earn the mark.
+Now, a real exam question, from June twenty twenty-three, Paper one. Explain one reason why moving closer to the wireless access point reduces transfer time. The access point is the box that sends out the Wi-Fi. Two marks.
+The question already says it is quicker, so I need the cause. Closer means a stronger signal. So the data does not have to be sent again.
+That is the mark scheme.
+Your turn! Kasuni needs to submit her project file online. Explain why Kasuni compresses her file before uploading it. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Compression reduces the file size... meaning it uploads more quickly. Two marks! First the file gets smaller. Then comes the gain.
+Remember. Name the factor, and give the cause. Compression reduces the file size, so there is less data to transfer.

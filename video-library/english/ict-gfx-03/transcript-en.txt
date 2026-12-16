@@ -1,11 +1,20 @@
-Idea. Think of a holiday photo you want to post. You crop out a stranger, make it fit the screen, and add a caption. Editing an image means changing a picture that already exists, using graphics software. Cropping cuts away part of the picture, such as the top third. Resizing sets the width and height in pixels. A pixel is one tiny coloured square. Keep the proportions, so the picture is not stretched. To remove an unwanted object, use the clone stamp, which copies nearby pixels over it, or the healing tool, or select the area and fill it. A logo with a transparent background does not hide the picture behind it. In Paper two, the task lists the edits, and each edit is a mark. You do them on a saved copy, and save with the exact new name.
-
-Method. Step one: open the image and save it at once under the new name, so the original never changes. Step two: do the structural edits first, which are crop and resize to the exact size. Step three: remove the unwanted object or background, and check the area looks natural. Step four: any colour change, then add the text and the logo, sized and placed as described. Step five: check against the list, and resave in the right format. The trap is a logo with a white box around it. Use a logo with a transparent background.
-
-Worked example. Here is a real task from June twenty twenty four. Maria owns Hire It. Edit the image: set the size, remove the car from the road, and add the logo so the name is clear. Three marks. Open the image called EDIT and save it at once as EDIT one. Then open Image Size, and set the width to four hundred and fifty pixels and the height to three hundred. If proportions are locked, unlock them so both numbers are exact. A tempting wrong route is to erase the car. Reject it. The eraser leaves a hole, so the road does not look continuous. Clone the road over the car instead. Choose the clone stamp tool. Pick a clean part of the road as the source, then paint over the car. Check that the road looks natural, with no marks left. Open the logo from Task A one a. Check its background is transparent, then place it in a corner on a plain area. Make sure the company name is clear. Resize the logo if needed. Finally, save as EDIT one in the format the paper asks for. Here is the tick list the marks follow. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is editing and saving over the original file. Always use Save As first, with the new name from the task. Then the original is kept, and the right file is ready to mark.
-
-Your turn. Now you try. This is from November twenty twenty one. Medi owns The Lawn Agency. Open the image called IMAGE ONE. Crop away the bottom quarter, make it black and white, and add the text Digging. Write your answer, then choose Continue to Answer.
-
-Answer. Open IMAGE ONE and save it as DIGGING at once. Crop away only the bottom quarter. Change the colour setting to greyscale, which makes it black and white. Add the text Digging, big enough to read. A common wrong answer is cropping half of the picture instead of a quarter. The task states the amount, so a wrong amount loses the mark. So remember the method. Save under the new name first, crop and resize, remove or add, then check the list and save.
+You have a holiday photo, but a stranger stands at the top. So you cut that part away with scissors. In the exam, you write: top third of image cropped. Crop means cut away part of the picture.
+Now size. A picture has a width and a height, counted in pixels. A pixel is one tiny dot of colour. In the exam, you write: correct dimensions. Dimensions means the exact width and height, here four fifty by three hundred.
+What if a car stands on the road, and you do not want it? Rubbing it out leaves a hole. So you copy a clean bit of road over it, like patching a torn page with a matching piece. In the exam, you write: clone stamp. Or healing brush.
+Now words. A name on a photo, like a caption under a picture in your school magazine. In the exam, you write: added to the image. But write the full name. The scheme says: do not accept Lang.
+A black and white photo, like a grandparent's old album. In the exam, you write: make it black and white.
+And the logo! The logo needs to be see-through around the edges, so no white box hides the picture. In the exam, you write: logo added... transparent background and appropriate placement.
+Copy these exam words into your notes. Cut and size: cropped... and correct dimensions.
+Remove: clone stamp, or healing brush. Add: transparent background.
+Now, the method. Step one. Open the image, and save it under the new name at once.
+Step two. Do the size and the cropping first, because later edits then fit the final shape. Then remove the object, and change the colour.
+Step three. Add the text and the logo, in the places the task says. Last, check every edit against the task list. One edit is one mark.
+Exam trap! Text that is not spelt correctly. The word in your task must match exactly. The scheme says: must be spelt correctly.
+Another trap. A logo that is too big or in a bad spot. The scheme says: only award the mark if the logo is appropriately sized and positioned.
+Now, a real exam question, from June twenty twenty-four, Paper two. Maria wants to include an image in a presentation. Edit it to set the dimensions to four fifty by three hundred pixels, remove the car from the road, and include the logo, with the company name clearly visible.
+Three edits, three marks. Set the size. Clone the road over the car. Then place the logo.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-one, Paper two. Medi has an image saved as IMAGE ONE. Edit it to crop away the bottom quarter, make it black and white, and add the text Digging.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, crop the image... the bottom quarter removed. Second, make it black and white. Third, add the text Digging. Perfect!
+Remember. Save under the new name first. One edit is one mark, so check the list.

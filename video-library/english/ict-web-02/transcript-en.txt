@@ -1,11 +1,21 @@
-Idea. A web page is a text file written in HTML. HTML uses tags in angle brackets. The tag h one makes the biggest heading, and p makes a paragraph. Colours come from CSS, a set of style rules. A colour is a hash sign and six characters, called a hex code. An image tag gives the picture file, a short description called alt text, and a width and height. A link tag says where to go. An email link starts with mailto. A template is a page with the shared parts already made, such as the logo and the links. You copy it for each page, so every page matches. In Paper two, you build the template, then the pages.
-
-Method. Step one: make a folder holding the logo, images and text document. Step two: build the template first, with the logo, name, links, an h one title, and style rules. Step three: save a copy for each page and change the content. Step four: add the sizes and links exactly as asked. Each one is its own mark. Step five: open every page in a browser, and click every link. Step six: take the screenshots asked for, and resave.
-
-Worked example. Here is a real task from November twenty twenty five. A spa retreat needs a template, a home page and an information page. Fifteen marks. First the style rules. The body gets the background colour, the text colour and a sans serif font. The navigation links get their colour, and bold. Now the body. The logo image, the name typed in capitals, the navigation links to both pages, and the page title as h one. In the browser this gives the logo, the name, two links and a title. Every page made from it will match. Copy it as the Home page. Change the heading, add the text, two images at two hundred and fifty by two hundred and fifty, and a footer with a mailto link. A tempting wrong route is to put the background colour on the p tag. Reject it. Only paragraphs would be coloured. The colour scheme belongs on the body. Copy the template for the Information page. The table needs a two pixel border. Row one is merged with colspan across all columns, centred, with a dark background and white text. This example uses three columns. Finally, open every page in a browser, click every link, and resave. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is a link to the wrong file name. If the file is index dot html but the link says index dot htm, the link breaks. Always test your links.
-
-Your turn. Now you try. This is from June twenty twenty five. A cruise company needs its home page. Write your answer, then choose Continue to Answer.
-
-Answer. First the colours on the body. Then the logo, the name in h one with italics, the title in h two with underline, and the introduction in a paragraph. Then three images, each three hundred wide and two hundred high, placed in a row. Last, the two page links, and the email link, which starts with mailto. A common wrong answer is leaving mailto out of the email link. The browser then looks for a page, not an email, so the mark is lost. So remember the method. Folder, template, copy for each page, exact sizes and links, then test every link.
+A web page is like the notice board at school. The biggest words at the top tell you what it is about. In HTML, that big title is written with a tag, h one. In the exam, you write: a page title set as h one. Normal writing is a paragraph, with the tag p. You write: text as paragraph.
+Now colours. Every colour has a code, like the number on a tin of paint. It starts with a hash sign. In the exam, you write: page background colour... and text colour.
+Pictures need a size, like a photo frame on the wall. In the exam, you write: at least one image set to two fifty by two fifty pixels. A pixel is one tiny dot.
+How do you go from page to page? Like signposts on the road. In the exam, you write: a navigation bar with functioning links between pages. And you style the links, with a colour code, and bold.
+An email link starts with mail to. In the exam, you write the code.
+A school timetable is a table, with rows and columns. In the exam, you write: an HTML table, with a two pixel border. The top row is joined across all the columns, and centred. It has a dark background and white text.
+One last idea. A template is a page with the shared parts already made, like a school form. In the exam, you write: saves time, and more consistent.
+Copy these exam words into your notes. Headings and text: h one, and paragraph.
+Looks: background colour, and image set to a size. Pages: functioning links.
+Now, the method. Step one. Make one folder for your pages and pictures, so the links can find them. Build the template first.
+Step two. Copy it for each page. Then add the sizes, the table and the links, exactly as the task says.
+Step three. Open every page in a browser, and click every link. A link or picture that does not work earns no mark. Then resave.
+Exam trap! A page title made with the tag big. The scheme says: do not accept big.
+Another trap. A table made in a word processor. The scheme says: do not award marks for a table created in word. It must be an HTML table.
+Now, a real exam question, from June twenty twenty-one, Paper two. Sam wants you to make these changes to the HTML code for the home page. Text colour for introductory text, indigo. And right align the contact details.
+Find the paragraph, and add the colour. Then find the contact details, and add right alignment.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-three, Paper two. Explain one benefit of using a template to create the web pages.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. More consistent, because the settings for the pages only need to be set once. Perfect!
+Remember. Build the template first. Then copy it, set sizes and links exactly, and test every link.

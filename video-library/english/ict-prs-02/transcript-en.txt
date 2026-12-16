@@ -1,11 +1,27 @@
-Idea. Think of a talk where each slide is a card you hold up. You decide what is on it, how it arrives, and where the audience goes next. A presentation is a set of slides built like that. An animation controls how an object appears on one slide. A transition controls how one slide changes to the next. A hyperlink opens a file, a web page or a slide. An action button is a shape that links to a slide. In Paper two, the task says create the presentation, and lists every item. Each item is a mark. So the job is to build each slide, and tick off every item.
-
-Method. Step one: read the task and write a tick list for each slide. Step two: set the background and footer first, so every slide made afterwards follows them. Step three: add each slide, type the exact text, and format it as listed. Step four: insert and place the images, then add the animations and transitions with the settings asked for. Each effect must be on the right object, or on the right slide. Step five: insert the links and action buttons, and choose the destination the task names. Step six: run the slide show, test every link, and save with the exact file name. A button that goes to the wrong slide gains nothing.
-
-Worked example. Here is a real task from November twenty twenty four. Leandro owns PaperBase, a stationery company. You build Slide one: a centred title, a text box with bullets and a pale yellow fill, separate animations, and an action button. Seven marks. Add Slide one. Type the title Welcome to PaperBase. Then set the paragraph alignment to centre, and the vertical alignment to middle, so it is centred both ways. Add a text box at the bottom left. Type the lead in line, then the three products. Put bullets on the three products only, not on the first line. Fill the box with pale yellow. A tempting wrong route is one animation on the whole text box. Reject it. The task says separate animations for each product, so each of the three items needs its own effect. Select cases, and add an entrance effect from the Animations menu. Repeat for pens and pencils, then for writing pads. The animation pane now lists three separate entries. Finally, insert an action button and set its link to Slide two. Run the slide show and click the button to test it. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is linking a button to the wrong slide, and never testing it. Missing one item from the list is just as costly. Tick every bullet, then run the slide show.
-
-Your turn. Now you try. This is from June twenty nineteen. Simon has a four slide presentation. Add a hyperlink on the final slide to the spreadsheet called TASK B one, and an action button that links to Slide one. Write your answer, then choose Continue to Answer.
-
-Answer. For the hyperlink, select suitable text on the final slide, such as Spreadsheet TASK B one, then choose Insert, then Hyperlink. Choose to link to an existing file, pick the spreadsheet TASK B one, and click OK. For the button, insert an action button on the final slide, and set the hyperlink to the first slide. Click OK, run the show, and test both links. A common wrong answer is leaving the button on its default link, which is often the next slide. A button that goes to the wrong slide gains nothing. So remember the method. Tick list, settings first, build each slide, add effects and links, then test and save.
+Think of a teacher holding up cards in class. Each card shows one thing. A presentation is a set of cards like that. Each card is a slide.
+In Paper two, the task says create the presentation. Every item in its list is a mark. In the exam, you write: Text from the PRESENTATION file.
+Now the teacher lifts the cards one by one, not all at once. That is an animation. It controls how things appear. In the exam, you write: each item in the list appears as a separate animation.
+Those little dots in front of each item are bullets. Write: bullets used for item list.
+When you turn a page in a book, the next page arrives. A transition is how one slide changes to the next. In the exam, you write: three seconds timed and automatic transition to the second slide.
+Have you seen a sign that says, go back to the first page? An action button is that sign, on a slide. In the exam, you write: working action button to go to Slide two.
+And on the second slide, write: link from Slide two to Slide one.
+Copy these exam words. Animation: each item appears as a separate animation.
+Transition: three seconds, timed and automatic.
+Links: a working action button, and a link back to Slide one.
+Now, the method. Step one. Set the background and the footer first, so every slide follows them. The picture is set to seventy per cent transparency. The footer has an automatic date and the email address.
+Step two. Type the exact title and text, then add the bullets.
+Step three. Add the animations, then the action button.
+Step four. Run the slide show, and click every link to test it.
+Exam trap! One animation on the whole box. The mark is: each item in the list appears as a separate animation.
+And spelling counts. The title needs a capital P and a capital B.
+Now, a real exam question, from November twenty twenty-four, Paper two. Create Slide one that includes the title Welcome to PaperBase, centred horizontally and vertically. Bullets, a pale yellow box, separate animations, and an action button to Slide two. Seven marks.
+We build it piece by piece. First the title. Type it exactly, then centre it both ways.
+Next, the text goes at the bottom left, with bullets on the three products, and a pale yellow box.
+Then select cases, and add an effect. Do the same for pens and pencils, and for writing pads.
+Last, the action button to Slide two. Click it in the slide show, to test it.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-four, Paper two. Create Slide two. It needs the title Ordering, centred on the page. The text, contact us by email to find out more. And an action button to Slide one. Three marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Here is Slide two. The title Ordering sits in the centre. Under it, the text. And a button that goes back to Slide one.
+The marks are: Ordering centred. The correct text. And a working link to go to Slide one.
+Remember. Tick off every item in the task. Make every link work, then run the slide show.

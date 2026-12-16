@@ -1,11 +1,19 @@
-Idea. Think of a class register with every student listed. You only want the students called Sol, so you look at those rows and skip the others. A filter does this. It shows only the rows that match and hides the rest. It does not delete them. Filtering is for rows. Hiding is for columns. To show only some columns, you hide the others. The column letters stay visible, so a marker can see what is hidden. For two conditions, such as forty five minutes and the instructor Sol, filter two different columns, one after the other. Both filters stay on, so a row must match both to be shown. In Paper two, you save the file under a new name, filter the rows, then hide the columns you were not asked for.
-
-Method. Step one: save the spreadsheet under the file name given, before you change anything. Step two: click a cell in the heading row and turn on the filter. Step three: open the arrow for each column in the condition, and tick only the value asked for. Every condition in the sentence needs its own filter. Step four: select the columns not asked for, right click the letters, and choose Hide. Step five: check, then resave.
-
-Worked example. Here is a real task from November twenty twenty three. Clara runs fitness classes. You filter classes by length and instructor, then show only three columns. Four marks. First, save the spreadsheet as FILTER. Here is the INFORMATION worksheet, drawn with example rows. It has five columns: class ID, class, minutes, cost and instructor. Click a heading cell and turn the filter on. An arrow appears on every heading. On the minutes column, tick only forty five. On the instructor column, tick only Sol. Three rows are left, shown highlighted: C one, C three and C six. A tempting shortcut is to filter only the minutes. Reject it, because Mia's forty five minute class would stay in the list. Both conditions are needed. Now select the class column and the minutes column, right click their letters, and choose Hide. Only class ID, cost and instructor remain, which is what the question asked for. This is the result: three columns, three rows. Resave FILTER. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is deleting the unwanted rows or columns. A filter and Hide keep the data safe, and the question asks for them. Deleting loses the marks.
-
-Your turn. Now you try. This is from June twenty twenty four. Maria wants to see the Large SUVs hired for a set number of days. Write your answer, then choose Continue to Answer.
-
-Answer. Save as FILTER. Turn on the filter. On the car type column, tick only Large SUV. On the number of days hire column, tick only seven. Select every column except client ID and total cost. Right click the letters, and choose Hide. Then resave FILTER, because marks are given for the saved file. A common wrong answer is filtering only the car type. Large SUVs hired for other numbers of days stay visible, so the filter mark is lost. So remember the method. Save, switch on the filter, tick the values, hide the other columns, and resave.
+Think of a tea strainer. The tea goes through, and the leaves stay behind. A filter in a spreadsheet works the same way. It keeps the rows you want, and hides the rest. A row is one line across the sheet. A column is one line going down. Here, the little arrows in the heading row are the filter buttons.
+Your school register has every child in it. Today the teacher wants only the children in one group, say the ones who booked a holiday in band A. In the exam, you write: filtered to show only Band A holidays.
+The other rows are not deleted. They are only hidden. Clear the filter, and they all come back.
+Now, you want only some columns. Like covering the pages in a textbook that you do not need today. You cross out the Band column, because nobody asked for it.
+In the exam, you write: displaying only the Guest Name, Holiday Date and Balance. And in that order.
+Copy these into your notes. Filtered to show only the rows asked for.
+And displaying only the columns asked for.
+Now, the method. Step one. Save the file with the new name first, before you change anything. The question tells you the name, so copy it exactly.
+Step two. Click in the heading row, and turn on Filter. Choose the value that matches. Step three. Hide the columns you were not asked for. Right click the column letter, and choose Hide.
+Step four. Check, then resave. Count the rows left, and make sure they all match.
+Exam trap! Do not delete the other rows. Filter them. The mark is for the filtered result. A deleted row cannot come back, and you may lose the mark. Extra data at the bottom of the sheet is not penalised.
+And watch the order of the columns. The scheme says: in that order.
+Now, a real exam question, from June twenty twenty-three, Paper two. Lucienne wants to see some information for Band A holidays booked. Part one. Filter the PAYMENTS worksheet to show the Band A holidays booked. Part two. Display only the Guest Name, Holiday Date and Balance. One mark each.
+Two jobs. The word filter tells you to work on rows. Filter the rows to Band A. The words display only tell you to work on columns. Show only the three columns, in the order the question lists them. One mark each.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-one, Paper two. Medi wants to see the costs for Size two gardens. Part one. Filter the DETAILS worksheet to show only the costs for Size two gardens. Part two. Display only the data for the Garden Size Reference and both cost columns.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Part one. Filtered to show only Size two gardens and costs. Part two. Displaying only the Size and costs. Perfect! Notice it is the same pattern as before. Rows first, then columns.
+Remember. Filter the rows. Then display only the columns asked for.

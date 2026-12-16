@@ -1,11 +1,24 @@
-Idea. Think about a classroom computer. You type on the keyboard and click with the mouse. That is data going into the computer. An input device is a piece of hardware that sends data into a computer. A monitor or a speaker does the opposite, so it is an output device. Which device you need depends on the data to capture. In an online meeting, a microphone captures your voice and a webcam captures your video. A scanner captures a paper page as an image. Two special readers need care. OMR means optical mark recognition. It reads marks made in fixed places on a form, like multiple choice answers. OCR means optical character recognition. It reads printed or handwritten text and turns it into text a computer can edit. A barcode reader scans the lines of a barcode, then looks up the matching record in a database. This is fast and avoids typing mistakes. Questions of this type ask you to name devices, or to describe how one of these readers works.
-
-Method. Step one: read the task, such as a video call or marking tests. Step two: name devices that capture that data, and never repeat a device the question has already given. Step three: for readers, say what is scanned, then what the software does. Step four: for a benefit, give the gain and the reason. Here is the trap. OMR reads marks in set positions. It does not read text. Reading text is OCR.
-
-Worked example. Here is a real exam question from November twenty twenty. Kasuni studies online, and some teachers use OMR to reduce their workload when marking tests. We must describe how OMR works. Two marks. Two marks means two steps in order. First the sheet is scanned. Then software works out whether each mark is right or wrong. Step one. The students fill in a sheet. Each answer is a mark in a fixed position, here B, D and A. The optical mark reader scans the whole sheet. Step two. Software finds where each mark is. It compares that position with the correct one, and decides if the answer is right or wrong. A tempting wrong route is to say OMR reads the students' handwriting. That is OCR, because it reads text. OMR only needs to know where a mark is. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. The answer sheets are scanned by an optical mark reader. Software analyses each mark and checks it is in the correct position, so each answer is marked right or wrong.
-
-Common mistake. A common mistake is to say a barcode reader saves time and stop there. Say what actually happens. The barcode is scanned, then the details are looked up in a database, so there are no typing mistakes.
-
-Your turn. Now you try. This is from June twenty twenty three. Ella takes part in an online meeting as part of a lesson. A mouse and keyboard, or a touch screen, are often used. State two other peripheral input devices she needs. Write your answer, then choose Continue to Answer.
-
-Answer. Ella must be heard and seen. So the two devices are a microphone, to capture her voice, and a webcam, to capture her video. Each correct device earns one mark. A common wrong answer is headphones or a speaker. They carry sound out to Ella, so they are output devices, and the answer loses the mark. Repeating the keyboard or mouse also earns nothing, because the question says other devices. So remember the method. Read the task. Decide what data must be captured. Then name a device for each mark, with no repeats.
+Think about a classroom computer. You type on the keyboard. You click with the mouse. That is data going into the computer.
+In the exam, you write the name of the device. Keyboard. Mouse. Those are input devices. An input device sends data into the computer.
+A phone call on WhatsApp? Your voice goes in, and so does your face. In the exam, you write: microphone, and webcam or camera.
+A paper page? You write: scanner. And a screen you touch? You write: touch screen.
+Now, a school test with a multiple choice sheet. Students fill in a bubble for each answer. A machine that reads these marks is OMR. In the exam, you write: optical. It reads with light.
+First the sheets are scanned. Then software checks each mark. In the exam, you write: responses are scanned, and analysed by software.
+It finds out if each response is in the correct place, so it is right or wrong.
+And a printed page of words? A computer can read the letters, like you read a book. That is OCR. In the exam, you write: it reads, scans, recognises text or characters.
+And a ticket at a cricket match? The guard scans its barcode. In the exam, you write: it saves time, because the ticket does not have to be read manually.
+The details are checked from a database. A database is a big store of records.
+Copy these exam words. OMR: optical. Responses are scanned, and analysed by software.
+OCR: it reads text or characters. And a barcode scanner saves time.
+Now, the method. Step one. Read the task. What data must be captured? Voice, video, a page, a mark?
+Step two. Name devices that capture that data. Do not repeat a device the question already gives you.
+Step three. For a reader, say what is scanned, then what the software does.
+Exam trap! A games console has controllers. But a joystick is a type of controller, and the scheme does not accept it. Write microphone, or camera.
+Second trap. O M R is not magnetic, not online and not random. It is optical.
+Now, a real exam question, from November twenty twenty, Paper one. Some teachers use O M R to reduce their workload when marking tests. Describe how O M R works. Two marks.
+Two marks, two steps. Step one, the sheets are scanned. Step two, software analyses them.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-five, Paper one. State two input peripherals that Viren could use to design websites. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two from the list. Keyboard. Mouse. Or graphics tablet, or scanner, or touch screen. Perfect!
+Remember. Name the device that captures the data. O M R is scanned, then analysed by software.

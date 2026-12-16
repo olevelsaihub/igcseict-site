@@ -1,11 +1,23 @@
-Idea. Imagine sending a postcard. Anyone who handles it can read it. A sealed envelope is safer. On a network, data can be intercepted, which means caught on its way. Encryption scrambles the data using a key. Anyone who intercepts the data cannot understand it without the key. This matters for things like payments and passwords. HTTPS is a protocol that encrypts data between a web browser and a web server. You see it as a padlock in the address bar. WEP and WPA are security protocols for wireless networks. WEP is the older one. WPA is the stronger one. A VPN is a virtual private network. It uses tunnelling to give an encrypted connection to a private LAN across a public network, such as the internet. A teacher working from home can reach the files on the school network securely, as if sitting in the school. Questions ask what encryption does, why a VPN is used, or what HTTPS or WPA protects. Remember that GPS, USB and Ethernet are not security methods, but HTTPS and WPA are. A VPN is one too.
-
-Method. Step one, identify the technology. Step two, say how it works: it scrambles data with a key, makes a tunnel, or is a stronger version of an older protocol. Step three, say the result, and link it to the person in the question. Here is the trap. Encryption does not stop data being stolen. It stops stolen data being understood.
-
-Worked example. Here is a real question from June twenty twenty four. Joe connects to a radio station's network. Explain one benefit to Joe of using a VPN to connect to the radio station's network. Two marks. Two marks means a benefit, then because, then the reason. We choose a benefit that fits Joe, who is connecting to a radio station from outside. The benefit. It increases security. The reason. All the data sent between Joe and the radio station's network is encrypted, so it cannot be understood if someone intercepts it. A tempting wrong route is to say a VPN changes his location. A VPN can do that, but it does not answer this question, which needs security and the radio station's network. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write more secure and stop. That earns one mark at most. Always add the reason, such as the data is encrypted, because the second mark is for what makes it secure.
-
-Your turn. Now you try. This is from November twenty twenty three. Gail uploads new images for a website. Explain why WPA is better than WEP for uploading data. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. WPA is more secure than WEP. This is because it has more options for the key, so the key is harder to guess, and it makes a new key for each packet sent. So the data Gail uploads cannot be understood if it is intercepted. A common wrong answer is that WPA is newer, or just better. Neither says why it is better. Newer is not a reason, so the second mark is lost. So remember: identify the technology, say how it works, then say the protective result, and keep it linked to the situation in the question.
+Think about sending a postcard. Anyone who picks it up can read it. A sealed envelope is safer.
+Data on a network is like the postcard. Someone can catch it on its way. In the exam, you write: encryption scrambles the data, using a key.
+A key is the secret code that opens the scrambled data. So it cannot be understood by those without the key.
+You have seen this too. A little padlock beside a web address. That means the page uses HTTPS, which encrypts the data between your browser and the website. A browser is the app you use to visit websites.
+Your home Wi-Fi has a password too. WEP and WPA are two Wi-Fi security rules. WEP is the old lock. WPA is the stronger lock. In the exam, you write: WPA generates a new key for each device on the network...
+...rather than using a shared key.
+What if a teacher works from home, and needs the files on the school computer? A VPN, a virtual private network, gives her a safe path to the school files, like a covered tunnel across a busy road.
+In the exam, you write: a VPN uses tunnelling, to provide an encrypted connection... to a private LAN. LAN means local area network, the school's own network.
+And it uses a public network, like the Internet.
+Copy these exam words. Encryption scrambles the data, using a key... so it cannot be understood.
+WPA: a new key for each device on the network. VPN: tunnelling, an encrypted connection, to a private LAN.
+Now, the method. Step one. Name the technology: encryption, WPA, or a VPN.
+Step two. Say how it works. A key... a new key... or a tunnel.
+Step three. Say the result, and link it to the person in the question. Data can be intercepted... by unauthorised users.
+Exam trap! Encryption does not stop data being caught. It stops the data being understood. The scheme says: do not accept read.
+And on an explain question, more secure is only one mark. You need the because. A new key for each packet sent.
+Now, a real exam question, from November twenty twenty, Paper one. Schools must comply with data protection laws. Explain why teachers should use a VPN to access files on school servers.
+Two marks. So we need a reason, and a because. A VPN gives an encrypted connection. Why does that matter? Because data can be intercepted.
+That is the mark scheme.
+Your turn! A real question from November twenty twenty-three, Paper one. Explain why WPA is better than WEP for uploading data.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. WPA is more secure... because there are more options for the key... and it generates a new key for each packet sent. Perfect!
+Remember. Encryption scrambles the data, using a key. WPA is more secure, because it generates a new key.

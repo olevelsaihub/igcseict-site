@@ -1,11 +1,21 @@
-Idea. Think of a flyer through your door. It has a heading, pictures, a table and neat columns. These are multi element documents, made in a word processor, which is software for writing and laying out text. In Paper two you build or edit one from a design or a list. Always start with the page. Save the file with the exact name in the task. Then set the page size, such as A four, the orientation, which is portrait or landscape, and the margins. Everything else sits on these. Then the features. Text wrap decides how text flows around an image. Alignment can be left, centre, right or fully justified. A footer is the area at the bottom of every page for repeated text. Alt text is a short description of an image for people who cannot see it. So this type asks you to follow a list item by item, then save.
-
-Method. Step one: save the file with the exact name and set size, orientation and margins. Step two: build the structure, such as columns or a table. Step three: enter and format the text, level by level. Step four: add tables, images and shapes, and set the wrap. Step five: tick off every point on the list. Step six: check the page count, then save. The trap is skipping a small instruction, such as alt text. Each one is a mark.
-
-Worked example. Here is a real task from June twenty twenty four. Maria owns a car hire company. She has started an information sheet, and you must edit it. The list has three groups. Fourteen marks. Work through the list in order, and tick each item off. Page format, then table, then footer. Start with the page. Open the Design menu, choose Page Colour, and pick pale green. Then choose Page Borders, and pick a double line. Now the text. Format the title in a dark green serif font, bold and centred. Change the bullets to a numbered list. Set the image text wrap to square, so text goes around the image. Put the discount paragraph in two columns, and add the alt text Car styles. Next the table. Merge the cells in row one and centre them, then type July. Click between rows three and four, and insert a row. Type PREMIUM under car type, Automatic under transmission, and Hybrid under fuel type. Then the footer. Open the footer, type July Offers, and click Align Right. A tempting wrong route is to type it in the main page text. It would not repeat in the footer, so reject it. Last, check it fits on one page, and save it as INFORMATION SHEET TWO. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is ignoring the exact wording. The task said merge and centre row one, but students only type July in the first cell. That loses the merge mark.
-
-Your turn. Now you try. This is from November twenty twenty five. Ayoki has made a brochure for a spa. Answer in EVIDENCE. Explain one reason why information is included in a table rather than a paragraph. Write your answer, then choose Continue to Answer.
-
-Answer. A table puts information in rows and columns. So readers can find and compare values quickly, which a paragraph does not allow. First mark, rows and columns. Second mark, easier to find or compare. A common wrong answer is that a table looks nicer. That is not a benefit to the reader's use of the information, so it loses the mark. Say how it helps them find or compare. So remember the method. Name and set up the page, build the structure, format each item, tick off the list, check the page count, then save.
+Think of a leaflet that comes through your door. The heading sits in the middle, big and bold. In the exam, you write: title, serif font, bold and centred. A serif font has little feet on the letters, like the print in a textbook.
+Now the page itself. A soft colour on the page, and a frame around the edge, like a picture frame. In the exam, you write: pale green background... and a double line page border.
+Now a photo in a newspaper. The words flow round the picture, not over it. In the exam, you write: text wrapped around the image.
+Some people cannot see the picture. So you give it a short description in words. In the exam, you write: alt text on the image. Alt text means alternative text. Then long writing can sit in two columns, like a newspaper.
+Now a table, like a school timetable. The top row is one wide box over all the columns. In the exam, you write: row one merged and centred.
+A thick line round the outside makes it stand out. In the exam, you write: table has thicker outside border.
+And look at the bottom of your school textbook. The page number sits there on every page. That is a footer. In the exam, you write: footer... right aligned.
+Copy these into your notes. Title, serif, bold and centred. Text wrapped around the image. And alt text on the image.
+Row one merged and centred. And the footer, right aligned.
+Now, the method. Step one. Save the file with the exact name the task gives. Then open it, and read the whole list before you start. It is your checklist.
+Step two. Work down the list, one item at a time. Each item is usually one mark. Tick each one off.
+Step three. Make sure the document fits on one page. A page that spills onto a second page can lose a mark. Then resave.
+Exam trap! Do not leave the picture sitting alone, with the words only underneath. The mark is: text wrapped around the image.
+And when you type the footer, copy the words exactly. Spelling and capital letters count.
+Now, a real exam question, from June twenty twenty-four, Paper two. Give one reason why text wrap is used when presenting text and images. One mark.
+One mark, one reason. Think of the newspaper. The picture sits neatly beside the words that explain it. So the page looks tidy.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-four, Paper two. Explain one reason why information is added to a footer in a word processed document. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, the reason. To separate additional information from the body text. Then, which makes the document easier to read, or follow. Perfect!
+Remember. Follow the list item by item, and tick each one off. For a two mark question, give the reason, then what it does for the reader.

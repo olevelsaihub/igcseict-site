@@ -1,52 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.649
-Idea. Imagine a list of three hundred students, and your teacher wants only the year ten students who play football. You pick out just the rows that match. In a database, that is called a query.
+00:00:01.200 --> 00:00:14.961
+Imagine the school office has a big register of every pupil. You ask: show me every child in Class Eight... who also plays cricket. Only the child who passes every rule steps forward.
 
-00:00:13.200 --> 00:00:29.740
-A record is one row, such as one booking. A field is one column, such as the holiday date. A criterion is a condition a field must meet, such as ten nights. You build the query in design view, which is a grid with one column for each field.
+00:00:15.561 --> 00:00:30.122
+A query is exactly that: a question you ask a database. In the exam, you write: correct criteria. A criterion is one rule a record must pass. Criteria means more than one.
 
-00:00:30.300 --> 00:00:44.294
-Criteria on the same row mean and, so every condition must be true. Criteria on different rows mean or. To sort, you set ascending, which is smallest or earliest first, or descending, which is the opposite.
+00:00:30.722 --> 00:00:37.141
+The marks are given in steps. Write: award two marks for all three correct criteria.
 
-00:00:44.850 --> 00:00:53.019
-In Paper two you build the query, sort it, show only the fields asked for, and paste two screenshots into your evidence document.
+00:00:38.091 --> 00:00:57.888
+A query has a grid. Each column is one field, which is a heading like name or location. In the exam, you write: correct fields only. Show just the fields the question asks for. And fields in correct order... the same order as the question.
 
-00:00:54.150 --> 00:01:09.699
-Method. Step one: create a query in design view, add the tables named, and check the join line. Step two: add the fields in the exact order given. A field used only for a condition or sort goes at the end, with Show unticked.
+00:00:58.488 --> 00:01:17.695
+Now sorting. Think of the class list on the notice board, Z at the top, A at the bottom. That is descending, from the end of the alphabet backwards. With numbers, it means the biggest first. In the exam, you write: sorted in descending order.
 
-00:01:10.250 --> 00:01:22.780
-Step three: type each criterion under its own field, all on one row. Step four: set the sort. Step five: save with the given name, take both screenshots, with the columns widened.
+00:01:20.095 --> 00:01:29.778
+Copy these exam words into your notes. Query: correct criteria... correct fields only... and fields in correct order.
 
-00:01:23.900 --> 00:01:39.159
-Worked example. Here is a real task from June twenty twenty five. Kimora, who runs cruises, wants guests who booked a cruise in March, for ten nights, in a suite. The list shows four fields, sorted by holiday date. Five marks.
+00:01:30.378 --> 00:01:37.146
+Then sorting: sorted in descending order... or, for a plain table, alphabetical order.
 
-00:01:39.750 --> 00:01:50.584
-First, the data we need. The holiday date and number of nights are in the BOOKING table. The cabin choice is in the GUEST table. The two tables are joined by GUEST ID.
+00:01:39.546 --> 00:01:46.031
+Now, the method. Step one. Make a query, and add the tables the question names.
 
-00:01:51.150 --> 00:02:04.770
-Now the grid. Add booking ID, cruise ID, email and last name, in that order. Then add holiday date, holiday length and cabin choice at the end, because they are needed for the conditions and the sort.
+00:01:46.631 --> 00:01:56.455
+Step two. Add only the fields asked, in the order asked. Type each criterion on the same row, so a record must pass them all.
 
-00:02:05.350 --> 00:02:20.271
-Next, the criteria, all on one row. Under holiday date, type Between, then the first of March, And the thirty first of March, with each date inside hash signs. Under holiday length, type ten. Under cabin choice, type suite.
+00:01:57.055 --> 00:02:02.660
+Step three. Set the sort on the field named. Then run the query, and check it.
 
-00:02:20.850 --> 00:02:31.600
-A tempting wrong route is to type only greater than or equal to the first of March. That also finds every later month. Reject it. You need both ends of the month.
+00:02:05.060 --> 00:02:12.031
+Exam trap! Sort the wrong way, and you lose the mark. Descending is the one asked.
 
-00:02:32.150 --> 00:02:50.344
-Finally, set Sort to ascending under holiday date, and untick Show for the three extra fields. Save as MARCH QUERY, screenshot the design, run it, widen the columns, and screenshot the results. This explanation is by olevels dot com, not an official mark scheme.
+00:02:12.631 --> 00:02:21.477
+Second trap. The criteria are counted. Two right is one mark. One right... is no marks.
 
-00:02:51.450 --> 00:03:05.421
-Common mistake. The most common mistake is putting each criterion on a different row. That means or, so the list shows every March booking, every ten night booking and every suite. The criteria marks are lost.
+00:02:23.877 --> 00:02:42.061
+Now, a real exam question, from November twenty twenty, Paper two. Lucia wants a list of accommodation that is in a yurt, available for three days, and located in Cornwall. Create a query using the accommodation and bookings tables. Two marks.
 
-00:03:06.550 --> 00:03:25.596
-Your turn. Now you try. This is from June twenty twenty three. Lucienne wants canal holidays booked for September twenty twenty three, with fewer than forty locks, booked for three nights. Show five fields in order, sorted by holiday date, newest first. Write your answer, then choose Continue to Answer.
+00:02:42.661 --> 00:02:50.849
+Three rules, so three criteria. Look at the clues in the question, and type each in its own column, on the same row.
 
-00:03:26.700 --> 00:03:46.702
-Answer. Join the tables on canal ID. Add the five fields in order, then holiday length, with Show unticked. On one row: Between the first and the thirtieth of September twenty twenty three under holiday date, less than forty under number of locks, and three under holiday length. Sort holiday date descending.
+00:02:51.799 --> 00:03:07.674
+The same task, next part. The list must show only these fields in this order: accommodation ref, maximum guests, and accommodation name. Be sorted in descending order of accommodation name. Three marks.
 
-00:03:47.300 --> 00:03:57.315
-A common wrong answer is less than or equal to forty for the locks. Fewer than forty does not include forty itself, so that criterion loses the mark.
+00:03:08.274 --> 00:03:13.547
+So the grid has those three fields, in that order. And the sort is set on the last one.
 
-00:03:57.900 --> 00:04:07.785
-So remember the method. Add and join the tables, add the fields in order, put every criterion on one row, set the sort, and take both screenshots.
+00:03:14.497 --> 00:03:24.469
+That is the mark scheme. Correct criteria... correct fields only... fields in correct order... and sorted in descending order.
+
+00:03:26.869 --> 00:03:43.969
+Your turn! A real question, from June twenty twenty-four, Paper two. Maria wants a list of cars that are large S U Vs, have automatic transmission, and are electric. Create a query on the cars and clients tables. Two marks.
+
+00:03:44.569 --> 00:03:49.752
+Say your three criteria. When you are ready, choose Continue to Answer.
+
+00:03:55.152 --> 00:04:07.166
+Answer. Three rules, three criteria. Large S U V... Automatic... and Electric. All three right gets two marks. Perfect!
+
+00:04:07.766 --> 00:04:16.426
+Remember. Correct criteria, correct fields only, fields in correct order. Then sort it the way the question says.

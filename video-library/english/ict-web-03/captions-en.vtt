@@ -1,55 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.357
-Idea. Imagine every notice for a school fair uses the same layout. The same logo, the same colours, the same links. A template does this for a website. It is a page layout with the shared parts already set, which you copy for each new page.
+00:00:01.200 --> 00:00:14.433
+Imagine the notices for your school fair. Every notice has the same logo, the same colours, the same layout. You set it up once, then copy it. A template does this for web pages.
 
-00:00:16.950 --> 00:00:32.191
-Alt text is a short written description of an image. It is set with the alt attribute inside the image tag. If the picture cannot load, the description appears instead. A screen reader reads it aloud for a visually impaired user.
+00:00:15.033 --> 00:00:29.250
+In the exam, you write: it ensures all pages are consistent. Or: it saves time setting the HTML elements on each page. Consistent means they all look the same.
 
-00:00:32.750 --> 00:00:45.730
-The src attribute tells the browser which file to show. It needs the right file name, extension and folder path, in straight double quotes. If any of these is wrong, the picture does not appear.
+00:00:29.850 --> 00:00:34.057
+Add the because. The settings only need to be set once.
 
-00:00:46.300 --> 00:00:57.317
-In Paper two, short written questions about a website go in a document called EVIDENCE. They ask about a template, alt text, a fault in the code, or an improvement.
+00:00:35.007 --> 00:00:45.019
+Now, a friend cannot see a photo on your phone. What do you do? You describe it to them. Alt text does the same job for a picture on a web page.
 
-00:00:58.450 --> 00:01:08.099
-Method. Step one: decide what the question is about. Each topic has its own standard answer, and a two mark answer needs a point and its reason.
+00:00:45.619 --> 00:01:00.054
+In the exam, you write: text appears for an image that cannot be viewed. And: some people are visually impaired, so they still know what the image is. Visually impaired means they cannot see well.
 
-00:01:08.650 --> 00:01:19.685
-Step two: for an explain question, give the benefit, then add because, and the reason. For an improvement, name one specific change, then say how it helps the visitor.
+00:01:01.004 --> 00:01:10.573
+Now the code. The img tag puts a picture on the page. The src tells the browser which file to show. The alt holds the description.
 
-00:01:20.250 --> 00:01:29.549
-Step three: for a fault in the code, read the image tag one part at a time. Check the quotes, the file name, the extension, then the folder path.
+00:01:11.173 --> 00:01:23.729
+If the file name has no quote marks around it, the picture will not show. In the exam, you write: there are no quote marks around the image, so the image will not display.
 
-00:01:30.650 --> 00:01:42.091
-Worked example. Here is a real task from June twenty twenty one. A ski company has some old code. Three short questions, four marks. Read the code, then answer.
+00:01:26.129 --> 00:01:34.008
+Copy these exam words into your notes. Template: it ensures all pages are consistent, and it saves time.
 
-00:01:42.650 --> 00:01:54.647
-Here is the code. The tag has a src, which is the file, and an alt. Look at the src value. The file name slalom dot jpg is not inside quote marks.
+00:01:34.608 --> 00:01:43.042
+Alt text means text appears for an image that cannot be viewed. A broken image means there are no quote marks around the file name.
 
-00:01:55.200 --> 00:02:06.600
-A tempting answer is that the image is too big. Reject it. The question points to the code, and size would not stop the picture showing. The fault is the missing quote marks.
+00:01:45.442 --> 00:01:57.416
+Now, the method, on the software screen. Step one. Open the document called EVIDENCE, and read what the question is about. Template, alt text, or code.
 
-00:02:07.150 --> 00:02:21.407
-Part two. Alt text is used for when the image cannot be seen. If it does not load, users still know what it shows. A screen reader describes it to visually impaired users. That is the situation, then who is helped.
+00:01:58.016 --> 00:02:05.443
+Step two. For code, read the img tag one part at a time. Check the quote marks around src.
 
-00:02:22.000 --> 00:02:37.263
-Part three. A template makes every page consistent, so all pages follow the same house style. It also saves time. One advantage is enough. This explanation is by olevels dot com, not an official mark scheme.
+00:02:06.043 --> 00:02:15.289
+Step three. For an explain question, give the point, then add because. Type it in EVIDENCE, and RESAVE EVIDENCE.
 
-00:02:38.400 --> 00:02:50.922
-Common mistake. The most common mistake is saying alt text is the name of the picture, or that it makes the picture bigger. It is a description, shown or read aloud when the image cannot be seen.
+00:02:17.689 --> 00:02:27.941
+Exam trap! Look at the quote marks. Without them, the picture does not show. With the quote marks, it does.
 
-00:02:52.050 --> 00:03:02.781
-Your turn. Now you try. This is from November twenty twenty three. Think of the fitness company's pages you built. Write your answer, then choose Continue to Answer.
+00:02:28.541 --> 00:02:37.893
+And on a two mark question, saves time is only one mark. Because the settings only need to be set once is the second mark.
 
-00:03:03.900 --> 00:03:14.455
-Answer. For part one, give the benefit and the reason. A template saves time, because the logo, links and colours are set once and copied to every page.
+00:02:40.293 --> 00:02:52.476
+Now, a real exam question, from June twenty twenty-one, Paper two. This code was used in a previous website. State one reason why the code will not display the image.
 
-00:03:15.050 --> 00:03:25.491
-For part two, name one specific change, then say how it helps. Add alt text to the three images, so visually impaired visitors know what each picture shows.
+00:02:53.076 --> 00:03:03.091
+Read the tag part by part. The alt has quote marks. But the file name, slalom dot jpg, has none. That is the fault.
 
-00:03:26.050 --> 00:03:34.526
-A common wrong answer is just, make the pages look better. It is not a specific change, and gives no reason, so no marks are earned.
+00:03:04.041 --> 00:03:05.700
+That is the mark scheme.
 
-00:03:35.100 --> 00:03:42.828
-So remember the method. Spot the topic, give the point, add because and the reason, and for code, read it part by part.
+00:03:08.100 --> 00:03:21.576
+Your turn! A real question from November twenty twenty-three, Paper two. Explain one benefit of using a template to create the web pages. Two marks, so a point, and a because.
+
+00:03:22.176 --> 00:03:26.423
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:31.823 --> 00:03:46.859
+Answer. It saves time, because the background colour, and so on, could be set on both pages at the same time. Or it is more consistent, because settings only need to be set once. Perfect!
+
+00:03:47.459 --> 00:03:55.438
+Remember. A template ensures all pages are consistent. And alt text appears for an image that cannot be viewed.

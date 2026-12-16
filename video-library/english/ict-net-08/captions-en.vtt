@@ -1,55 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:21.689
-Idea. Think about the internet at home and on a train. At home, a cable or a fibre line comes into the building. On the train, your phone gets online with no cable at all. Fixed broadband reaches a building through a cable or fibre line, so it is tied to one place. It usually gives a higher, steadier bandwidth and a lower latency.
+00:00:01.200 --> 00:00:10.584
+Think of the internet at home, on your father's laptop. A cable comes into the house... and it stays in the house. You cannot carry it onto a train.
 
-00:00:22.250 --> 00:00:37.918
-Mobile broadband gives internet access over the mobile phone network. It uses a SIM, radio waves and a phone mast. It works on the move, and where there is no cabled line. But it needs signal coverage, and the data can cost more.
+00:00:11.184 --> 00:00:27.370
+In the exam, you write about broadband: bandwidth and latency... and stability. Bandwidth is the data each second. Latency is the delay. And digging cables into a village is costly. Cost of infrastructure.
 
-00:00:38.500 --> 00:00:55.768
-A cellular network is the network of masts and cells that the mobile phone system uses. Three G, four G and five G are generations of it. Four G has greater bandwidth and lower latency than three G, and five G improves on four G again.
+00:00:28.320 --> 00:00:37.241
+Now, on a train, your phone is still online, with no cable at all. It talks by radio waves to a tall phone mast.
 
-00:00:56.350 --> 00:01:07.443
-Here are fixed and mobile side by side. Questions of this type ask how a connection gives access, why four G beats three G, or which suits a traveller or a village.
+00:00:37.841 --> 00:00:52.018
+In the exam, you write: the mobile phone network... provides access to the Internet. Three G, four G and five G are the generations of that network. A bigger number is newer.
 
-00:01:08.550 --> 00:01:28.266
-Method. Step one: say which connection is meant, and how it reaches the user. That is a cable or fibre line, or the phone network and masts. Step two: give a feature, such as portability, bandwidth, latency, cost or coverage. Step three: for explain, add the cause, joined by because.
+00:00:52.618 --> 00:01:05.943
+So it works while you travel, in a car or on a bus, or in a village where nobody has laid a cable. In the exam, you write: access the Internet when on the move... and lack of wired infrastructure.
 
-00:01:28.850 --> 00:01:41.318
-For a discussion, give a benefit and a drawback for each connection. Link each one to the scenario, such as a travelling musician or a rural village. Then end with a reasoned conclusion.
+00:01:06.893 --> 00:01:14.503
+Why is four G better than three G? Think of a road. A wider road lets more cars through every second.
 
-00:01:41.900 --> 00:01:50.123
-Here is the trap. Write about how the connection works. Do not write about the benefits of having the internet, such as sharing files.
+00:01:15.103 --> 00:01:24.977
+In the exam, you write: it has greater bandwidth. That gives quicker access to files... faster data transfer speeds... and lower latency.
 
-00:01:51.250 --> 00:02:04.570
-Worked example. Here is a real exam question from June twenty twenty five. Viren pays for cloud based storage. Explain why four G is a better choice than three G to access it. Two marks.
+00:01:27.377 --> 00:01:34.500
+Copy these exam words into your notes. Broadband: bandwidth and latency... and stability.
 
-00:02:05.150 --> 00:02:10.643
-Plan the marks. Two marks means a benefit for Viren, and then the cause of that benefit.
+00:01:35.100 --> 00:01:41.093
+Mobile broadband: you access the Internet when on the move, using the mobile phone network.
 
-00:02:11.200 --> 00:02:17.493
-The benefit is that files in cloud storage are accessed and transferred faster, or with less delay.
+00:01:43.493 --> 00:01:52.250
+Now, the method. Step one. Say how the connection works. A cable line... or the mobile phone network.
 
-00:02:18.050 --> 00:02:24.246
-The cause is that four G has a greater bandwidth than three G. So more data can be sent each second.
+00:01:52.850 --> 00:02:00.717
+Step two. Give a feature. Bandwidth, latency, on the move, or lack of wired infrastructure.
 
-00:02:24.800 --> 00:02:35.251
-A tempting answer is that four G is better because it is wireless. Reject it. Three G is wireless too, so it is not a difference. Use bandwidth instead.
+00:02:01.317 --> 00:02:09.413
+Step three. For an explain question, add the cause. Quicker access to files, because it has greater bandwidth.
 
-00:02:35.850 --> 00:02:54.334
-Here is the exam ready answer. Files in cloud storage can be accessed and transferred faster over four G, because four G has a greater bandwidth than three G, so more data can be sent each second. This explanation is by olevels dot com, not an official mark scheme.
+00:02:11.813 --> 00:02:32.471
+Exam trap! If the question asks how four G lets people work anywhere, do not write the benefits of four G. Fast speeds do not earn the mark. The mark is: access the internet without needing Wi-Fi. Wi-Fi is the wireless signal inside a building.
 
-00:02:55.450 --> 00:03:08.259
-Common mistake. A common mistake is to say four G is faster, with no reason. Always add the cause. Four G transfers faster because it has a greater bandwidth, or a lower latency.
+00:02:33.071 --> 00:02:43.629
+And do not write what the internet can do, like cloud storage, or working with colleagues. Say what the connection uses: the mobile broadband network.
 
-00:03:09.400 --> 00:03:23.865
-Your turn. Now you try. This is from November twenty twenty four. Jan buys a new computer. Describe how four G allows people to work from anywhere. Two marks. Write your answer, then choose Continue to Answer.
+00:02:46.029 --> 00:03:03.600
+Now, a real exam question, from June twenty twenty-five, Paper one. Explain why 4G is a better choice than 3G to access cloud storage. Cloud storage means keeping your files on the internet, not on your device. Two marks.
 
-00:03:25.000 --> 00:03:41.195
-Answer. Four G is mobile broadband. A laptop or phone connects to the mobile phone network through a phone mast, using a SIM. It needs no Wi Fi and no cabled line, so people can get online and work from anywhere with coverage.
+00:03:04.200 --> 00:03:12.964
+Two marks means a benefit, and then the cause. The benefit is quicker access to files. The cause is that it has greater bandwidth.
 
-00:03:41.750 --> 00:03:51.849
-A common wrong answer is that they can use cloud storage and share files. That describes the internet, not how four G gives access, so it loses the marks.
+00:03:13.564 --> 00:03:15.222
+That is the mark scheme.
 
-00:03:52.400 --> 00:03:58.777
-So remember the method. Say how the connection reaches the user, give a feature, then add the cause.
+00:03:17.622 --> 00:03:25.226
+Your turn! Describe how mobile broadband can be used to provide access to cloud-based services. Two marks.
+
+00:03:25.826 --> 00:03:30.073
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:35.473 --> 00:03:41.993
+Answer. The mobile phone network... provides access to the Internet. Two marks!
+
+00:03:42.593 --> 00:03:49.772
+Remember. Say how the connection works. And four G has greater bandwidth than three G.

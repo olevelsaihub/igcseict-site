@@ -1,11 +1,22 @@
-Idea. Think about the apps on your phone. A photo editor, a messaging app, a calendar. Each is built for a job, and application software is grouped into types by that job. There are office productivity, web authoring, image editing, sound editing, project management, control and communication software. Always name the type, never a brand. Each type has its own features. Image editing has crop, brightness, contrast, filters and effects, and adding text. Sound editing has recording, cut, trim and join, fade in and out, and layering several tracks. Project management software helps a team finish a project on time. A Gantt chart shows the tasks on a timeline. The critical path is the longest chain of tasks that depend on each other. It sets the shortest time the project can take. Milestones mark key points. Collaboration tools let the team share work. Communication software, such as email, sends messages and files and can give remote access. Questions of this type ask for a type, a feature, the best software for a job, or a drawback of email.
-
-Method. Step one: name the type of software, not a brand. Step two: pick a feature that really belongs to that type. Step three: say how the feature helps the user in the situation, such as meeting a deadline. Here is the trap. A feature with no use only earns half the marks in a describe question. Always add what the feature does for the user.
-
-Worked example. Here is a real exam question from June twenty twenty one. Hugh has a music project with a deadline. We must describe two features of project management software that help him finish in time. It is four marks, so two features, each with its use. So we plan two pairs. A feature, then its use, twice. Feature one: a Gantt chart. It shows all the tasks on a timeline. So Hugh can see the order of the tasks, and check that each one finishes before the deadline. Feature two: collaboration tools. They let Hugh share the workload, and tell others when a task is ready for them to start. So the project does not get delayed. A tempting wrong route is to name a brand of software, or to give a feature with no use. Reject it. Name the feature, then say what it does for Hugh. Here is the exam ready answer. Two features, each with its use. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to give a feature of the wrong software, such as filters for sound editing. Filters belong to image editing. Another is to say communication software is used to communicate. Say it sends messages or shares files.
-
-Your turn. Now you try. This is from November twenty twenty four. Stevie's company creates graphics to share online. Give two key features of image editing software that he could use to edit a photograph. It is two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Any two different features of image editing earn the marks. For example, crop, which cuts out unwanted parts of the photograph, and brightness or contrast, which make it lighter or clearer. Filters and effects would also be accepted. The most common wrong answer is the name of a brand of editing software. A brand is not a feature, so it loses the mark. Another is giving two features that are really the same. So remember the method. Name the type, pick a feature that belongs to it, and say how it helps the user.
+Look at the apps on a phone. A notes app, a calendar, a photo editor. Each one is built for a job, and software is grouped by its job.
+In the exam, you write the type: word processing... spreadsheet... presentation... database management.
+Never write a brand name. The mark scheme does not accept proprietary names.
+A photo editor tidies your photo, like trimming the edges of a picture before you stick it in your scrapbook. In the exam, you write: graphics or image editing. Its features are cropping, which cuts off the edges... filters or effects... and add text.
+A voice recorder app makes a song. You write: sound editing. Its features are recording, cut, trim, fade in, fade out... and layering, which means many tracks at once.
+Now think of a school sports day plan. Who does what, and when. You write: project management. A Gantt chart puts the tasks on a timeline.
+And the critical path is the timeline of all dependent tasks. Dependent means one task cannot start until another has finished.
+Sending a message on WhatsApp. You write: communication software. It is for sending messages or emails... exchanging data or files... and remote access to systems.
+Copy these exam words into your notes. Image editing: cropping, filters or effects, add text.
+Sound editing: recording, cut, trim, fade in, fade out. And project management: Gantt chart and critical path.
+Now, the method. Step one. Name the type of software, never the brand.
+Step two. Choose a feature that belongs to that type. Cropping belongs to images. Fade belongs to sound.
+Step three. If it says describe, add what the feature does for the person in the question.
+Exam trap! For communication software, do not write only communicate. It is too close to the question.
+And a brand name, like the name of a company, earns nothing. Write the feature or the type. The type tells the examiner the job. The feature tells the examiner what it can do.
+Now, a real exam question, from June twenty twenty-two, Paper one. The hotel staff use project management software. State what is meant by the term critical path. One mark.
+Think of the plan on the chart. A cricket match cannot start until the pitch is ready. Some tasks must wait for others. The critical path is the line through all of those dependent tasks.
+That is the mark scheme.
+Your turn! From November twenty twenty-four, Paper one. Stevie edits a photograph. Give two key features of image editing software that he could use. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two. For example, cropping... and filters or effects. One mark each!
+Remember. Name the type, not the brand. Then give a feature that belongs to that type.

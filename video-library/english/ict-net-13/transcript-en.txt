@@ -1,11 +1,24 @@
-Idea. Think of a restaurant. The customer asks for a meal, and the waiter takes the order to the kitchen. The kitchen stores the food and sends it out. A client is a computer that requests resources, such as files or web pages. A server is a powerful computer that stores data and software, and answers those requests. In a peer-to-peer network, there is no dedicated server. Every computer is equal. Each one can share its own files and request files from the others. A client-server network has one central server in charge. Client-server has better security, because the server controls user access rights, which decide who can open which files. It also gives central backup and administration. The drawbacks are higher cost, skilled staff, and a single point of failure. Peer-to-peer is the reverse. A roaming profile is stored on the server, so a user can log in at any computer, which is called hotdesking, and see their own settings and files. Questions ask for roles, benefits, drawbacks, or roaming profiles.
-
-Method. Step one, decide which model is asked about, and whether the question wants a benefit or a drawback. Underline both words. Step two, name the point, such as security, backup or cost. Step three, add because and the reason. Here is the trap. The word better on its own earns nothing. Say what is better, and why it is better.
-
-Worked example. Here is a real question from June twenty twenty four. Joe connects to different types of networks. Explain one benefit of using a client-server network rather than a peer-to-peer network. Two marks. Two marks means a benefit, then because, then the reason. We will write it as one clear sentence. The benefit. A client-server network has better security. That is the first mark, for one valid point. The reason. The server controls each user's access rights from one place, so users can only open the files they are allowed to use. A tempting wrong route is to write that client-server is faster. It sounds like a benefit, but there is no reason, and it is not a recognised benefit of client-server. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say a roaming profile stores files on each computer, when you are asked about hotdesking. It is held on the server, which is why a user can log in at any computer.
-
-Your turn. Now you try. This is from June twenty twenty four, from the regional paper. Tessy connects to different types of networks. Explain two drawbacks of using a client-server network rather than a peer-to-peer network. Four marks. Write your answer, then choose Continue to Answer.
-
-Answer. Here are the two drawbacks, each with a reason. Drawback one: it is costly and complex to maintain, because a server needs regular updates, backups and monitoring. Drawback two: it has a single point of failure, because if the server fails, the clients lose access to their files. A common wrong answer is to give a benefit, such as better security. The question asks for drawbacks of client-server, so a benefit earns nothing. So remember: choose the model, name the point, then add because and the reason. Check whether the question asks for a benefit or a drawback, because the two models swap them.
+Think of a restaurant. You ask the waiter for a meal. Your computer is like you... it asks. In the exam, you write: a client is there to request data from a server.
+And the kitchen? It keeps all the food, and answers every order. In the exam, you write: a server is there to provide a central store of data and applications... and handle requests by clients.
+Now think of friends swapping notebooks. Nobody is the boss. This is peer-to-peer. In the exam, you write: each device can share its own resources and request resources from the other devices.
+Resources just means files and printers. In the exam, you write: data is stored locally on the networked devices.
+Why do schools use a server? Think of one office, where the head teacher decides who may open which cupboard. In the exam, you write: control of user access rights, to increase security.
+Next, one copy of everything is kept in one place. In the exam, you write: centralised backup, so each client does not have to be backed up separately.
+And centralised administration, to roll out updates. Roll out means send to every computer.
+Imagine your desk and bag set up the same way in every classroom. This is a roaming profile. In the exam, you write: the user's data is downloaded from a server, after they log on.
+But if the server breaks, everyone is stuck. In the exam, you write: a single point of failure, because clients depend on the server for access to resources.
+Copy these exam words into your notes. Client: requests data from a server. Server: a central store, and it handles requests.
+Peer-to-peer: each device shares and requests. Client-server benefits: access rights, centralised backup, centralised administration. Drawback: a single point of failure.
+Now, the method. Step one. Underline the model, client or server or peer-to-peer. Then underline benefit or drawback.
+Step two. Name the point. Access rights, backup, administration... or a single point of failure.
+Step three. Add the linked effect. Use the word so, or because.
+Exam trap! Do not mix up the two jobs. On a question about a client, the scheme says do not award answers that describe the role of a server.
+Second trap. One mark is the point. The second mark is the reason.
+Now, a real exam question, from June twenty twenty-four, Paper one. Describe one role of a server in a client-server network. Two marks.
+Mark one. The server is a central store of data and applications.
+Mark two. And it handles requests by clients.
+That is the mark scheme.
+Your turn! A real question from June twenty twenty-four, Paper one R. Describe one role of a client in a client-server network. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. A client is there to request data... from a server. Two marks!
+Remember. A client requests data from a server. A server is a central store, and it handles requests by clients.

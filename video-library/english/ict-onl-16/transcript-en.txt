@@ -1,11 +1,21 @@
-Idea. A phone has a life. It is made, it is used, and one day it is thrown away. Each stage affects the environment. Making devices uses energy and causes pollution. It also needs raw materials, such as metals, that are mined, and mining can destroy the habitats of wildlife. Using devices needs electricity. Servers and data centres use power to run and to cool. A data centre is a building full of servers. Much of that power comes from fossil fuels, which increases global warming. Disposal creates e waste, which means thrown away electronic devices. Toxic substances can leak into soil and water, and burning waste causes air pollution. This can harm human health. Batteries add to it, because lithium is mined, chemicals can leak, and recharging often uses non renewable energy. There are ways to reduce the harm. Use renewable energy, make data centres efficient, reuse and refurbish devices, recycle, and dispose of waste safely. Reusing a device saves resources and means less landfill. ICT can also help the environment. Sensors monitor air and water. Online meetings reduce travel. The cloud lets people share resources. Questions ask for an impact, a way to reduce harm, or a benefit.
-
-Method. Step one: decide the life stage, which is making, using or disposing. Questions often want a different stage. Step two: name the effect or solution, such as mining, toxic waste, renewable power or reuse. Step three: say what it causes or achieves, such as habitat loss or less landfill. Here is the trap. Do not repeat the impact that the question already gives. If it says making devices uses energy, writing about energy again earns nothing. Choose a different impact.
-
-Worked example. Here is a real exam question from June twenty twenty five. Viren designs websites. The question says manufacture of devices uses energy and causes pollution. Describe one other way the manufacture of devices impacts the environment. It is worth two marks. Describe means name the impact, then say what it leads to. Two marks means one pair. The stage is manufacture, and it must not be energy or pollution. The impact is that raw materials, such as metals, have to be mined to make the devices. The effect is that mining can destroy the habitats of wildlife and damage the soil. A tempting wrong route is to write that old devices become e waste. That is true, but it is the disposal stage, not manufacture. Reject it, because the question asks about manufacture. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. Raw materials such as metals have to be mined to make the devices, which can destroy the habitats of wildlife and damage the soil.
-
-Common mistake. A common mistake is to write pollution, with no type or cause. Say which kind and where it comes from, such as burning e waste causing air pollution.
-
-Your turn. Now you try. This is from June twenty twenty four. Joe's radio show is available online. Explain two negative environmental impacts of this. It is four marks, so you need two pairs. Write your answer, then choose Continue to Answer.
-
-Answer. Impact one: the show is stored on servers, which use electricity to run and to cool. Much of that power comes from fossil fuels, so global warming increases. Impact two: people need newer devices to use online services. The old devices are thrown away, so e waste grows, and toxic substances can leak into the soil and water. A common wrong answer is it uses more electricity, with nothing said about what uses it. That is too vague, so it loses the marks. Name the servers, and say what the power causes. So remember the method. Decide the life stage, name the effect, then say what it causes.
+Think about your phone. Before you got it, someone dug metals out of the ground to make it. That is the manufacture stage. Manufacture means making something in a factory.
+In the exam, you write: increased use of mining, and limited resources. Limited means there is only so much. Because of the need for more digital devices.
+Every day, you charge it. The power often comes from burning fuel. In the exam, you write: increased energy and resource use, because devices require electricity.
+Burning fuel puts gas in the air, and that warms the planet, like a hot room with the windows shut. In the exam, you write: increased global warming, because of use of fossil fuels.
+At last the phone is thrown away, onto a rubbish heap. Rain falls on it, and it soaks into the ground. In the exam, you write: toxic substances can leak into soil or groundwater. Toxic means poisonous.
+Sometimes old devices are burned. In the exam, you write: air pollution, caused by burning e-waste. E-waste means old electronic things that are thrown away.
+The good news? The sun and rivers can make power without burning fuel. In the exam, you write: use renewable energy, such as hydro or solar.
+Copy these into your notes. Manufacture: mining, and limited resources. Use: energy use, and global warming.
+Disposal: toxic substances, and air pollution. And one fix: renewable energy.
+Now, the method. Step one. Think of your phone's life: made, used, thrown away. Find the stage: manufacture, use, or disposal.
+Step two. Name the effect on the environment, using the exam words you copied.
+Step three. Add the because. On a two mark question, the effect is one mark... and the link is the second.
+Exam trap! Do not just write uses more energy. The mark scheme says: do not accept it, without saying what it is used for.
+And one mark is for the effect. The because is the second mark. Never leave it out.
+Now, a real exam question, from June twenty twenty-five, Paper one. The manufacture of devices uses energy and causes pollution. Describe one other way the manufacture of devices impacts the environment.
+Read the words one other. Not energy... and not pollution. Those are already given. So I choose mining, and I say what the mining causes.
+That is the mark scheme.
+Your turn! November twenty twenty-four, Paper one. Explain one benefit to the environment of reusing devices. It is two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It reduces e-waste. Because reusing devices prevents them from adding to landfill, or being incinerated. Incinerated means burned. Two marks!
+Remember. Name the stage, give the effect, then add because. Manufacture, use, disposal... each has its own exam words.

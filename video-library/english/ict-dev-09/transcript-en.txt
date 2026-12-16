@@ -1,11 +1,28 @@
-Idea. Think about doing homework at your desk. Your desk holds the books you are using right now. When you finish, you clear the desk. A computer has a desk too. It is called main memory, and it holds the programs and data the processor is using at this moment. There are two types of main memory. RAM stands for Random Access Memory. ROM stands for Read Only Memory. Random means any place in the memory can be reached directly. It does not mean chosen by chance. RAM is volatile. Volatile means its contents are lost when the power is turned off. ROM is non volatile, so its contents stay. ROM also cannot normally be changed. That is why it holds the start up instructions, which the computer needs every time it is switched on. Questions of this type ask you to name RAM or ROM, give a characteristic, or explain how a characteristic affects what the memory is used for.
-
-Method. Step one: write the full name if it is asked. Step two: choose a characteristic, such as volatility, or whether the contents can change. Step three: say what it means, then link it to the use. For example, volatile, so data is lost without power, so RAM only holds work in progress. Here is the trap. RAM is volatile and ROM is non volatile is only one characteristic, seen from two sides. It earns marks once. For a second characteristic, pick a different idea, such as ROM cannot be changed.
-
-Worked example. Here is a real exam question from November twenty twenty. Sachini is buying a laptop. The question says RAM can be increased, so we cannot use that. We must describe how two other characteristics of RAM and ROM affect their use. Four marks. Four marks means two characteristics, and each one needs its effect on use. So we plan two pairs. Characteristic one. RAM is volatile, so its contents are lost when the power is turned off. This means RAM is only used for the programs and data being used at the moment. Characteristic two. ROM cannot be changed by programs. This means it is used to hold the fixed start up instructions, which must be there every time the computer starts. A tempting wrong route is to write ROM is non volatile as the second characteristic. It sounds new, but it is the same idea as RAM being volatile. Reject it, and use cannot be changed instead. Here is the exam ready answer. Two characteristics, each with its effect on use. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to mix up RAM and storage. RAM does not keep your saved files. Files are saved on storage, such as a hard disk, because storage keeps data without power.
-
-Your turn. Now you try. This is from June twenty twenty four. Joe streams a radio show. His computer has eight gibibytes of RAM, and each recording uses three hundred mebibytes. State two benefits of using storage, rather than RAM, to save the radio shows. Write your answer, then choose Continue to Answer.
-
-Answer. Benefit one: storage is non volatile, so the shows are kept when the computer is turned off. Benefit two: storage holds much more than RAM, so many more shows can be saved. Eight gibibytes of RAM would fill up after about twenty seven recordings. A common wrong answer is storage is faster. RAM is faster than storage, so that answer is wrong and loses the mark. So remember the method. Name the memory, give a characteristic, then link it to what the memory is used for.
+Think about your study desk. When you do homework, you keep the books you need right now... on the desk.
+A computer has a desk too! In the exam, you write: main memory. It stores the data and instructions for the CPU. The CPU is the brain of the computer... the part that does the work.
+There are two types of main memory. RAM... stands for Random Access Memory. And ROM... stands for Read Only Memory.
+RAM is like a whiteboard. You write on it, rub it out, and write again. In the exam, you write: RAM can be changed.
+But when the light goes... everything on the RAM is wiped clean.
+Like load shedding.
+In the exam, you write: RAM is volatile. The contents are lost when not powered.
+ROM is like the words printed in your textbook. You can read them... but you cannot change them. In the exam, you write: ROM cannot be changed.
+And the print is still there tomorrow, even with no light. In the exam, you write: ROM is non-volatile. Data is retained when the power is off. Retained means kept.
+So what is kept in ROM? The first instructions a computer needs when you press the power button.
+Like switching on a laptop.
+In the exam, you write: ROM is used to store startup instructions. There is no need for the instructions to change.
+And why is RAM called random? It does not mean by chance. The computer can jump straight to any place, like opening a book straight at page fifty.
+In the exam, you write: data does not have to be stored sequentially. Sequentially means in order, one after another.
+Copy these exam words into your notes. RAM: volatile... and it can be changed.
+ROM: non-volatile, it cannot be changed... and it stores the startup instructions.
+Now, the method. Step one. Find the clue in the question.
+Step two. Power lost, or data in use... that is RAM. Startup, kept when the power is off, never changed... that is ROM.
+Step three. Write the exam word, and what it means. Volatile... so the contents are lost when not powered.
+Exam trap! Random does not mean by chance. The mark is: data does not have to be stored sequentially.
+And on a describe question, one word is not enough. Volatile is one mark. What it means is the second mark.
+Now, a real exam question, from June twenty twenty-five, Paper one. State one reason why read only memory is used to store the program needed to load the operating system. The operating system is the main program that runs the computer.
+Read only memory is ROM. This program is needed at startup... so it must still be there after the power was off. ROM is non-volatile.
+That is the mark scheme.
+Your turn! A smart TV is unplugged. Part A. State the type of memory that loses its data. Part B. State the type of memory that stores the TV's startup instructions.
+Say your answers. When you are ready, choose Continue to Answer.
+Answer. Part A is RAM, because RAM is volatile. Part B is ROM, because ROM is non-volatile. Perfect!
+Remember. RAM is volatile. ROM is non-volatile, and it stores the startup instructions.

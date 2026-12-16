@@ -1,11 +1,20 @@
-Idea. When you give a talk, you can forget what to say on a slide. Speaker notes are text typed in the notes pane under a slide. Only the presenter reads them. The audience does not see them. Speaker notes remind the presenter what to say, so the talk stays on topic and nothing is forgotten. That is a reason examiners accept. They are not written for the audience to read. A handout prints several slides on one sheet, for people to keep. A notes page prints one slide with its notes underneath. You choose which, and how many slides per page, when you print. The Notes and Handouts footer is separate from the slide footer. It prints only on handouts and notes pages. In Paper two, the task tells you the text to type, and the layout to print.
-
-Method. Step one: click the slide named in the task, then click in the notes pane and type the notes exactly as given. Notes on the wrong slide, or in different words, lose the mark. Step two: open Insert, then Header and Footer, and click the Notes and Handouts tab. Tick Footer, type the text asked for, and click Apply to All. Step three: open the print screen, choose Handouts or Notes Pages, and set the number of slides per page. Check the preview shows the footer. Then print or save as PDF, and save the presentation.
-
-Worked example. Here is a real task from November twenty twenty. Lucia has a presentation for her holiday company. Put your name, candidate number and centre number in the Notes and Handouts footer, and print handouts with two slides on each sheet. One mark. Open Insert, then Header and Footer, and click the Notes and Handouts tab. This is the tab the task names. A tempting wrong route is the Slide tab, because it looks almost the same. Reject it. That footer prints on the slides, not on the handouts. Tick Footer, and type your name, candidate number and centre number. Then click Apply to All. If you forget Apply to All, the footer does not appear. Now open File, then Print. Choose Handouts, and set two slides per page. Check the print preview, then print or save as PDF. The result is A four sheets with two slides on each, and your three details in the footer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is printing the slides when the task asks for handouts, or choosing the wrong number of slides per page. Read the layout in the task, and match it exactly.
-
-Your turn. Now you try. This is from November twenty twenty one. Medi wants speaker notes added to Slide one, then the presentation printed with the notes showing. Write your answer, then choose Continue to Answer.
-
-Answer. Select Slide one, click in the notes pane, and type both notes exactly as given. Check that they are on slide one, and not on another slide. Then open File, then Print, and choose Notes Pages. The preview shows Slide one with the notes underneath. Print it, and resave the presentation. A common wrong answer is printing the slides. The notes are not on a slide print, so the mark is lost. So remember the method. Type the notes, set the Notes and Handouts footer, choose the layout, and check the preview.
+Imagine you must give a speech in class. You keep a small card in your hand, with reminders on it. Only you can see the card.
+Presentation software has a card like that. It is a box under each slide, and the audience cannot see it. In the exam, you write: speaker notes.
+Why do speakers use them? The slide holds only a few short points, and the extra things to say go in the notes. In the exam, you write: use bullets, and use the notes for additional information.
+There is a second reason. It would be too much to put everything on the slide. In the exam, you can also write: to save including all the information on the slides.
+Now look at a printed worksheet. At the bottom of every page is a small line, like the name of your school. In the exam, you write: Notes and Handouts footer. Footer means the line at the bottom of the page.
+A handout is a printed sheet with several small slides on one page, for your audience to keep. In the exam, you write: handouts print, two slides per A4 sheet. A4 is the normal size of printer paper.
+Copy these exam words into your notes. Speaker notes: use bullets, use the notes for additional information, and save including all the information on the slides.
+Then the footer, and the print. Notes and Handouts footer. And handouts print, two slides per A4 sheet.
+Now, the method, on the software screen. Step one. Click the slide named in the task. Click in the notes pane under it, and type the notes exactly as given.
+Step two. Open Insert, then Header and Footer. Click the Notes and Handouts tab. Tick Footer, type the text asked for, and click Apply to All.
+Step three. Open File, then Print. Choose Handouts, and set the number of slides per page. Check that the preview shows the footer. Then print.
+Exam trap! The Slide tab looks almost the same. But that footer prints on the slides, not on the handouts. Use the Notes and Handouts tab.
+And print the layout the task asks for. Do not print one slide on each page. Print two slides per A4 sheet.
+Now, a real exam question, from November twenty twenty, Paper two. Enter your name, candidate number and centre number in the Notes and Handouts footer. Print a handouts copy of the presentation that shows two slides on each A4 sheet.
+Two jobs. First, the footer. Tick Footer, and type your name, candidate number and centre number. Second, print handouts, with two slides on each sheet.
+That is the mark scheme.
+Your turn! A real question from June twenty twenty-three, Paper two. Enter the company name, Prestige Canal Holidays, in the Notes and Handouts footer. Think about which tab you use.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Open the Notes and Handouts tab. Tick Footer, type the company name, Prestige Canal Holidays, and click Apply to All. Perfect!
+Remember. Speaker notes: use the notes for additional information. And for handouts, use the Notes and Handouts footer, and print two slides per A4 sheet.

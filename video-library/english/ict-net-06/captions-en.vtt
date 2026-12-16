@@ -1,52 +1,58 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:20.225
-Idea. Think of your home. A games console on a cable never lags. A tablet on Wi Fi can move into the garden, but the picture sometimes freezes. That is the trade off between wired and wireless. A wired connection uses a cable to carry the data. A wireless connection uses radio waves.
+00:00:01.200 --> 00:00:11.929
+Think of your home. A games console joined by a cable never lags, even when the whole family is online. A cable that carries data is called wired.
 
-00:00:20.800 --> 00:00:43.700
-Wired connections usually have a higher bandwidth, which is the data carried each second, and a lower latency, which is the delay. They are more reliable, because the cable shields the signal from interference. They are more secure, because someone must plug into the cable to intercept data. The drawbacks are no movement, cables to buy and fit, and a trip hazard.
+00:00:12.529 --> 00:00:29.846
+In the exam, you write: wired is faster, with higher bandwidth, and lower latency. It is a more stable connection, with less interference. And it is more secure. Bandwidth is data each second. Latency is the delay.
 
-00:00:44.250 --> 00:00:59.469
-Wireless devices can move about. Wireless is quick and cheap to set up, and needs fewer cables. The drawbacks are that it is usually slower, has a shorter range, suffers from interference and obstacles, and is easier to intercept.
+00:00:30.796 --> 00:00:44.546
+Now the tablet in the garden. No cable, so you can walk about. In the exam, you write: wireless... you can move around, while transferring data. Wireless uses radio waves, not a cable.
 
-00:01:00.050 --> 00:01:15.333
-So choose wired where speed and reliability matter, such as a busy studio. Choose wireless where moving about matters. Questions of this type ask you to give, explain or discuss benefits and drawbacks, or to choose for a place.
+00:00:45.146 --> 00:00:56.899
+And there are no cables lying on the floor for people to trip over. In the exam, you write: no trailing wires. You do not have to waste time finding or connecting cables.
 
-00:01:16.450 --> 00:01:38.733
-Method. Step one: decide whether the question wants wired or wireless, and benefits or drawbacks. Step two: pick a point, such as speed, latency, reliability, interference, security, mobility, set up or cost. Step three: for explain, add the cause, joined by because. Step four: for a place, match the choice to the need.
+00:00:57.499 --> 00:01:15.390
+But there is a price. A tablet far away from the router in the garden may drop the connection, or freeze, and anyone nearby could try to listen in. In the exam, you write: wireless has a shorter range... suffers interference... and is less secure.
 
-00:01:39.300 --> 00:01:45.849
-Here is the trap. Check the side. Many wrong answers give a true fact for the wrong type of connection.
+00:01:17.790 --> 00:01:26.811
+Copy these exam words into your notes. Wired: faster, lower latency... more secure. But it cannot move around.
 
-00:01:46.950 --> 00:02:02.349
-Worked example. Here is a real exam question from November twenty twenty three. Gail uses wired communication at a concert venue. Explain two benefits of using a wired network. Four marks, so each benefit needs a cause.
+00:01:27.411 --> 00:01:33.309
+Wireless: you can move around. But it has a shorter range... and it is less secure.
 
-00:02:02.900 --> 00:02:10.865
-Plan the marks. One mark for the first benefit and one for its cause. One mark for the second benefit and one for its cause.
+00:01:35.709 --> 00:01:44.588
+Now, the method. Step one. Check the side. Wired, or wireless? A benefit, or a drawback?
 
-00:02:11.450 --> 00:02:21.412
-Benefit one is that data is transferred faster. The cause is that a wired connection has a greater bandwidth and a lower latency than a wireless one.
+00:01:45.188 --> 00:01:55.391
+Step two. Pick a point. Think of bandwidth, latency, interference, security, or moving around. Choose the one that fits the question best.
 
-00:02:22.000 --> 00:02:32.333
-Benefit two is that the connection is more reliable. The cause is that the cable shields the signal from electromagnetic interference from other devices.
+00:01:55.991 --> 00:02:04.147
+Step three. For an explain question, add the cause. Wired, because there is less chance of interference.
 
-00:02:32.900 --> 00:02:44.195
-A tempting benefit is that wired is easier to set up. Reject it. Cables must be bought and fitted, so that is a drawback of wired. Easy set up is a wireless benefit.
+00:02:06.547 --> 00:02:17.480
+Exam trap! Check the side. Which one is a benefit of wired? Decreases latency. Increases portability is a wireless benefit.
 
-00:02:44.750 --> 00:03:04.803
-Here is the exam ready answer. One: data is transferred faster, because wired has greater bandwidth and lower latency. Two: the connection is more reliable, because the cable shields the signal from interference. This explanation is by olevels dot com, not an official mark scheme.
+00:02:18.080 --> 00:02:24.728
+And never write safer on its own. Write what is safer. Enhanced security.
 
-00:03:05.950 --> 00:03:19.464
-Common mistake. A common mistake is to write safer, or easier, or cheaper, with nothing more. Say what is safer. Wired is more secure, because someone must plug into the cable to intercept the data.
+00:02:27.128 --> 00:02:51.174
+Now, a real exam question, from June twenty twenty-four, Paper one R. Tessy's studio contains many electronic devices. Explain the choice of connectivity Tessy should use when connecting a laptop to the LAN in the studio. A LAN is a local area network, computers joined in one building. Two marks.
 
-00:03:20.600 --> 00:03:39.421
-Your turn. Now you try. This is from June twenty twenty four. Tessy's studio contains many electronic devices. Explain the choice of connectivity she should use to connect a laptop to the LAN in the studio. Two marks. Write your answer, then choose Continue to Answer.
+00:02:51.774 --> 00:03:08.874
+Many electronic devices, all giving off signals. That is interference. A cable is shielded from it, so the signal stays clean. So the choice is wired. Always use the clue in the question. Here the clue is many electronic devices.
 
-00:03:40.550 --> 00:03:53.961
-Answer. Tessy should use a wired connection. The studio has many electronic devices, which cause interference. A cable is shielded from interference, so the connection is more reliable than wireless.
+00:03:09.474 --> 00:03:11.132
+That is the mark scheme.
 
-00:03:54.550 --> 00:04:10.313
-A common wrong answer is wireless, so she can move around. Moving about is not the reason that earns the mark here. Wireless is only credited with a cable reason, such as no trip hazards. In this studio, interference is the stronger point.
+00:03:13.532 --> 00:03:19.723
+Your turn! Give two benefits of using wired connectivity with a tablet computer. Two marks.
 
-00:04:10.900 --> 00:04:16.728
-So remember the method. Choose the side, pick a point, add the cause, and match it to the need.
+00:03:20.323 --> 00:03:24.674
+Say your answers. When you are ready, choose Continue to Answer.
+
+00:03:30.074 --> 00:03:45.860
+Answer. One. Faster speeds, or greater bandwidth. Two. A more reliable, stable connection. Any two earn two marks! Notice that both points are about wired, not wireless.
+
+00:03:46.460 --> 00:03:55.591
+Remember. Wired is faster, more stable and more secure. Wireless lets you move around, but it has a shorter range.

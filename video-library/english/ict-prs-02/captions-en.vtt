@@ -1,55 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.303
-Idea. Think of a talk where each slide is a card you hold up. You decide what is on it, how it arrives, and where the audience goes next. A presentation is a set of slides built like that.
+00:00:01.200 --> 00:00:11.371
+Think of a teacher holding up cards in class. Each card shows one thing. A presentation is a set of cards like that. Each card is a slide.
 
-00:00:12.900 --> 00:00:28.653
-An animation controls how an object appears on one slide. A transition controls how one slide changes to the next. A hyperlink opens a file, a web page or a slide. An action button is a shape that links to a slide.
+00:00:11.971 --> 00:00:23.175
+In Paper two, the task says create the presentation. Every item in its list is a mark. In the exam, you write: Text from the PRESENTATION file.
 
-00:00:29.250 --> 00:00:40.162
-In Paper two, the task says create the presentation, and lists every item. Each item is a mark. So the job is to build each slide, and tick off every item.
+00:00:24.125 --> 00:00:39.127
+Now the teacher lifts the cards one by one, not all at once. That is an animation. It controls how things appear. In the exam, you write: each item in the list appears as a separate animation.
 
-00:00:41.300 --> 00:00:57.417
-Method. Step one: read the task and write a tick list for each slide. Step two: set the background and footer first, so every slide made afterwards follows them. Step three: add each slide, type the exact text, and format it as listed.
+00:00:39.727 --> 00:00:46.415
+Those little dots in front of each item are bullets. Write: bullets used for item list.
 
-00:00:58.000 --> 00:01:09.327
-Step four: insert and place the images, then add the animations and transitions with the settings asked for. Each effect must be on the right object, or on the right slide.
+00:00:47.365 --> 00:01:01.895
+When you turn a page in a book, the next page arrives. A transition is how one slide changes to the next. In the exam, you write: three seconds timed and automatic transition to the second slide.
 
-00:01:09.900 --> 00:01:25.298
-Step five: insert the links and action buttons, and choose the destination the task names. Step six: run the slide show, test every link, and save with the exact file name. A button that goes to the wrong slide gains nothing.
+00:01:02.845 --> 00:01:16.769
+Have you seen a sign that says, go back to the first page? An action button is that sign, on a slide. In the exam, you write: working action button to go to Slide two.
 
-00:01:26.400 --> 00:01:44.550
-Worked example. Here is a real task from November twenty twenty four. Leandro owns PaperBase, a stationery company. You build Slide one: a centred title, a text box with bullets and a pale yellow fill, separate animations, and an action button. Seven marks.
+00:01:17.368 --> 00:01:22.545
+And on the second slide, write: link from Slide two to Slide one.
 
-00:01:45.100 --> 00:01:56.021
-Add Slide one. Type the title Welcome to PaperBase. Then set the paragraph alignment to centre, and the vertical alignment to middle, so it is centred both ways.
+00:01:24.945 --> 00:01:31.188
+Copy these exam words. Animation: each item appears as a separate animation.
 
-00:01:56.600 --> 00:02:07.883
-Add a text box at the bottom left. Type the lead in line, then the three products. Put bullets on the three products only, not on the first line. Fill the box with pale yellow.
+00:01:31.788 --> 00:01:36.190
+Transition: three seconds, timed and automatic.
 
-00:02:08.450 --> 00:02:20.161
-A tempting wrong route is one animation on the whole text box. Reject it. The task says separate animations for each product, so each of the three items needs its own effect.
+00:01:36.790 --> 00:01:41.338
+Links: a working action button, and a link back to Slide one.
 
-00:02:20.750 --> 00:02:32.503
-Select cases, and add an entrance effect from the Animations menu. Repeat for pens and pencils, then for writing pads. The animation pane now lists three separate entries.
+00:01:43.738 --> 00:01:58.617
+Now, the method. Step one. Set the background and the footer first, so every slide follows them. The picture is set to seventy per cent transparency. The footer has an automatic date and the email address.
 
-00:02:33.100 --> 00:02:45.867
-Finally, insert an action button and set its link to Slide two. Run the slide show and click the button to test it. This explanation is by olevels dot com, not an official mark scheme.
+00:01:59.217 --> 00:02:04.092
+Step two. Type the exact title and text, then add the bullets.
 
-00:02:47.000 --> 00:02:59.627
-Common mistake. The most common mistake is linking a button to the wrong slide, and never testing it. Missing one item from the list is just as costly. Tick every bullet, then run the slide show.
+00:02:04.692 --> 00:02:08.906
+Step three. Add the animations, then the action button.
 
-00:03:00.750 --> 00:03:19.216
-Your turn. Now you try. This is from June twenty nineteen. Simon has a four slide presentation. Add a hyperlink on the final slide to the spreadsheet called TASK B one, and an action button that links to Slide one. Write your answer, then choose Continue to Answer.
+00:02:09.506 --> 00:02:14.392
+Step four. Run the slide show, and click every link to test it.
 
-00:03:20.350 --> 00:03:35.171
-Answer. For the hyperlink, select suitable text on the final slide, such as Spreadsheet TASK B one, then choose Insert, then Hyperlink. Choose to link to an existing file, pick the spreadsheet TASK B one, and click OK.
+00:02:16.792 --> 00:02:25.706
+Exam trap! One animation on the whole box. The mark is: each item in the list appears as a separate animation.
 
-00:03:35.750 --> 00:03:45.175
-For the button, insert an action button on the final slide, and set the hyperlink to the first slide. Click OK, run the show, and test both links.
+00:02:26.306 --> 00:02:31.300
+And spelling counts. The title needs a capital P and a capital B.
 
-00:03:45.750 --> 00:03:54.837
-A common wrong answer is leaving the button on its default link, which is often the next slide. A button that goes to the wrong slide gains nothing.
+00:02:33.700 --> 00:02:55.616
+Now, a real exam question, from November twenty twenty-four, Paper two. Create Slide one that includes the title Welcome to PaperBase, centred horizontally and vertically. Bullets, a pale yellow box, separate animations, and an action button to Slide two. Seven marks.
 
-00:03:55.400 --> 00:04:02.744
-So remember the method. Tick list, settings first, build each slide, add effects and links, then test and save.
+00:02:56.566 --> 00:03:03.517
+We build it piece by piece. First the title. Type it exactly, then centre it both ways.
+
+00:03:04.117 --> 00:03:10.996
+Next, the text goes at the bottom left, with bullets on the three products, and a pale yellow box.
+
+00:03:11.596 --> 00:03:18.419
+Then select cases, and add an effect. Do the same for pens and pencils, and for writing pads.
+
+00:03:19.019 --> 00:03:24.375
+Last, the action button to Slide two. Click it in the slide show, to test it.
+
+00:03:25.325 --> 00:03:26.984
+That is the mark scheme.
+
+00:03:29.384 --> 00:03:47.275
+Your turn! A real question, from November twenty twenty-four, Paper two. Create Slide two. It needs the title Ordering, centred on the page. The text, contact us by email to find out more. And an action button to Slide one. Three marks.
+
+00:03:47.875 --> 00:03:52.122
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:57.522 --> 00:04:07.275
+Answer. Here is Slide two. The title Ordering sits in the centre. Under it, the text. And a button that goes back to Slide one.
+
+00:04:07.875 --> 00:04:15.938
+The marks are: Ordering centred. The correct text. And a working link to go to Slide one.
+
+00:04:16.888 --> 00:04:24.795
+Remember. Tick off every item in the task. Make every link work, then run the slide show.

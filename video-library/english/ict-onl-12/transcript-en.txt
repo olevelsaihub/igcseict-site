@@ -1,11 +1,21 @@
-Idea. Online you can talk to anyone. That is useful, but a person online may not be who they say they are. The risks include cyberbullying, which means using messages or posts to hurt someone, and trolling. Misrepresentation means pretending to be someone else. Grooming is a stranger building trust to harm a young person. Anonymity means nobody knows who you are. It makes bullying and misrepresentation easier, because the offender is hard to identify. Sharing personal details can let strangers find you or misuse your identity. Geotagging adds the place where a photo was taken to the photo. If strangers see it, they can find where you are. Turning geotagging off stops that. Now the ways to stay safe. Use privacy settings and a private profile. Use an avatar instead of a real photo. Share less information. And block and report users. Online communities help too. Moderators review reports, remove posts and ban users. Questions ask for a risk, or a safety action, and the reason it works.
-
-Method. Step one: decide if the question wants a risk or a safety action. Step two: name it exactly, such as cyberbullying, turning off geotagging, or a private profile. Step three: say how it works, which means what it stops, hides or reports. Step four: link it to the person. Here is the trap. General advice, such as use a strong password, is not about personal safety in an online community, so it earns nothing. Name a specific risk or action.
-
-Worked example. Here is a real exam question from November twenty twenty five. Ed reads an inappropriate post on an online community. Explain one action Ed should take after reading the post. It is worth two marks. Explain means give the action, then say why. Two marks means one pair. The action is that Ed should report the post to the moderators. The reason is that moderators can check the post. They can remove it, and warn or ban the user who posted it. A tempting wrong route is to write that Ed should just be careful. That is general advice, not an action Ed takes after reading the post. Reject it, and name reporting. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. Ed should report the post to the moderators, because they can check it, remove it, and warn or ban the user who posted it.
-
-Common mistake. A common mistake is to say an avatar hides you. That is not enough. An avatar is a picture or character used instead of your real photo, so the better answer says others cannot see what you look like.
-
-Your turn. Now you try. This is from June twenty nineteen. Ruwan uses a smartwatch when he exercises. Some social networking services use GPS data. Describe how the use of GPS data could place social network users at risk. It is two marks. Write your answer, then choose Continue to Answer.
-
-Answer. GPS data shows where the user is. So strangers who see the posts can find out where the user is, and could follow them or visit them. They could also tell when the user is away from home. A common wrong answer is just saying it is dangerous, or that you could be hacked. That does not say what the location lets a stranger do, so it loses the marks. So remember the method. Decide risk or action, name it, say how it works, then link it to the person.
+You would never tell a stranger on the road your home address. Online is the same. Your name, your school and your street are private. In the exam, you write: limit how much information you put online, or use privacy settings.
+Photos can show where you are, so a stranger could follow you. In the exam, geotagging photos is an unsafe practice. Anonymising posts, which means hiding your name, is safe.
+A cartoon picture can be your face online. It is called an avatar. In the exam, you write: an avatar improves privacy.
+But a stranger can pretend to be a child, just like you. In the exam, you write: misrepresentation. And: do not make friends with strangers, because people can misrepresent who they are online.
+If someone is rude, you tell the teacher, and you stay away from them. In the exam, you write: block malicious users... and report malicious users.
+A report helps other children too, because the bully is stopped. In the exam, you write: because this protects others from risk. Malicious means meaning to cause harm.
+Many sites have a helper who watches the posts, like a prefect in the corridor. In the exam, you write: moderators.
+Copy these into your notes. Safe actions: limit information, use privacy settings, block, report.
+And the risks: misrepresentation, and risk to health, wellbeing and reputation.
+Now, the method. Step one. Name the risk or the safe action, like block, or privacy settings.
+Step two. Say how it protects the person, and think of a child using a phone. Strangers cannot find them, or cannot use their details.
+Step three. Join the two with the word because. A linked pair gets both marks.
+Exam trap! Staying safe means the safety of the person. Answers about the safety of the devices are not accepted.
+And an action alone is only one mark. Block malicious users... that is the first. Because then they cannot access your information... that is the second.
+Now, a real exam question, from June twenty twenty-three, Paper one. Explain one way of staying safe online. Two marks.
+The question says one way, so I choose one way only. I will report malicious users. The reason: it protects others.
+That is the mark scheme.
+Your turn! A real question, from June twenty nineteen, Paper one. Some social networking services use GPS data. Describe how the use of GPS data could place social network users at risk. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. The user's location is published, or accessible. And this information might be shared, or used inappropriately.
+Remember. Name the risk or the safe action. Then say how it protects the person, with because.

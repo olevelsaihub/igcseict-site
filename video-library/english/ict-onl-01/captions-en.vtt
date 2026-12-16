@@ -1,52 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:19.551
-Idea. Imagine someone posts you a letter that looks like it is from your bank, but it is a fake. Online, data faces many risks like this. A risk is something that could harm your data. Data can be put at risk by unauthorised access, accidental deletion, theft, malware, phishing and pharming.
+00:00:01.200 --> 00:00:13.727
+Think of your school bag, with your homework inside. Someone opens it without asking, and reads everything. In the exam, you write: unauthorised access.
 
-00:00:20.150 --> 00:00:37.034
-Malware is harmful software. A virus attaches itself to a host file and spreads harmful code. A worm copies itself without a host. Spyware records what you do, such as the keys you press. Ransomware locks your files until a payment is made.
+00:00:14.327 --> 00:00:19.936
+Or you rub out your homework by mistake. You write: accidental deletion.
 
-00:00:37.600 --> 00:00:54.601
-Phishing and pharming are different. Phishing uses a fake email or message that tricks you into giving personal details or clicking a link. Pharming sends you to a fake website that looks real, even when you typed the right address. The site then collects your details.
+00:00:20.886 --> 00:00:35.880
+Now, bad software, that harms your computer. It is called malware. A virus is like a cold that spreads from one person to the next. You write: viruses spread malicious code.
 
-00:00:55.200 --> 00:01:11.423
-Look for warning signs, such as an odd web address, no padlock or https, poor spelling and an urgent demand to act. Questions of this type ask you to name, describe or explain a risk, or they show a suspicious email or web page.
+00:00:36.480 --> 00:00:52.010
+Ransomware is like a thief who locks your cupboard and asks for money. You write: locks a system... it prevents the user from accessing data... and demands a payment. A payment means money.
 
-00:01:12.550 --> 00:01:29.664
-Method. Step one, name the threat exactly, such as phishing or ransomware. Step two, say how it works. Step three, say what the victim loses, or what the attacker gains. Step four, use clues in the scenario. For give two, write two different threats.
+00:00:52.610 --> 00:01:01.717
+Spyware is like someone watching over your shoulder. You write: spyware records user actions, or keystrokes.
 
-00:01:30.250 --> 00:01:38.721
-Here is the trap. The single word hacked, or hackers, earns nothing. Say what happens to the data, such as unauthorised access.
+00:01:02.667 --> 00:01:15.105
+What about a message from a stranger who says, I am from your bank, send me your details? That is phishing. In the exam, you write: email pretending to be from a bank.
 
-00:01:39.850 --> 00:01:55.943
-Worked example. Here is a real exam question from June twenty twenty five. Viren designs websites at home and at the office. We must explain one reason why he should not open an email attachment from an unknown sender. Two marks.
+00:01:15.705 --> 00:01:20.931
+The harm is fraudulent activity. That means cheating, to steal money.
 
-00:01:56.500 --> 00:02:05.064
-The command word is explain, so I need a reason and a result. The scenario is an email attachment from an unknown sender.
+00:01:21.531 --> 00:01:32.609
+Pharming is different. It is like someone changing the signboard, so you walk into a fake shop. You write: redirecting web traffic to a fake site.
 
-00:02:05.650 --> 00:02:10.630
-Step two, the reason. The attachment may contain malware, such as a virus.
+00:01:33.209 --> 00:01:42.938
+Look for clues in the question. Zara saw a page that looked like her payment website. The domain name is suspicious... and there is no padlock.
 
-00:02:11.200 --> 00:02:20.207
-Step three, the result. The malware could install on his device. It could then damage, delete or steal his personal data and files.
+00:01:45.338 --> 00:01:54.560
+Copy these exam words. Risks to data: unauthorised access, accidental deletion, phishing, pharming.
 
-00:02:20.800 --> 00:02:29.865
-A tempting wrong route is to say it is probably just spam. Spam is annoying, but it is not a reason that harms his data. Reject it.
+00:01:55.160 --> 00:01:59.201
+Malware: viruses, spyware, ransomware.
 
-00:02:30.450 --> 00:02:47.119
-Here is the exam ready answer. The attachment could contain malware or a virus. This could install on his device and damage or steal his personal data and files. This explanation is by olevels dot com, not an official mark scheme.
+00:02:01.601 --> 00:02:10.184
+Now, the method. Step one. Name the threat exactly. Phishing, pharming, ransomware or a virus.
 
-00:02:48.250 --> 00:02:57.754
-Common mistake. A common mistake is to mix up phishing and pharming. Phishing is a fake message. Pharming is a fake website. Keep them apart.
+00:02:10.784 --> 00:02:18.790
+Step two. Say how it works. A fake site... or a locked system... or a message that tricks you.
 
-00:02:58.900 --> 00:03:12.871
-Your turn. Now you try. This is from June twenty twenty two. Letta uses the internet for work. Describe how pharming is a risk to data. Two marks. Write your answer, then choose Continue to Answer.
+00:02:19.390 --> 00:02:30.097
+Step three. Say the harm. The data can then be used inappropriately. Use any clue in the question, like a strange web address.
 
-00:03:14.000 --> 00:03:31.053
-Answer. Point one: pharming sends the user to a fake website that looks real, even when they typed the correct address. Point two: the user enters personal details, such as passwords or bank details, and the fake site collects them, so the data is stolen.
+00:02:32.497 --> 00:02:43.368
+Exam trap! When the question says give two other risks, malware is not accepted. Name a different threat, like phishing, or pharming.
 
-00:03:31.650 --> 00:03:40.033
-A common wrong answer is that pharming is a fake email. That is phishing, so the mark is lost. Pharming is about a fake website.
+00:02:43.968 --> 00:02:53.532
+And hacked, or hackers, is not enough on its own. Expand it. Say unauthorised access.
 
-00:03:40.600 --> 00:03:47.511
-So remember the method. Name the threat exactly. Say how it works. Then say what harm it does to the data.
+00:02:55.932 --> 00:03:05.027
+Now, a real exam question, from June twenty twenty-two, Paper one. Describe how pharming is a risk to data.
+
+00:03:05.627 --> 00:03:15.540
+Two marks, so two linked points. First, how it works. A website poses as an authentic website. Authentic means real.
+
+00:03:16.140 --> 00:03:25.267
+Second, the harm. It misleads users to enter their data, such as a password. And the data can then be used inappropriately.
+
+00:03:26.217 --> 00:03:27.875
+That is the mark scheme.
+
+00:03:30.275 --> 00:03:41.160
+Your turn! A real question from June twenty twenty-five, Paper one. Explain one reason why Viren should not open an email attachment from an unknown sender.
+
+00:03:41.760 --> 00:03:46.007
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:51.407 --> 00:04:02.578
+Answer. It is a risk to the security of his device, or personal data... because it could contain malware, or phishing content. Perfect!
+
+00:04:03.178 --> 00:04:12.846
+Remember. Never open an attachment from a stranger. Name the threat exactly. Then say how it works, and say the harm.

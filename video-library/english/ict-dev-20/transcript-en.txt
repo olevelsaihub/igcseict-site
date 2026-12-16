@@ -1,11 +1,23 @@
-Idea. Your phone often asks you to update. A software update is a newer version of a program, or a small fix to it. There are four main reasons for updating. They are new features, fixing bugs, security, and compatibility. A bug is a fault in the program. Compatibility means working properly with new hardware or other software. A security update, called a patch, closes a weakness that attackers could use. New threats appear all the time, so system software such as the operating system needs regular updates. Updates can also make software easier to use, so the user gets more done. To update software, the user downloads the update file, then installs it. The computer may need to restart. Updates can be set to download automatically, or the user can check for updates. Updating has risks too. A fake update can hide malware. A new version may not be compatible with the system, so it will not run, and the user may need to go back to the old version. Questions of this type ask why, how, or what the risk is.
-
-Method. Step one: list the reasons. Step two: pick the ones that fit the user, such as a gamer or a sound editor. Step three: write each reason, then because, and the result for the user. For how, write download first and install second. Here is the trap. Writing to make it better gives no reason. And repeating one reason in different words, such as bugs and errors, earns one mark, not two.
-
-Worked example. Here is a real exam question from June twenty twenty four. Joe records audio on a laptop. We must explain two reasons why he updates software. It is four marks, so two reasons, each with an effect. We choose two different reasons, and fit them to Joe. Each one needs its effect. Reason one: new features. So Joe can record and edit audio more easily, and be more productive. Reason two: security fixes and bug fixes. So the software works correctly, and is protected from viruses. A tempting wrong route is to write bugs for one reason and errors for the other. They are the same idea, so only one mark is earned. Reject it, and use two different ideas. Here is the exam ready answer. Two reasons, each with its effect. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to describe a risk without its effect. It might have a virus is not enough. Say that a fake update can contain malware, which can infect the computer and damage the files.
-
-Your turn. Now you try. This is from November twenty twenty. Sachini plays online games on her laptop. Describe how Sachini can update the game software. It is two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Two steps, in order. First, she downloads the update file. Second, she installs it. The game may need to restart. One mark for each step. The most common wrong answer is only to write download. That earns one mark, because install is missing. An update that is downloaded but not installed does nothing. So remember the method. List the reasons, fit them to the user, and give each a result. For how, download then install.
+Your phone often says: update available. An update is a newer version of a program, or a small fix to it. Like a shopkeeper repairing a broken shelf, or adding a new shelf.
+A bug is a fault in a program, like a crack in the wall. In the exam, you write: to fix or patch bugs.
+A shop that adds a new item is exciting. In the exam, you write: to get new features.
+Think of the lock on your front door. Thieves learn new tricks every year, so the lock must be improved. In the exam, you write: to protect against new security vulnerabilities. A vulnerability is a weak spot a thief could use.
+Next, a new phone charger will not fit an old plug. Things must work together. In the exam, you write: improve compatibility, for example with operating system or hardware changes. The operating system is the main program that runs the computer.
+How do you update? Like getting a parcel from the post office, and then opening it. In the exam, you write: download the update file... then install the file.
+Download is getting it. Install is putting it to work. Both steps earn a mark.
+But updating has risks too. A fake parcel can hide something bad. In the exam, you write: update could include malware. Malware means harmful software.
+Or the new version may not fit your old computer. You write: may not be compatible with her system.
+Copy these exam words into your notes. Why update: new features, fix bugs, security, and compatibility.
+How: download, then install.
+Now, the method. Step one. Read how many marks there are. Two marks means two different points. Do not say the same thing twice in other words.
+Step two. For a reason, write the reason, then the word because, then what happens to the user. For example, bugs stop the game working properly.
+Step three. For how, always write both: download and install.
+Exam trap! Do not write only download. The second mark is for install.
+And say what goes wrong. A risk with no result... earns only half.
+Now, a real exam question, from November twenty twenty, Paper one. Give two reasons why Sachini should update the game software. Two marks.
+Two marks, so two different reasons. A game gets new levels... that is new features. And bugs can stop it working... that is fixing bugs.
+That is the mark scheme.
+Your turn! Also from November twenty twenty, Paper one. Describe how Sachini can update the game software. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. First, download the update file. Second, install the file. One mark for each step!
+Remember. A reason, then because, then the result. And for how... download, then install.

@@ -1,11 +1,21 @@
-Idea. Imagine every notice for a school fair uses the same layout. The same logo, the same colours, the same links. A template does this for a website. It is a page layout with the shared parts already set, which you copy for each new page. Alt text is a short written description of an image. It is set with the alt attribute inside the image tag. If the picture cannot load, the description appears instead. A screen reader reads it aloud for a visually impaired user. The src attribute tells the browser which file to show. It needs the right file name, extension and folder path, in straight double quotes. If any of these is wrong, the picture does not appear. In Paper two, short written questions about a website go in a document called EVIDENCE. They ask about a template, alt text, a fault in the code, or an improvement.
-
-Method. Step one: decide what the question is about. Each topic has its own standard answer, and a two mark answer needs a point and its reason. Step two: for an explain question, give the benefit, then add because, and the reason. For an improvement, name one specific change, then say how it helps the visitor. Step three: for a fault in the code, read the image tag one part at a time. Check the quotes, the file name, the extension, then the folder path.
-
-Worked example. Here is a real task from June twenty twenty one. A ski company has some old code. Three short questions, four marks. Read the code, then answer. Here is the code. The tag has a src, which is the file, and an alt. Look at the src value. The file name slalom dot jpg is not inside quote marks. A tempting answer is that the image is too big. Reject it. The question points to the code, and size would not stop the picture showing. The fault is the missing quote marks. Part two. Alt text is used for when the image cannot be seen. If it does not load, users still know what it shows. A screen reader describes it to visually impaired users. That is the situation, then who is helped. Part three. A template makes every page consistent, so all pages follow the same house style. It also saves time. One advantage is enough. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is saying alt text is the name of the picture, or that it makes the picture bigger. It is a description, shown or read aloud when the image cannot be seen.
-
-Your turn. Now you try. This is from November twenty twenty three. Think of the fitness company's pages you built. Write your answer, then choose Continue to Answer.
-
-Answer. For part one, give the benefit and the reason. A template saves time, because the logo, links and colours are set once and copied to every page. For part two, name one specific change, then say how it helps. Add alt text to the three images, so visually impaired visitors know what each picture shows. A common wrong answer is just, make the pages look better. It is not a specific change, and gives no reason, so no marks are earned. So remember the method. Spot the topic, give the point, add because and the reason, and for code, read it part by part.
+Imagine the notices for your school fair. Every notice has the same logo, the same colours, the same layout. You set it up once, then copy it. A template does this for web pages.
+In the exam, you write: it ensures all pages are consistent. Or: it saves time setting the HTML elements on each page. Consistent means they all look the same.
+Add the because. The settings only need to be set once.
+Now, a friend cannot see a photo on your phone. What do you do? You describe it to them. Alt text does the same job for a picture on a web page.
+In the exam, you write: text appears for an image that cannot be viewed. And: some people are visually impaired, so they still know what the image is. Visually impaired means they cannot see well.
+Now the code. The img tag puts a picture on the page. The src tells the browser which file to show. The alt holds the description.
+If the file name has no quote marks around it, the picture will not show. In the exam, you write: there are no quote marks around the image, so the image will not display.
+Copy these exam words into your notes. Template: it ensures all pages are consistent, and it saves time.
+Alt text means text appears for an image that cannot be viewed. A broken image means there are no quote marks around the file name.
+Now, the method, on the software screen. Step one. Open the document called EVIDENCE, and read what the question is about. Template, alt text, or code.
+Step two. For code, read the img tag one part at a time. Check the quote marks around src.
+Step three. For an explain question, give the point, then add because. Type it in EVIDENCE, and RESAVE EVIDENCE.
+Exam trap! Look at the quote marks. Without them, the picture does not show. With the quote marks, it does.
+And on a two mark question, saves time is only one mark. Because the settings only need to be set once is the second mark.
+Now, a real exam question, from June twenty twenty-one, Paper two. This code was used in a previous website. State one reason why the code will not display the image.
+Read the tag part by part. The alt has quote marks. But the file name, slalom dot jpg, has none. That is the fault.
+That is the mark scheme.
+Your turn! A real question from November twenty twenty-three, Paper two. Explain one benefit of using a template to create the web pages. Two marks, so a point, and a because.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It saves time, because the background colour, and so on, could be set on both pages at the same time. Or it is more consistent, because settings only need to be set once. Perfect!
+Remember. A template ensures all pages are consistent. And alt text appears for an image that cannot be viewed.

@@ -1,52 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:23.262
-Idea. You press play on a video. Two things decide how it goes. How much data can arrive each second, and how long the data takes to arrive. Think of a water pipe. A wider pipe carries more water each second. That is bandwidth. Bandwidth is the largest amount of data a connection can move in a set time, such as one second. It is measured in megabits per second.
+00:00:01.200 --> 00:00:06.844
+Think of a water pipe at home. A wide pipe lets a lot of water through every second.
 
-00:00:23.850 --> 00:00:38.611
-Latency is different. Latency is the delay between data being sent and arriving. Think of shouting across a field and waiting for the echo. A long wait is high latency. Very little delay is low latency.
+00:00:07.444 --> 00:00:20.269
+In the exam, you write: bandwidth. It is the maximum amount of data that can be transmitted... in one second. Data means the pictures, sound and words that travel to your phone.
 
-00:00:39.200 --> 00:00:56.020
-Low bandwidth means not enough data arrives each second. The user sees buffering, which is the video stopping to wait for more data. The picture may be pixelated, which means made of visible blocks, or lower in quality. Uploads and downloads are slow.
+00:00:20.869 --> 00:00:26.880
+Now shout across a cricket ground, and wait for your friend to hear you. That wait is the delay.
 
-00:00:56.600 --> 00:01:12.311
-High latency means a long delay. The user hears delayed sound, sees lag, or finds that their video is out of sync with other people in a call. On a shared connection, the bandwidth is split between users, so each user gets less.
+00:00:27.480 --> 00:00:42.349
+In the exam, you write: latency. It is the time taken for data to be sent between devices. Also called delay... or lag. A short wait is low latency. A long wait is high latency.
 
-00:01:13.450 --> 00:01:32.649
-Method. Step one: write what the property means. Bandwidth is the amount of data per second, and latency is the delay. Step two: name what the user sees or hears, such as buffering, lower quality, lag or out of sync sound. Step three: give the cause. Effect first, then cause.
+00:00:43.299 --> 00:00:52.638
+Now you watch a cricket match on your phone. If the pipe is narrow, not enough data arrives... and the video stops, with a circle going round.
 
-00:01:33.200 --> 00:01:41.774
-Here is the trap. Do not swap the terms. Buffering comes from low bandwidth. Lag and out of sync sound come from high latency.
+00:00:53.238 --> 00:01:06.825
+In the exam, you write: the buffer is depleted. The video stops playing... lags... or is interrupted. The buffer is a small store, where the phone keeps a little video ahead of time.
 
-00:01:42.900 --> 00:01:58.119
-Worked example. This is a real exam question from June twenty twenty four. Joe streams a radio show. He checks his new connection and gets two results. Explain the impact on the experience of his audience. Two marks.
+00:01:07.425 --> 00:01:26.549
+And at the start, films look blocky. The phone first downloads a small, poor copy, so it can start quickly. In the exam, you write: a lower resolution version is downloaded first, because the bandwidth is limited. Resolution means how sharp the picture is.
 
-00:01:58.700 --> 00:02:09.505
-Here are the results drawn as bars. The download is twenty one point six five megabits per second. The upload is nought point nought seven. The upload is tiny.
+00:01:27.499 --> 00:01:30.982
+When many people share one connection, they share the pipe.
 
-00:02:10.100 --> 00:02:20.190
-Which figure matters? Joe sends his show out to listeners. Sending is uploading. So it is the upload figure that matters for his audience, not the download.
+00:01:31.582 --> 00:01:41.420
+In the exam, you write: the bandwidth is fixed... and it is divided between each device. So each phone gets less.
 
-00:02:20.750 --> 00:02:30.999
-Nought point nought seven is very low. Only a tiny amount of data can be sent each second. So the audience gets pauses and buffering, and lower quality sound.
+00:01:42.020 --> 00:02:00.787
+Next, a video call. If data is slow to arrive, your friend's lips move... and the words come late. In the exam, you write: high latency increases the time it takes for data to be transferred, so the voice and video are out of sync... lagging... delayed.
 
-00:02:31.550 --> 00:02:42.477
-A tempting answer is that the audience will get lag, because of high latency. Reject it. The figures show an amount of data per second. That is bandwidth, not delay.
+00:02:03.187 --> 00:02:12.148
+Copy these exam words into your notes. Bandwidth: the maximum amount of data that can be transmitted, in one second.
 
-00:02:43.050 --> 00:03:03.838
-Here is the exam ready answer. The audience will get pauses and buffering, and lower quality sound, because Joe's upload speed of nought point nought seven megabits per second is very low. Only a small amount of data can be sent each second. This explanation is by olevels dot com, not an official mark scheme.
+00:02:12.748 --> 00:02:18.174
+Latency: the time taken for data to be sent... a delay, or lag.
 
-00:03:04.950 --> 00:03:16.266
-Common mistake. A common mistake is to define bandwidth as speed. That loses the mark. Bandwidth is the largest amount of data a connection can move in a set time.
+00:02:20.574 --> 00:02:27.087
+Now, the method. Step one. Ask: is it about bandwidth, or latency?
 
-00:03:17.400 --> 00:03:35.027
-Your turn. Now you try. This is from November twenty twenty. Ashan makes an online video call on his smartphone at the office. Describe how high latency affects his experience of the video call. Two marks. Write your answer, then choose Continue to Answer.
+00:02:27.687 --> 00:02:36.442
+Step two. A narrow pipe means the buffer is depleted. A long wait means out of sync, lagging or delayed.
 
-00:03:36.150 --> 00:03:50.147
-Answer. High latency is a long delay between data being sent and arriving. So Ashan hears the other person's words late, and the sound and picture lag. The call can be out of sync, so people talk over each other.
+00:02:37.042 --> 00:02:42.473
+Step three. Add the cause. Because the bandwidth is limited.
 
-00:03:50.700 --> 00:04:01.417
-A common wrong answer is that the video buffers or looks pixelated. That is low bandwidth, not high latency. It loses the marks, because the terms are swapped.
+00:02:44.873 --> 00:02:53.431
+Exam trap! Do not swap the two words. Video out of sync is higher latency... not higher bandwidth.
 
-00:04:02.000 --> 00:04:08.857
-So remember the method. Say what the property means, name what the user sees or hears, then give the cause.
+00:02:54.031 --> 00:03:02.725
+And a describe question needs two things. The time data takes to travel... and the word increased, or decreased.
+
+00:03:05.125 --> 00:03:20.459
+Now, a real exam question, from November twenty twenty, Paper one. Describe how the amount of bandwidth available affects Deshan's experience of streaming. Streaming means playing music while it arrives. Three marks.
+
+00:03:21.059 --> 00:03:28.919
+Three marks means three links. More bandwidth... more data each second. So the buffer is less likely to be depleted.
+
+00:03:29.519 --> 00:03:33.301
+And the music keeps playing. That is the mark scheme.
+
+00:03:35.701 --> 00:03:43.692
+Your turn! A video call. Describe how high latency affects his experience of the video call. Two marks.
+
+00:03:44.292 --> 00:03:48.539
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:53.939 --> 00:04:06.285
+Answer. High latency increases the time it takes for data to be transferred... so his voice and video are out of sync... lagging... or delayed. Two marks!
+
+00:04:06.885 --> 00:04:15.238
+Remember. Bandwidth is the maximum amount of data in one second. Latency is the time taken for data to be sent.

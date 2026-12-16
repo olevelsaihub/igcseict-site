@@ -1,55 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:19.323
-Idea. Think about the photos on your phone. They are still there tomorrow, even if the phone was switched off, because they are kept in storage. A storage device is the hardware that reads and writes data. The storage medium is the part that actually holds the data, such as a disc, a tape or a flash chip.
+00:00:01.200 --> 00:00:13.298
+Think about a CD player and a CD, like the one in a car. The player reads. The disc holds the songs. The disc is the media. The player is the device.
 
-00:00:19.900 --> 00:00:35.780
-There are three storage technologies. Magnetic storage keeps data as tiny magnetised spots. Optical storage uses a laser. Solid state storage keeps data as electrical charge in flash memory, and has no moving parts.
+00:00:13.898 --> 00:00:26.250
+In the exam, you write the type of media. Hard disk, or magnetic disk. Optical disk. Flash, or solid state. And magnetic tape.
 
-00:00:36.350 --> 00:00:55.011
-Now look at how an optical disc is read. The disc has flat areas, called lands, and tiny dents, called pits. A laser shines on the spinning disc. At a land, the light is reflected back, and that is read as a one. At a pit, the light is scattered, and that is read as a zero.
+00:00:27.200 --> 00:00:39.832
+Now, magnetic. Think of tiny magnets, like on a fridge door, on a spinning plate. In the exam, you write: a hard disc uses magnetic media.
 
-00:00:55.600 --> 00:01:15.161
-A hard disk drive has spinning platters on a spindle, with read write heads on an actuator arm. Flash memory has no moving parts. It holds electrical charge in memory cells, so it keeps data without power. Questions ask you to name or sort a device or medium, or describe how it works.
+00:00:40.432 --> 00:00:49.657
+Magnetic tape is magnetic too. It is a long ribbon, like an old audio cassette, and it is still used to keep very big backups.
 
-00:01:16.300 --> 00:01:29.755
-Method. Step one: decide whether the question wants a device or a medium. Step two: sort the item as magnetic, optical or solid state. Step three: recall how that technology works.
+00:00:50.607 --> 00:01:02.620
+Next, optical. Shine a torch on a mirror, and the light bounces back. In the exam, you write: an optical disc uses a laser. It is reflective.
 
-00:01:30.350 --> 00:01:43.031
-Here is the trap. Do not mix the technologies. A hard disk does not use a laser, and flash does not use magnets. RAM and ROM are main memory, not storage media.
+00:01:03.220 --> 00:01:08.990
+Examples? You write: CD, DVD or Blu-ray.
 
-00:01:44.150 --> 00:01:59.913
-Worked example. Here is a real exam question from June twenty twenty two. Letta backs up photographs using an optical disk drive. We must describe how the drive reads data from a disk. It is four marks, so we need four linked steps.
+00:01:09.590 --> 00:01:16.551
+Inside the drive, two parts to name. The disc turns on the spindle. And the laser reads it.
 
-00:02:00.500 --> 00:02:03.241
-Here is our plan, one mark for each step.
+00:01:17.501 --> 00:01:35.700
+And last, the memory card in a phone. It has no moving parts. In the exam, you write: flash, or solid state. Nothing spins inside, and the data stays even with no power. An S D card provides storage.
 
-00:02:03.800 --> 00:02:11.522
-Marks one and two. A laser shines onto the surface of the disc. The disc spins while the read head moves across it.
+00:01:38.100 --> 00:01:51.065
+Copy these exam words. Magnetic: hard disc, magnetic tape. Optical: CD, DVD, Blu-ray, uses a laser.
 
-00:02:12.100 --> 00:02:19.064
-Mark three. Where the laser meets a flat area, the light is reflected and detected. That is read as a one.
+00:01:51.665 --> 00:01:57.483
+Flash: solid state. Data is stored as electrical charges, in cells.
 
-00:02:19.650 --> 00:02:26.561
-Mark four. Where the laser meets a pit, the light is scattered and is not detected. That is read as a zero.
+00:01:59.883 --> 00:02:06.343
+Now, the method. Step one. Is the question about a device, or about the media?
 
-00:02:27.150 --> 00:02:36.984
-A tempting wrong route is to say that the drive reads the disc with a magnet, or to swap the one and the zero. Reject it. Reflected light is the one.
+00:02:06.943 --> 00:02:17.552
+Step two. Sort it. Does it spin with magnets? Does it use a laser? Or is it a flash chip? Magnetic, optical, or flash.
 
-00:02:37.550 --> 00:02:45.464
-Here is the exam ready answer, in order. This explanation is by olevels dot com, not an official mark scheme.
+00:02:18.152 --> 00:02:25.620
+Step three. For a describe question, write each step in the order it happens. One mark for each step.
 
-00:02:46.600 --> 00:03:02.833
-Common mistake. A common mistake is to write hard drive when the question asks for a type of storage medium. A hard drive is a device, not a medium. Name the medium instead, such as magnetic tape, a DVD or a memory card.
+00:02:28.020 --> 00:02:38.918
+Exam trap! If the question asks for a type of media, a storage device does not earn the mark. Hard drive and U S B stick are not accepted.
 
-00:03:03.950 --> 00:03:18.542
-Your turn. Now you try. This is from June twenty twenty two. Flash memory is non volatile. Describe how a flash memory device stores data. It is two marks. Write your answer, then choose Continue to Answer.
+00:02:39.518 --> 00:02:48.293
+Second trap. RAM is not a type of storage media. But magnetic tape is. It stores data on a ribbon.
 
-00:03:19.650 --> 00:03:33.587
-Answer. Mark one: flash memory stores data as electrical charge. Mark two: the charge is held in tiny memory cells, and the pattern of charged and uncharged cells stands for ones and zeros.
+00:02:50.693 --> 00:03:01.876
+Now, a real exam question, from June twenty twenty-two, Paper one. Describe how an optical disk drive reads data from a disk. Four marks.
 
-00:03:34.150 --> 00:03:47.375
-The most common wrong answer is that flash stores data using magnets. Magnets belong to magnetic storage, such as a hard disk. Flash uses electrical charge, so that answer loses the mark.
+00:03:02.476 --> 00:03:16.019
+Four marks, so we need four linked points. Follow the light. A laser shines onto the surface of a rotating disk. If light is reflected, from a flat area, that is a one.
 
-00:03:47.950 --> 00:03:55.341
-So remember the method. Decide device or medium, sort the technology, then say how it records and reads.
+00:03:16.619 --> 00:03:20.631
+But if there is a pit, the light is scattered. That is a zero.
+
+00:03:21.581 --> 00:03:24.832
+That is the mark scheme. Four linked points.
+
+00:03:27.232 --> 00:03:37.838
+Your turn! A real question, from June twenty twenty-two, Paper one R. Describe how a flash memory device stores data. Two marks.
+
+00:03:38.438 --> 00:03:42.685
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:48.085 --> 00:03:55.384
+Answer. Any two from these. Data is stored as electrical charges. In cells.
+
+00:03:55.984 --> 00:04:04.013
+The cells are flooded with electrons, or not, to represent binary data, one or zero. Perfect!
+
+00:04:04.613 --> 00:04:14.130
+Remember. Magnetic, optical, flash. Sort the media first. Then write each step in order.

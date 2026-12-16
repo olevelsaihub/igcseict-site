@@ -1,52 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.175
-Idea. Think of a map app that shows a blue dot where you are. How does your phone know? It listens to satellites. GPS stands for Global Positioning System. GPS satellites orbit the Earth and broadcast signals, and your phone receives them.
+00:00:01.200 --> 00:00:09.763
+Think of a map app with a blue dot that shows where you are. How does your phone know? It listens... to satellites in the sky.
 
-00:00:16.750 --> 00:00:30.114
-A GPS device receives signals from several satellites at once, not just one. It uses them to work out its own position. It never sends data to the satellites. GPS only receives.
+00:00:10.363 --> 00:00:21.317
+In the exam, you write: GPS. It stands for Global Positioning System. A satellite is a machine that goes round the Earth, high above us.
 
-00:00:30.700 --> 00:00:46.005
-The signals come from space, so GPS needs no internet connection. It works offline. And when the position changes over time, the device can work out speed, distance travelled, direction, route and estimated time of arrival.
+00:00:22.267 --> 00:00:30.530
+Now imagine three friends shouting from three different rooftops. When you hear all three, you can work out exactly where you are standing.
 
-00:00:46.600 --> 00:01:08.529
-GPS data is also used for location features. Geotagging means adding location data to a photo or post, when location services are switched on. Location services is the phone setting that lets apps use GPS. Social networks use GPS data to show nearby friends and suggest local businesses.
+00:00:31.130 --> 00:00:43.692
+In the exam, you write: signals from multiple satellites are received by the device. So the device can calculate its location. Calculate means work it out.
 
-00:01:09.100 --> 00:01:14.999
-Questions of this type ask how GPS works, what it can calculate, or what it is used for.
+00:00:44.642 --> 00:01:01.544
+Here is a surprise. GPS works with no internet. Like a radio, it just catches a signal from the air. In the exam, you write: the phone uses signals from satellites. GPS does not use an Internet connection.
 
-00:01:16.100 --> 00:01:35.874
-Method. Step one: say the device receives signals from several satellites. Step two: say the device itself calculates its position. Step three: if the internet is mentioned, say GPS needs none, because the signals come from satellites. For a use, give the feature and then its result.
+00:01:02.495 --> 00:01:16.439
+A smartwatch asks again and again, where am I now? So it can work out more. In the exam, you write: speed... distance travelled... estimated time of arrival... and quickest route.
 
-00:01:36.450 --> 00:01:46.017
-Here is the trap. Never say that the device sends a signal to the satellites, or that a signal bounces back from it. GPS only receives.
+00:01:17.389 --> 00:01:35.883
+Now your cousin posts a holiday photo, and a pin on the map shows the place. In the exam, you write: enable location services, using GPS. The geotag is stored with the file. A geotag is the place, saved inside the photo.
 
-00:01:47.150 --> 00:01:59.413
-Worked example. This is a real exam question from June twenty nineteen. Ruwan's smartwatch uses GPS. Describe how GPS works. Two marks, so two linked points.
+00:01:36.483 --> 00:01:44.032
+And apps can help you find friends nearby. In the exam, you write: allow users to locate friends.
 
-00:02:00.000 --> 00:02:09.065
-Point one. GPS satellites broadcast signals, and the watch receives them. Say that the signals come from more than one satellite.
+00:01:46.432 --> 00:01:58.085
+Copy these exam words into your notes. How GPS works: signals from multiple satellites are received by the device... so it can calculate its location.
 
-00:02:09.650 --> 00:02:17.199
-Point two. The watch uses these signals to calculate its own location. The working out happens inside the watch.
+00:01:58.685 --> 00:02:08.422
+Uses: speed, distance travelled, estimated time of arrival... and enable location services, so a geotag is stored with the file.
 
-00:02:17.750 --> 00:02:27.294
-A tempting answer is that the watch sends its location up to the satellites. Reject it. The satellites only send, and the watch only receives.
+00:02:10.822 --> 00:02:16.977
+Now, the method. Step one. Say the device receives signals from multiple satellites.
 
-00:02:27.850 --> 00:02:47.576
-Here is the exam ready answer. Several GPS satellites broadcast signals, and the smartwatch receives signals from more than one satellite. The smartwatch then uses these signals to calculate its own location. This explanation is by olevels dot com, not an official mark scheme.
+00:02:17.577 --> 00:02:28.092
+Step two. Say the device itself calculates its location. Satellites send. The device only listens, and then does the sums itself.
 
-00:02:48.700 --> 00:03:06.796
-Common mistake. A common mistake is to say that GPS uses the internet or mobile data. It does not. The signals come from satellites, so GPS works even with no connection. Maps may need the internet to load pictures, but finding your position does not.
+00:02:28.692 --> 00:02:38.581
+Step three. If the question mentions the internet, say that GPS does not need it. For a use, give the feature, and what it does.
 
-00:03:07.900 --> 00:03:27.225
-Your turn. Now you try. This is from June twenty twenty three. Asher shares family photographs online. Describe how he could use features of a smartphone to let online friends see where his photographs were taken when they are uploaded. Two marks. Write your answer, then choose Continue to Answer.
+00:02:40.981 --> 00:02:52.353
+Exam trap! The phone does not send a signal up to the satellites, and nothing bounces back. The scheme rejects satellites bouncing a signal back from the smartwatch.
 
-00:03:28.350 --> 00:03:43.283
-Answer. Asher switches on location services on his smartphone. The phone's GPS then adds the location to each photograph, which is called geotagging. When he uploads them, his friends can see where each one was taken.
+00:02:52.953 --> 00:03:00.461
+In a multiple choice question, the true statement is: the GPS system does not receive data from the phone.
 
-00:03:43.850 --> 00:03:54.899
-A common wrong answer is just turn on GPS. That gives the feature but no result, so it earns one mark at most. Say that the location is stored with the photograph.
+00:03:02.861 --> 00:03:15.395
+Now, a real exam question, from June twenty nineteen, Paper one R. Ruwan's smartwatch uses GPS. Describe how GPS works. Two marks.
 
-00:03:55.450 --> 00:04:08.723
-So remember the method. For how GPS works, give several satellites, then say the device calculates its own position. For a use, give the feature, then its result. Keep your answer short and linked.
+00:03:15.995 --> 00:03:24.744
+Two marks means two linked points. Signals from multiple satellites are received by the device... so the device can calculate its location.
+
+00:03:25.344 --> 00:03:27.002
+That is the mark scheme.
+
+00:03:29.402 --> 00:03:39.890
+Your turn! Asher shares photographs online. Describe how he could use features of his smartphone, so friends see where each photograph was taken. Two marks.
+
+00:03:40.490 --> 00:03:44.738
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:50.138 --> 00:04:06.593
+Answer. He enables location services, using GPS. This allows the geotag to be stored with the file. Two marks! Words like allow GPS, or enable location settings, would also earn the mark.
+
+00:04:07.193 --> 00:04:16.845
+Remember. GPS receives signals from multiple satellites. The device calculates its own location, and needs no Internet connection.

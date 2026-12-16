@@ -1,11 +1,23 @@
-Idea. Look at the phone in your pocket. It takes photos, plays music, shows you the way and works as a torch. Years ago each of those jobs needed a separate device. Convergence means the features and functions of several separate devices are combined into one device. A smartphone and a tablet share much of the same functionality. Both take photos, play music and browse the web. Devices becoming more alike is also called convergence. A phone also needs a SIM card. SIM stands for Subscriber Identity Module. It identifies the subscriber to the mobile network and stores account data, such as the phone number. The network checks the SIM before it allows calls, text messages and mobile data, such as four G. You can also link a phone or tablet to a television. That gives a bigger screen and better sound. But there are drawbacks, such as battery drain, lag and extra cables or set up. Questions of this type ask about these devices, and the word convergence.
-
-Method. Step one: name the device and its main purpose. Step two: for convergence, say functions are combined in one device, and add an example. Step three: for a SIM, say it identifies the subscriber and connects the phone to the network. Step four: give as many separate points as there are marks. Here is the trap. Convergence does not mean devices connecting together. It means features joining inside one device.
-
-Worked example. Here is a real exam question from November twenty twenty five. Ed uses different types of computer. We must define the term convergence. Two marks. Two marks, so we make two points. The first point is about what happens. The second is where it happens. An example can then support both. Point one. The features and functions of different devices are combined. Think of a camera, a music player and a satnav. Point two. All of those features end up in one device. Our example is a smartphone, which is a camera, a music player and a satnav at once. A tempting wrong route is to write that convergence is devices connecting together. It sounds right, but the idea is joining features, not linking devices. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. Convergence is when the features of several devices are combined into one device. For example, a smartphone is also a camera and a music player.
-
-Common mistake. A common mistake is to give a benefit with no reason. Bigger screen is not enough. Say why it helps the person, for example it lets Kay see the video more clearly from across the room.
-
-Your turn. Now you try. This is from June twenty twenty five. Viren pays for cloud based storage and accesses data on a network. Describe the role of a mobile phone SIM. Write your answer, then choose Continue to Answer.
-
-Answer. Point one: the SIM identifies the subscriber, so the network knows which phone and account it is dealing with. Point two: this lets the phone connect to the mobile network to make calls and texts and use mobile data. A common wrong answer is that the SIM connects the phone to the Internet. A phone can use Wi Fi for that. The SIM connects it to the mobile network, so this answer loses the mark. So remember the method. Name the device. Say what it does in one clear point. Then add the second point for the second mark.
+Look at the phone in your pocket. It takes photos, plays music, shows you the way... and works as a torch. Years ago, each job needed a separate device.
+Now they are all in one device. In the exam, you write: functions or features are combined into one device. That is called convergence. Think of a Swiss army knife, one tool with many jobs.
+Your example: a smartphone adopting features such as a music player, a navigation aid, and a fitness tracker.
+A phone and a tablet do almost the same jobs. Only the size of the screen is different. In the exam, you can also write: the designs of a device change to become similar to each other.
+How does your phone get calls? Through a little card inside it, like the membership card of a library. It is the SIM. In the exam, you write: it will identify a subscriber.
+A subscriber is the person who pays for the phone service. The network checks the card before it lets you call. The SIM also stores data about the account... such as the phone number, or security information.
+Now, you can show your phone on the family television. The benefits: a bigger screen... and louder, clearer, better speakers.
+But there are drawbacks. The battery drains quickly. And the picture can freeze, which is called lag.
+And a camcorder? You write: creating or recording video files.
+Copy these exam words into your notes. Convergence: functions or features combined into one device.
+SIM: identify a subscriber to the network, and store data about the account.
+Now, the method. Step one. Count the marks. Two marks means two separate points.
+Step two. For convergence, write that functions or features are combined, and that it is one device.
+Step three. For a SIM, write that it identifies the subscriber, and that it stores data about the account.
+Exam trap! The SIM does not connect you to the internet. Wi-Fi can do that for a phone. The mark scheme does not accept that.
+And convergence is not devices linked together. It is features joined inside one device.
+Now, a real exam question, from November twenty twenty-five, Paper one. Define the term convergence. Two marks.
+Two marks, so two ideas. First, features or functions. Second, they are combined into one device.
+That is the mark scheme.
+Your turn! From June twenty twenty-five, Paper one. Describe the role of a mobile phone SIM. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It will identify a subscriber, to connect to the network. Or it will store data about the account, such as the phone number. Two marks!
+Remember. Convergence is functions combined into one device. A SIM identifies the subscriber.

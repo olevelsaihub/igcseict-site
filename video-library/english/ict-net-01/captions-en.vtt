@@ -1,55 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:17.152
-Idea. Look at the devices around you. Your phone plays music through headphones with no wire. It pays in a shop by touching a reader. A television gets its programmes from a dish on the roof. Each is a connection type: a way for devices to send data to each other.
+00:00:01.200 --> 00:00:13.250
+Think about the charger cable of your phone. Data can travel along a cable like water in a pipe. In the exam, you write: USB. That is a wired connection.
 
-00:00:17.750 --> 00:00:32.427
-Wired means a cable carries the data, such as USB or Ethernet. Wireless means there is no cable. Wi Fi, Bluetooth and NFC send data as radio waves. Infra red sends it as invisible light.
+00:00:13.850 --> 00:00:21.674
+But music can reach your headphones with no cable at all. That is wireless. A wireless question never accepts a cable.
 
-00:00:33.000 --> 00:00:53.819
-Wi Fi has a long range and a high bandwidth. Bandwidth is how much data a link can carry each second. Bluetooth is short range and low power, so it suits headphones or a watch. Infra red needs a clear line of sight between the two devices. NFC works over a few centimetres and is used to pay by phone.
+00:00:22.624 --> 00:00:31.152
+In the exam, you write the wireless types. Wi-Fi, like the router at home. Bluetooth, like headphones.
 
-00:00:54.400 --> 00:01:06.581
-Cellular means the mobile phone network. Three G, four G and five G need a SIM card. GPS only receives signals from satellites, so it does not get you online.
+00:00:31.752 --> 00:00:39.402
+Infra-red, like a television remote. Near-field communication, N F C, like paying by touching a reader.
 
-00:01:07.150 --> 00:01:12.589
-Questions of this type ask you to name a connection type, pick the right one, or compare two.
+00:00:40.352 --> 00:00:50.993
+A phone also uses the mobile phone network, with a SIM card. In the exam, you write: cellular network... three G, four G, or five G.
 
-00:01:13.700 --> 00:01:32.459
-Method. Step one: read the device and the situation. Step two: choose from the list, and never repeat a technology the question already gives you. Step three: to compare, name a property that differs, such as range, line of sight or bandwidth, and then say what it means for the user.
+00:00:51.593 --> 00:01:01.268
+And your television gets programmes from a roof antenna. You write: transmitter from the broadcaster... and an antenna connected to the television.
 
-00:01:33.050 --> 00:01:44.962
-Here is the trap. If the question asks for a wireless type, a cable such as USB gets no mark. WPA and WEP are security, not connection types.
+00:01:02.218 --> 00:01:21.781
+Which is better, Wi-Fi or Bluetooth, for sending photos? Wi-Fi is like a wide road. Many cars fit at once, so big files such as photos arrive quickly. In the exam, you write: higher bandwidth. Bandwidth means how much data travels each second.
 
-00:01:46.100 --> 00:02:02.845
-Worked example. This is a real exam question from June twenty twenty five. Vasu pays for cloud based storage. Cloud storage means files kept on servers on the internet. The question asks why Bluetooth cannot be used to reach it. Two marks.
+00:01:22.381 --> 00:01:40.986
+Now a runner with a smartwatch. An infra-red remote needs you to point it straight at the television. In the exam, you write: infrared requires line of sight. Bluetooth does not, so the watch keeps working even when the runner moves his arm.
 
-00:02:03.400 --> 00:02:09.547
-First, where is cloud storage? On servers on the internet. So can Bluetooth reach the internet?
+00:01:43.386 --> 00:01:52.135
+Copy these exam words into your notes. Wireless: Wi-Fi, Bluetooth, infra-red, and near-field communication.
 
-00:02:10.100 --> 00:02:19.122
-Point one. Bluetooth cannot connect a device to the internet. On its own it only links nearby devices, such as a phone and headphones.
+00:01:52.735 --> 00:02:00.592
+Comparing: Wi-Fi has higher bandwidth. And infrared requires line of sight, but Bluetooth does not.
 
-00:02:19.700 --> 00:02:30.514
-Point two is the reason. Bluetooth is short range, and it does not use the protocols the internet needs. A protocol is an agreed set of rules for sending data.
+00:02:02.992 --> 00:02:08.977
+Now, the method. Step one. Read the device and the situation in the question.
 
-00:02:31.100 --> 00:02:39.600
-A tempting answer is that Bluetooth is too slow. Reject it. Speed is not the reason. Bluetooth cannot reach the internet at all.
+00:02:09.577 --> 00:02:19.901
+Step two. Choose from the list. Never repeat a type the question already gave you. If it says Bluetooth and Wi-Fi are named, pick something else.
 
-00:02:40.150 --> 00:02:59.817
-Here is the exam ready answer. Cloud storage is on servers on the internet. Bluetooth cannot connect a device to the internet, because it only works over short distances and does not use the protocols needed to reach it. This explanation is by olevels dot com, not an official mark scheme.
+00:02:20.501 --> 00:02:27.471
+Step three. To compare two, name a property that differs, then say what it means for the person.
 
-00:03:00.950 --> 00:03:12.211
-Common mistake. A common mistake is to write faster or better with no property. That earns nothing. Name a property, such as range or bandwidth, then say what it means.
+00:02:29.871 --> 00:02:37.006
+Exam trap! A wireless question never accepts a cable. Serial is not wireless.
 
-00:03:13.350 --> 00:03:31.772
-Your turn. Now you try. This is from June twenty nineteen. Ruwan wears a smartwatch when he exercises, and a health monitor sends data to it by Bluetooth. Explain why Bluetooth rather than infra red is used. Two marks. Write your answer, then choose Continue to Answer.
+00:02:37.606 --> 00:02:45.848
+And W E P is security, not a connection type. It keeps a network private, it does not connect anything.
 
-00:03:32.900 --> 00:03:49.291
-Answer. Infra red needs a clear line of sight between the devices. Bluetooth does not, so the watch and monitor stay connected even when Ruwan moves his arm. Line of sight is not always possible when exercising, and that is the reason to give.
+00:02:48.248 --> 00:03:02.596
+Now, a real exam question, from June twenty twenty-two, Paper one. Give one reason why Wi-Fi is a better choice than Bluetooth for transferring files from her camera to her laptop. One mark.
 
-00:03:49.850 --> 00:03:58.797
-A common wrong answer is that Bluetooth is faster. It names no property of the connection and does not answer why. It loses both marks.
+00:03:03.196 --> 00:03:09.178
+Photos are big files. Wi-Fi is the wide road. So the files arrive more quickly.
 
-00:03:59.350 --> 00:04:05.917
-So remember the method. Read the situation, choose from the list, then give a property and what it means.
+00:03:09.778 --> 00:03:11.437
+That is the mark scheme.
+
+00:03:13.837 --> 00:03:27.192
+Your turn! From June twenty nineteen, Paper one. A smartwatch connects to a health monitor. Explain why Bluetooth rather than infrared is used for this transfer. Two marks.
+
+00:03:27.792 --> 00:03:32.039
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:37.439 --> 00:03:47.715
+Answer. Infrared requires line of sight. Bluetooth does not. Which is not always possible when exercising. Two marks!
+
+00:03:48.315 --> 00:03:55.411
+Remember. Choose from the list. To compare, name a property, then say what it means.

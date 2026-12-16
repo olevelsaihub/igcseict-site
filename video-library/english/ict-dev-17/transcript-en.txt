@@ -1,11 +1,23 @@
-Idea. Think of a school caretaker. The caretaker does not teach lessons. They keep the building working, by fixing, cleaning and locking up. Utility software is the caretaker of a computer. It is system software that manages, maintains or improves the computer. It is not used to make a document or any other product. Here are four main utilities. Compression makes files smaller. Backup makes copies of files, so they can be restored if the originals are lost. Anti-malware finds and removes malicious software. Encryption scrambles data, so it cannot be understood without the key. Two more. Formatting prepares a drive by setting up its file system. Defragmentation reorganises the blocks of files on a magnetic disk. If a question asks for the type of software that compresses, encrypts or copies files, the answer is utility. Questions of this type ask for the purpose of utility software, for the type of software that does a job, or to match a utility to its purpose.
-
-Method. Step one: ask whether the job looks after the computer, rather than makes something for the user. Step two: match the job to its utility. Step three: for a purpose question, write that it manages or maintains the computer, not just an example. Here is the trap. In a matching question, draw only one line from each box. Two lines from one box earn no marks. Do not mix up encryption, which protects data, with compression, which makes files smaller.
-
-Worked example. Here is a real exam question from June twenty twenty one. Eunice installs software on her laptop. We must match three utilities to their purposes. There are five purposes, so two are left over. It is three marks, one for each correct line. First, compression. It makes files smaller, so it matches reduce file sizes. Next, backup. It makes copies of files, so it matches create copies of files. Last, anti-malware. It finds and removes malicious software, so it matches protect from viruses. Two purposes are left over, block IP addresses and convert file types. They are tempting, but they match none of our three utilities. Reject them. Blocking addresses is a firewall job. Here is the exam ready answer. One line from each utility, three lines in all. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to give an example when the question asks for the purpose. Compression is an example. The purpose is to manage or maintain the computer system. Another is writing that it carries out a task for the user. That describes application software.
-
-Your turn. Now you try. This is from June twenty twenty three. Camille designs controllers for a games console. Defragmentation is a type of utility software. State two other types of utility software. It is two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Any two utilities other than defragmentation earn the marks. For example, compression and encryption. Backup, anti-malware and disk cleanup would also be accepted. That is one mark for each. The most common wrong answer repeats defragmentation, or names an application such as a word processor. The question already gave defragmentation, so it earns nothing. A word processor is application software, not a utility. So remember the method. Ask if the job looks after the computer, match it to its utility, and for a purpose, say it manages and maintains the system.
+Think about the caretaker at your school. The caretaker does not teach lessons. They fix things, clean up, and lock the doors.
+A word processor makes a letter for you. But the caretaker only looks after the building. Utility software is the caretaker of a computer. In the exam, you write: utility software is used to manage... maintain... or enhance a computer system.
+Or, you write: to carry out configuration and maintenance tasks. Maintenance means keeping something in good working order.
+What jobs does the caretaker do? Squeezing your clothes into a small bag. In the exam, you write: compression. The files become smaller.
+A lock and key. That is encryption. Nobody can understand the data without the key.
+A photocopy of your homework, kept safe. That is backup. It makes copies of your files.
+A guard who keeps out harmful software. Antivirus... or antimalware. It finds and removes the threat. Malware just means harmful software, made to damage your computer or steal your data.
+There are more. Tidying your school bag is defragmentation. Preparing a new drive is format disks and drives. And disk cleanup clears out what you do not need.
+In a multiple choice question, compressing, encrypting or copying files... the answer is utility.
+Copy these exam words into your notes. Utility software... to manage, maintain or enhance a computer system.
+The main utilities are compression, encryption, backup... and antivirus or antimalware.
+Now, the method. Step one. Ask: does this job look after the computer?
+Step two. Think of the caretaker's jobs, and match the job to its utility. Smaller files... compression. Needs a key... encryption. Copies... backup.
+Step three. If it asks for the purpose, write that it manages or maintains the system.
+Exam trap! For a purpose question, do not write an example. And do not write only: to carry out a task.
+In a matching question, draw only one line from each box. More than one line... gets no mark.
+Now, a real exam question, from November twenty twenty-five, Paper one. Give the purpose of utility software.
+It asks for the purpose, not an example. So we say what the caretaker does... it manages and maintains the computer.
+That is the mark scheme.
+Your turn! From June twenty twenty-three, Paper one. Defragmentation is a type of utility software. State two other types of utility software. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any two from the list. For example, encryption... and compression. One mark each! But do not write defragmentation again, because the question already gave it. And a word processor is not a utility, it makes things for you.
+Remember. Utility software is used to manage, maintain or enhance a computer system. Match the job to its utility, and never repeat the one you were given.

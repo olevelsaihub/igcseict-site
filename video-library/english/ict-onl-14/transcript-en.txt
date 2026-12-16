@@ -1,11 +1,22 @@
-Idea. Think of a shop with cameras above the door. The cameras watch every customer. Tracking people's movements or communications is called monitoring. Movements can be tracked with CCTV, which means cameras that film an area, with GPS, with phone network location, with card payments and with wearable sensors. Communications can be monitored too, such as messages and posts. Website owners, employers and governments may all do it. A website owner might watch posts to find users who cause harm. Monitoring has benefits. It can improve safety and help prevent crime. It lets website owners block malicious users and learn what users want. But there are drawbacks. Monitoring reduces privacy, and it can reduce trust and freedom of speech. The data collected can be misused or stolen. And CCTV is not always reliable, because footage can be unclear and face recognition can be wrong. Questions ask for a method, a benefit, a reason CCTV may be unreliable, or an eight mark discussion that weighs safety against privacy.
-
-Method. Step one: name the monitoring method, such as CCTV, GPS, phone tracking or message monitoring. Step two: give the purpose or benefit, such as safety or crime prevention. Step three: give the drawback, such as loss of privacy, errors or misuse of data. Step four: for eight marks, compare safety with privacy for different people, then give a judgement. Here is the trap. In an eight mark answer, do not write only benefits, and do not write only about privacy. Both sides are needed, linked to the scenario, and ended with a judgement.
-
-Worked example. Here is a real exam question from June twenty twenty five, from the regional paper. Vasu designs a wiki. Explain one benefit to website owners of the ability to monitor digital communications. It is worth two marks. The question asks for a benefit, so we leave out drawbacks. Two marks means one pair: the benefit, then the reason. The benefit is that website owners can identify malicious users. The reason is that monitoring shows who posts harmful or inappropriate content. So the owner can remove it and block those users, and the wiki stays safe. A tempting wrong route is to write that monitoring reduces privacy. That is a drawback, and the question asks for a benefit. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. Website owners can identify malicious users, because monitoring shows who posts harmful content, so the owners can remove it and block those users.
-
-Common mistake. A common mistake is to write that CCTV is not secure, without saying what goes wrong. A good answer says what happens, such as the footage being unclear, so a person cannot be identified.
-
-Your turn. Now you try. This is from June twenty twenty two. Discuss the choices society must make about the rights of individuals when monitoring movements and communications. It is eight marks, so plan benefits, concerns and a judgement. Write your answer, then choose Continue to Answer.
-
-Answer. Start with safety. Monitoring such as CCTV and phone tracking can prevent crime and help find offenders. Then privacy. It reduces privacy, because people's movements and messages are watched, and the data could be misused or stolen. Finish with a judgement. Society has to choose a balance. Monitoring is justified when it is open, limited and protected by data protection law. Then safety is gained without losing too much privacy. A common wrong answer lists only the benefits, such as it stops crime. An answer with one side only stays in the low levels, so it loses most of the marks. So remember the method. Name the method, give the benefit, give the drawback, then compare and judge.
+Think of a shop with a camera above the door. It watches every customer. Many shops, schools and roads have them now. Watching where people go, or what they say, is called monitoring.
+In the exam, you write: CCTV. CCTV means cameras that film an area. And social media... and transaction tracking, which is every card payment you make.
+Your phone can be found too, even when you are walking home from school. In the exam, you write: mobile phone network, or triangulation.
+Why do it? A website owner is like a class monitor. They see who writes mean notes on the wall. In the exam, you write: improves safety, because malicious users can be identified or blocked. Malicious means trying to cause harm.
+Monitoring also shows what visitors like. In the exam, you write: improved customer engagement and user experience, because owners gain valuable insights into user behaviour.
+But nobody likes being watched all day. In the exam, you write: privacy concerns. And data misuse... the risks of data breaches and identity theft.
+And cameras are not perfect. A blurry picture cannot show who you are. In the exam, you write: footage is not always clear.
+Also: face recognition is not always accurate. And there may not be full coverage.
+Copy these into your notes. Methods: CCTV, social media, transaction tracking, mobile phone network.
+Now, the good and the bad. Benefit: improves safety. Drawback: privacy concerns, and data misuse.
+Now, the method. Step one. Read the question, and name the way of monitoring. CCTV, or social media, or phone tracking.
+Step two. Give the benefit, such as safety. Step three. Give the drawback, such as privacy concerns.
+Step four. For eight marks, weigh safety against privacy, with an example, and write a conclusion. Say which side is stronger, and why.
+Exam trap! In an eight mark answer, do not write only the good side, or only the bad side. One side stays in the low levels.
+And read the question word. If it asks for a benefit, do not write privacy concerns. That is a drawback, so it earns nothing.
+Now, a real exam question, from June twenty twenty-five, Paper one R. Explain one benefit to website owners of the ability to monitor digital communications. Digital communications means messages sent online.
+Two marks, a linked pair. One mark for the benefit, and one mark for the reason. The benefit is improved safety. The reason is that malicious users can be identified or blocked.
+That is the mark scheme.
+Your turn! June twenty twenty-three, Paper one R. CCTV can be used to monitor people's movements. State one reason why CCTV may not be reliable for this. It is one mark.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Only one reason is needed. Footage is not always clear. Or, face recognition is not always accurate. One mark! There may not be full coverage, or anti-surveillance clothing, would also work.
+Remember. Name the method, then the benefit, then the drawback. For eight marks, weigh both sides, and conclude.

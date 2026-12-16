@@ -1,11 +1,24 @@
-Idea. Think about your school. The computers in one building share a printer and files. Your phone sends music to headphones a few centimetres away. And every school can reach the same websites. These are three sizes of network. A network is a group of connected devices that can share data. A local area network, or LAN, covers a small area, such as one building. The owner runs the cables and equipment, and switches join the devices. A wide area network, or WAN, covers a large area and joins networks together. It usually uses lines owned by other companies. The internet is the best known WAN. A personal area network, or PAN, joins a few personal devices over a very short range, for example a phone and Bluetooth headphones. It is made with short range wireless, such as Bluetooth or NFC. A router or a hard drive is not a personal device. Here are the three side by side. Questions of this type name a network, ask which one a task needs, or ask how two differ.
-
-Method. Step one: find which network type the question names or needs. Step two: recall its size, owner and use. Step three: to compare, write matched pairs, such as a LAN does this, whereas a WAN does that. Step four: if it asks for other types, do not repeat one it already names. Here is the trap. Saying a WAN is faster or bigger earns nothing. Talk about area and ownership.
-
-Worked example. This is a real exam question from June twenty twenty two. Letta is in a hotel and connects to its local area network. State two ways a LAN is different from a WAN. Two marks, so two differences. Difference one is the area. A LAN covers a small area, such as one building, whereas a WAN covers a large geographical area. Difference two is who owns it. A LAN uses cables and equipment owned by one organisation, whereas a WAN uses lines owned by other companies. A tempting answer is that a WAN is wireless. Reject it. A WAN does not have to be wireless, and a LAN can be wireless too. So wireless is not a difference. Here is the exam ready answer. One: a LAN covers a small area, such as one building, whereas a WAN covers a large area. Two: a LAN uses cables and equipment owned by one organisation, whereas a WAN uses lines owned by other companies. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to give only one half of a comparison. A LAN covers a small area is true, but the question wants a difference, so say what the WAN does as well.
-
-Your turn. Now you try. This is from June twenty twenty three. Asher creates a home network, and he also connects to a WAN. Explain one reason why he uses a WAN rather than a LAN. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Asher needs to reach the internet, which is outside his home. A LAN only covers his home, so it cannot reach websites or servers elsewhere. A WAN covers a large area and joins networks together, so it can. A common wrong answer is that a WAN is faster or bigger. It gives no reason linked to Asher, so it loses both marks. So remember the method. Find the network type, recall its size and owner, then write a need and its result, or a matched pair.
+Think about your school. All the computers in one building share one printer. In the exam, you write: a network is connected computers.
+This is a LAN... a Local Area Network. In the exam, you write: it connects devices within a single site. It covers a smaller geographical area. Geographical area just means the amount of land it covers.
+And who owns the cables and the equipment? The school does. In the exam, you write: a LAN uses infrastructure owned by one company. Infrastructure means the cables and equipment.
+Now think of WhatsApp. Your message reaches a cousin in another country. It travels over lines that belong to phone companies, not to you.
+This is a WAN... a Wide Area Network. In the exam, you write: it uses third-party infrastructure. Third party means another company.
+A WAN joins many networks together. In the exam, you write: a network containing multiple networks. The best known example is the Internet.
+Now think of your phone and your wireless earbuds. They sit a few centimetres apart. This is a PAN... a Personal Area Network. It joins a few personal devices.
+In the exam, you write: devices transfer data between devices, using Bluetooth. Earbuds and headphones are devices a phone connects to.
+Copy these exam words into your notes. LAN: a single site, a smaller area, and infrastructure owned by one company.
+WAN: third-party infrastructure, and multiple networks. PAN: devices transfer data using Bluetooth.
+Now, the method. Step one. Find the network type the question names.
+Step two. Write its features. One site, one owner... that is a LAN. Another company's lines, many networks... that is a WAN.
+Step three. For a difference, write a matched pair. One half for the LAN... one half for the WAN.
+Step four. For why a WAN, link what the person needs to the Internet.
+Exam trap! A difference needs both halves. Only the LAN half is not enough.
+Second trap. Know what is not a PAN device. A hard drive, a router and a server would not connect by a PAN.
+Now, a real exam question, from June twenty twenty-two, Paper one. State two ways a local area network is different from a wide area network. Two marks... so two matched pairs.
+Pair one is the area. A LAN covers a small area... a WAN covers a large area.
+Pair two is who owns the lines. A LAN uses infrastructure owned by one company... a WAN uses third-party infrastructure.
+That is the mark scheme. Any two of these four pairs earn the two marks.
+Your turn! A real question from June twenty twenty-four, Paper one. Explain one reason why Joe must use a WAN to stream a show. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Joe needs access to the Internet... because the broadcast is online. Two marks!
+Remember. A LAN is a single site with infrastructure owned by one company. A WAN uses third-party infrastructure, and the Internet is its example.

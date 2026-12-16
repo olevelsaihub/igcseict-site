@@ -1,52 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:21.376
-Idea. Think of a restaurant. The customer asks for a meal, and the waiter takes the order to the kitchen. The kitchen stores the food and sends it out. A client is a computer that requests resources, such as files or web pages. A server is a powerful computer that stores data and software, and answers those requests.
+00:00:01.200 --> 00:00:13.267
+Think of a restaurant. You ask the waiter for a meal. Your computer is like you... it asks. In the exam, you write: a client is there to request data from a server.
 
-00:00:21.950 --> 00:00:35.975
-In a peer-to-peer network, there is no dedicated server. Every computer is equal. Each one can share its own files and request files from the others. A client-server network has one central server in charge.
+00:00:13.867 --> 00:00:27.931
+And the kitchen? It keeps all the food, and answers every order. In the exam, you write: a server is there to provide a central store of data and applications... and handle requests by clients.
 
-00:00:36.550 --> 00:00:55.055
-Client-server has better security, because the server controls user access rights, which decide who can open which files. It also gives central backup and administration. The drawbacks are higher cost, skilled staff, and a single point of failure. Peer-to-peer is the reverse.
+00:00:28.881 --> 00:00:43.140
+Now think of friends swapping notebooks. Nobody is the boss. This is peer-to-peer. In the exam, you write: each device can share its own resources and request resources from the other devices.
 
-00:00:55.650 --> 00:01:09.899
-A roaming profile is stored on the server, so a user can log in at any computer, which is called hotdesking, and see their own settings and files. Questions ask for roles, benefits, drawbacks, or roaming profiles.
+00:00:43.740 --> 00:00:52.821
+Resources just means files and printers. In the exam, you write: data is stored locally on the networked devices.
 
-00:01:11.000 --> 00:01:26.841
-Method. Step one, decide which model is asked about, and whether the question wants a benefit or a drawback. Underline both words. Step two, name the point, such as security, backup or cost. Step three, add because and the reason.
+00:00:53.771 --> 00:01:08.254
+Why do schools use a server? Think of one office, where the head teacher decides who may open which cupboard. In the exam, you write: control of user access rights, to increase security.
 
-00:01:27.400 --> 00:01:33.552
-Here is the trap. The word better on its own earns nothing. Say what is better, and why it is better.
+00:01:08.854 --> 00:01:20.576
+Next, one copy of everything is kept in one place. In the exam, you write: centralised backup, so each client does not have to be backed up separately.
 
-00:01:34.700 --> 00:01:48.970
-Worked example. Here is a real question from June twenty twenty four. Joe connects to different types of networks. Explain one benefit of using a client-server network rather than a peer-to-peer network. Two marks.
+00:01:21.176 --> 00:01:28.494
+And centralised administration, to roll out updates. Roll out means send to every computer.
 
-00:01:49.550 --> 00:01:55.583
-Two marks means a benefit, then because, then the reason. We will write it as one clear sentence.
+00:01:29.444 --> 00:01:43.323
+Imagine your desk and bag set up the same way in every classroom. This is a roaming profile. In the exam, you write: the user's data is downloaded from a server, after they log on.
 
-00:01:56.150 --> 00:02:03.178
-The benefit. A client-server network has better security. That is the first mark, for one valid point.
+00:01:43.923 --> 00:01:55.883
+But if the server breaks, everyone is stuck. In the exam, you write: a single point of failure, because clients depend on the server for access to resources.
 
-00:02:03.750 --> 00:02:12.485
-The reason. The server controls each user's access rights from one place, so users can only open the files they are allowed to use.
+00:01:58.283 --> 00:02:09.238
+Copy these exam words into your notes. Client: requests data from a server. Server: a central store, and it handles requests.
 
-00:02:13.050 --> 00:02:24.793
-A tempting wrong route is to write that client-server is faster. It sounds like a benefit, but there is no reason, and it is not a recognised benefit of client-server. Reject it.
+00:02:09.838 --> 00:02:23.700
+Peer-to-peer: each device shares and requests. Client-server benefits: access rights, centralised backup, centralised administration. Drawback: a single point of failure.
 
-00:02:25.350 --> 00:02:32.550
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+00:02:26.100 --> 00:02:36.321
+Now, the method. Step one. Underline the model, client or server or peer-to-peer. Then underline benefit or drawback.
 
-00:02:33.650 --> 00:02:47.867
-Common mistake. A common mistake is to say a roaming profile stores files on each computer, when you are asked about hotdesking. It is held on the server, which is why a user can log in at any computer.
+00:02:36.921 --> 00:02:45.432
+Step two. Name the point. Access rights, backup, administration... or a single point of failure.
 
-00:02:49.000 --> 00:03:07.827
-Your turn. Now you try. This is from June twenty twenty four, from the regional paper. Tessy connects to different types of networks. Explain two drawbacks of using a client-server network rather than a peer-to-peer network. Four marks. Write your answer, then choose Continue to Answer.
+00:02:46.032 --> 00:02:53.003
+Step three. Add the linked effect. Use the word so, or because.
 
-00:03:08.950 --> 00:03:27.737
-Answer. Here are the two drawbacks, each with a reason. Drawback one: it is costly and complex to maintain, because a server needs regular updates, backups and monitoring. Drawback two: it has a single point of failure, because if the server fails, the clients lose access to their files.
+00:02:55.403 --> 00:03:06.766
+Exam trap! Do not mix up the two jobs. On a question about a client, the scheme says do not award answers that describe the role of a server.
 
-00:03:28.300 --> 00:03:37.655
-A common wrong answer is to give a benefit, such as better security. The question asks for drawbacks of client-server, so a benefit earns nothing.
+00:03:07.366 --> 00:03:13.441
+Second trap. One mark is the point. The second mark is the reason.
 
-00:03:38.250 --> 00:03:49.289
-So remember: choose the model, name the point, then add because and the reason. Check whether the question asks for a benefit or a drawback, because the two models swap them.
+00:03:15.841 --> 00:03:25.999
+Now, a real exam question, from June twenty twenty-four, Paper one. Describe one role of a server in a client-server network. Two marks.
+
+00:03:26.599 --> 00:03:31.362
+Mark one. The server is a central store of data and applications.
+
+00:03:31.962 --> 00:03:35.908
+Mark two. And it handles requests by clients.
+
+00:03:36.858 --> 00:03:38.517
+That is the mark scheme.
+
+00:03:40.917 --> 00:03:51.564
+Your turn! A real question from June twenty twenty-four, Paper one R. Describe one role of a client in a client-server network. Two marks.
+
+00:03:52.164 --> 00:03:56.411
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:04:01.811 --> 00:04:08.288
+Answer. A client is there to request data... from a server. Two marks!
+
+00:04:08.888 --> 00:04:19.488
+Remember. A client requests data from a server. A server is a central store, and it handles requests by clients.

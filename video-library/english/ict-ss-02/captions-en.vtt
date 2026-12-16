@@ -1,64 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:16.117
-Idea. Look at a price tag in a shop. It says pounds, then the amount with pence, never just a bare number. Currency format does this in a spreadsheet. It adds the money symbol and a set number of decimal places, which are the digits after the point.
+00:00:01.200 --> 00:00:09.039
+Look at a price tag in a shop. It shows the money symbol, and the amount with its pence. Never just a bare number.
 
-00:00:16.700 --> 00:00:24.708
-Wrap Text lets a long heading use several lines, so the column can stay narrow. Borders are the lines drawn around cells.
+00:00:09.639 --> 00:00:22.203
+A spreadsheet can do the same. In the exam, you write: currency showing pounds with two d p. D P means decimal places, the digits after the point.
 
-00:00:25.300 --> 00:00:39.037
-All data is visible means no cell shows hash signs and no text is cut off. Gridlines and row and column headings only print if you tick Print. Formulae view shows each formula instead of its answer.
+00:00:23.153 --> 00:00:33.398
+Now a long heading in a narrow box. Like writing your whole name on a small name tag... you split it over three lines. That is wrapping.
 
-00:00:39.600 --> 00:00:45.530
-In Paper two, you format a worksheet from a short list of bullets. Each bullet is one mark.
+00:00:33.998 --> 00:00:42.567
+In the exam, you write: text wrapped and content fully displayed. Fully displayed means nothing is cut off.
 
-00:00:46.650 --> 00:00:59.649
-Method. Step one: select only the money cells, and apply Currency with the right symbol and decimal places. Step two: select the headings named, turn on Wrap Text, then autofit the row.
+00:00:43.517 --> 00:00:55.127
+Think of the squared pages in your maths copy. The lines around every box are borders. In the exam, you write: borders included on all cells.
 
-00:01:00.200 --> 00:01:09.233
-Step three: apply borders to exactly the range the question names. Step four: autofit every column, so no cell shows hash signs.
+00:00:55.727 --> 00:01:09.463
+And when you print, the letters across the top and the numbers down the side are the row and column headings. Like seat numbers in a cinema. In the exam, you write: row and column headings displayed when printed.
 
-00:01:09.800 --> 00:01:20.655
-Step five: tick Print for gridlines or headings, and add any header or footer. Step six: for formulae view, show formulae and widen the columns. Then resave.
+00:01:11.863 --> 00:01:22.451
+Copy these exam words into your notes. Format: currency showing pounds with two d p... text wrapped... and borders included on all cells.
 
-00:01:21.800 --> 00:01:33.746
-Worked example. Here is a real task from June twenty twenty four. Hire It rents out cars. There are four bullets, one mark each: currency, text wrap, borders, and formulae view.
+00:01:23.051 --> 00:01:32.761
+Print: gridlines, and row and column headings, displayed when printed. And in formulae view, all functions and formulae visible.
 
-00:01:34.300 --> 00:01:48.955
-Here is part of the COSTS worksheet. Money is in cost per day, insurance cost, cost of hire and total cost. A tempting move is to select every number column. Reject that, because number of days is not money.
+00:01:35.161 --> 00:01:45.702
+Now, the method. Step one. Select only the cells that hold money. Choose Currency, the symbol given, and the decimal places asked.
 
-00:01:49.550 --> 00:02:01.937
-Now select those cells, open Format Cells, choose Currency, pick the pound sign, and set two decimal places. Every money cell now shows pence, and days hire is unchanged.
+00:01:46.302 --> 00:01:54.954
+Step two. Select the headings the question names, and turn on Wrap Text. Then make sure all of the text can be seen.
 
-00:02:02.500 --> 00:02:12.557
-Second bullet. Select the headings number of days hire and insurance cost. Click Wrap Text, then autofit the row, so both headings can be read in full.
+00:01:55.554 --> 00:02:04.437
+Step three. Add the borders asked for. Then, in Page Layout, tick Print for gridlines or headings.
 
-00:02:13.150 --> 00:02:19.357
-Third bullet. Select the whole data range and choose All Borders. Every cell now has a border.
+00:02:06.837 --> 00:02:15.171
+Exam trap! Only the money columns. A count of days is not money, so it must not show a pound sign.
 
-00:02:19.950 --> 00:02:30.689
-Fourth bullet. Widen the columns, then press Control and the key beside the number one to show the formulae. Check that every formula is fully visible, then resave.
+00:02:15.771 --> 00:02:23.974
+Second trap. Gridlines print only when you tick Print, not View. View only changes the screen.
 
-00:02:31.250 --> 00:02:38.033
-That earns all four marks. This explanation is by olevels dot com, not an official mark scheme.
+00:02:26.374 --> 00:02:51.602
+Now, a real exam question, from June twenty twenty-four, Paper two. Format the costs worksheet so that currency values show the pound symbol with two decimal places. Text wrap is used for number of days hire and insurance cost. Borders are displayed on all cells. And all formulae are visible in formulae view. Four marks.
 
-00:02:39.150 --> 00:02:50.059
-Common mistake. The most common mistake is applying currency to every number column. Days hire is a count, not money, so showing pounds on it loses the mark.
+00:02:52.552 --> 00:03:08.667
+Four bullets, four marks. First, the money columns: D, F, G and H. Second, the two headings in row three. Third, borders. Fourth, all the formulae.
 
-00:02:51.200 --> 00:03:04.586
-Your turn. Now you try. This is from June twenty twenty five, a cruise company. Pay attention to which cells get borders, and which print setting is needed. Write your answer, then choose Continue to Answer.
+00:03:09.617 --> 00:03:17.754
+That is the mark scheme. One mark each. Money columns only... wrapped... borders... and formulae visible.
 
-00:03:05.700 --> 00:03:17.233
-Answer. Select the money cells and apply Currency, pounds, two decimal places. Select cell A ten, click Wrap Text, then autofit the row so all the text shows.
+00:03:20.154 --> 00:03:41.129
+Your turn! A real question, from June twenty twenty-five, Paper two. Format the costs worksheet so that currency values show the pound symbol. Cell A ten uses text wrap. Only cells with data have a border. And row and column headings are displayed when printed. Four marks.
 
-00:03:17.800 --> 00:03:25.317
-Select only the cells that contain data, and choose All Borders. Empty cells around the data stay without borders.
+00:03:41.729 --> 00:03:46.799
+Say your four settings. When you are ready, choose Continue to Answer.
 
-00:03:25.900 --> 00:03:30.375
-Open Page Layout, then Sheet Options. Under Headings, tick Print.
+00:03:52.199 --> 00:04:05.501
+Answer. Currency with the pound sign, on all the money. Cell A ten wrapped, and fully displayed. A border only where there is content. And the headings set to print. Perfect!
 
-00:03:30.950 --> 00:03:40.292
-A common wrong answer is ticking View instead of Print. View only changes the screen, so nothing changes on the printout and the mark is lost.
-
-00:03:40.850 --> 00:03:49.212
-So remember the method. Format the money cells and the named headings, add the borders asked for, then set print and formulae view.
+00:04:06.101 --> 00:04:14.713
+Remember. Money only gets currency. Wrap the named headings, border the cells, and tick Print.

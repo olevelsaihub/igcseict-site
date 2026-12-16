@@ -1,52 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:22.361
-Idea. Imagine a cake sold in a sealed box. You can eat it, but you cannot see the recipe. Another baker publishes the recipe, so anyone can change it. Programmers write software as source code, which are the instructions the program is built from. Proprietary software keeps its source code secret. Open source software publishes it.
+00:00:01.200 --> 00:00:14.291
+Imagine a cake sold in a sealed box. You can eat it. But you can never see the recipe. The recipe is like source code. Source code is the instructions a program is built from.
 
-00:00:22.950 --> 00:00:43.397
-Open source software can be seen, changed and shared by anyone. It is often free or cheap, and a community of developers fixes bugs and adds features. But it may have little professional support, compatibility problems or fewer advanced features. Others can also look for weaknesses in the published code.
+00:00:14.891 --> 00:00:24.007
+This is proprietary software. In the exam, you write: the owner can decide the fee... and whether the software should be distributed.
 
-00:00:43.950 --> 00:01:02.167
-Proprietary software is owned by a company. The code is secret, and users buy a licence. They may not change or share the code. The benefits are support, thorough testing, regular updates and ease of use. The drawbacks are the cost, and not being able to change the code.
+00:00:24.607 --> 00:00:35.731
+Now a different baker publishes the recipe for everyone. In the exam, you write: open source is available to users to modify, distribute or view.
 
-00:01:02.750 --> 00:01:15.197
-A licence is the permission to use software. Types include open source, free source, proprietary and freeware. Questions of this type ask for a definition, a benefit or a drawback.
+00:00:36.681 --> 00:00:43.984
+Open source has some good points. Write: source code is available to view... and permissible to edit.
 
-00:01:16.300 --> 00:01:35.963
-Method. Step one: decide whether it is open source or proprietary, and whether the question wants a benefit or a drawback. The points are opposite. Step two: choose a trait, such as cost, support or testing. Step three: add because, and the effect on the user. For two benefits, do this twice.
+00:00:44.584 --> 00:00:59.613
+When many cooks share a recipe, mistakes get found fast. Write: a large community of developers. A developer is a person who writes programs. They share their work, and fix each other's mistakes.
 
-00:01:36.550 --> 00:01:51.381
-Here is the trap. One word, such as cheaper, earns at most one mark when two are available. Do not say open source is always free. And do not mix the sides, because open source does not have better customer support.
+00:01:00.213 --> 00:01:11.447
+But there is a cost. With no company behind it, you get no helpdesk. Write: relies on community support rather than professional customer service.
 
-00:01:52.500 --> 00:02:06.621
-Worked example. Here is a real exam question from November twenty twenty five. Ed uses proprietary software. We must explain two benefits to Ed. It is four marks, so two benefits, each with a reason.
+00:01:12.397 --> 00:01:26.114
+Proprietary software is the other way round. A company sells it, and looks after you, like a shop with a repair desk. Write: greater support, because the publisher provides customer service and tutorials.
 
-00:02:07.200 --> 00:02:13.386
-We choose two benefits from support, testing, updates and compatibility. Each needs a reason.
+00:01:26.714 --> 00:01:36.824
+The company also checks it carefully before selling, so there are fewer faults. Write: more reliable, because it has been thoroughly tested.
 
-00:02:13.950 --> 00:02:23.336
-Benefit one: better support. The company that sells the software runs a helpdesk and provides guides. So Ed can get help when he has a problem.
+00:01:39.224 --> 00:01:50.234
+Copy these into your notes. Open source: source code is available to view and edit... cheaper or free... a large community of developers.
 
-00:02:23.900 --> 00:02:31.803
-Benefit two: more reliable. The company tests the software thoroughly before it is released. So there are fewer faults.
+00:01:50.834 --> 00:01:57.091
+Proprietary: the owner decides the fee. Greater support, and more reliable.
 
-00:02:32.400 --> 00:02:43.993
-A tempting wrong route is to write that proprietary software is better, or is more secure. With no reason, that earns little. Reject it, and give the helpdesk and the testing.
+00:01:59.491 --> 00:02:08.536
+Now, the method. Step one. Is it open source, or proprietary? And does the question want a benefit or a drawback?
 
-00:02:44.550 --> 00:02:54.341
-Here is the exam ready answer. Two benefits, each with its reason. This explanation is by olevels dot com, not an official mark scheme.
+00:02:09.136 --> 00:02:14.498
+Step two. Pick one characteristic, such as cost, support, or testing.
 
-00:02:55.450 --> 00:03:12.097
-Common mistake. A common mistake is to say that open source software is always free. Often it is, but not always, so write often free. Another is to mix up the drawbacks. Open source does not have better customer support. It usually has less.
+00:02:15.098 --> 00:02:23.865
+Step three. Add because, and the effect on the user. One mark for the advantage. One mark for the reason.
 
-00:03:13.200 --> 00:03:29.595
-Your turn. Now you try. This is from June twenty twenty four. Tessy uses a laptop to record audio. Explain one drawback to Tessy of using open source software. It is two marks. Write your answer, then choose Continue to Answer.
+00:02:26.265 --> 00:02:35.040
+Exam trap! Do not mix the sides. A helpdesk belongs to proprietary. Open source relies on the community.
 
-00:03:30.700 --> 00:03:44.716
-Answer. One drawback with its effect. Open source software often has limited professional support. So if Tessy has a problem, she must rely on forums or the community, and it may take longer to fix.
+00:02:35.640 --> 00:02:45.625
+And one word is not enough. Cheaper is one mark. You need the reason too. Because there are no proprietary licensing costs.
 
-00:03:45.300 --> 00:03:58.119
-The most common wrong answer is that open source software is less secure. With no reason, that loses the second mark. Add why, such as the code is public, so others can look for weaknesses.
+00:02:48.025 --> 00:02:59.201
+Now, a real exam question, from November twenty twenty-four, Paper one. Explain the advantage of using open source software rather than proprietary software.
 
-00:03:58.700 --> 00:04:06.857
-So remember the method. Decide open source or proprietary, choose a trait, then say because, with the effect on the user.
+00:02:59.801 --> 00:03:09.427
+Anyone can edit open source code, because the recipe is public. So problems are fixed quickly. That is one advantage, with its reason.
+
+00:03:10.027 --> 00:03:11.685
+That is the mark scheme.
+
+00:03:14.085 --> 00:03:25.629
+Your turn! A real question, from June twenty twenty-four, Paper one R. Explain one drawback to Tessy of using open source software.
+
+00:03:26.229 --> 00:03:30.476
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:35.876 --> 00:03:42.994
+Answer. Limited technical support, because there is more reliance on the developer community. Perfect!
+
+00:03:43.594 --> 00:03:54.417
+Remember. Open source: the code is available to view and edit. Proprietary: the owner decides the fee, with greater support.

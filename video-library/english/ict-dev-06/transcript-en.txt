@@ -1,11 +1,23 @@
-Idea. When a computer finishes its work, you need to see or hear the result. An output device shows or produces the result of processing. A monitor gives a picture, a speaker gives sound, a printer gives paper, a plotter gives large drawings, and a three D printer builds a solid object. Two printers are often compared. An inkjet printer has a print head that moves across the page and sprays tiny drops of ink through nozzles. A laser printer uses a charged drum that attracts toner, then heat fuses the toner onto the paper. They also perform differently. A laser printer is usually faster for text and large jobs. An inkjet printer can give good colour images, but it is slower, and wet ink can smudge. Screens have two measures that people mix up. Size is how big the display is. Resolution is the number of pixels, which are the tiny dots that make the picture. More pixels give a sharper picture. Questions of this type ask you to name a device, describe a printer, or compare.
-
-Method. Step one: decide what must be produced. Step two: name the matching device. Step three: for how a printer works, write the steps in order. Step four: for a comparison, give a difference, then its effect, such as speed or quality. Here is the trap. Saying inkjet uses ink is only a fact. It is not a comparison. A comparison gives a difference and then its effect.
-
-Worked example. Here is a real exam question from November twenty twenty. Ashan needs to print some documents. We must explain two ways an inkjet printer performs differently to a laser printer. Four marks. Four marks means two ways, and each way needs a difference and its reason. Way one will be speed. Way two will be quality. Way one. An inkjet printer is slower than a laser printer. This is because its print head has to move backwards and forwards across the page. Way two. An inkjet printer can give higher quality colour images. This is because its drops of ink can be blended to make a wide range of colours. A tempting wrong route is to write that inkjet uses ink and laser uses toner. It is true, but it has no effect on performance, so it earns nothing. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. First, an inkjet printer is slower, because its print head moves across the page. Second, it gives better colour images, because its ink drops can be blended.
-
-Common mistake. A common mistake is to mix up size and resolution. A bigger screen is not sharper. Picture quality depends on the number of pixels, which is the resolution.
-
-Your turn. Now you try. This is from November twenty twenty. An inkjet printer forms an image on a page by spraying ink through a nozzle. Describe how a laser printer forms an image on a page. Write your answer, then choose Continue to Answer.
-
-Answer. Step one: a charged drum attracts toner, in the shape of the image. Step two: the toner is transferred to the paper, then fused to it by heat. That is two steps, in order, for two marks. A common wrong answer is that a laser printer uses a laser to print. A laser is only part of it. The answer needs the drum, the toner and the heat, so this answer loses the marks. So remember the method. Decide what is produced. Name the device. Then write the steps in order, or a difference with its effect.
+Think about watching cartoons on a computer at home. You see the pictures. You hear the sound. That is data coming out of the computer.
+In the exam, you write: screen, or monitor. And for sound, you write: speakers, or headphones. These are output devices. An output device shows or plays the result for you, the user.
+Now, a printer. An inkjet is like a tiny sprayer, moving across the page. In the exam, you write: a motor moves a print head across the page, and the nozzle sprays ink droplets on to the paper.
+A laser printer is different. Remember a rubbed balloon that sticks to your hair? Static makes things stick. In the exam, you write: toner is attracted to the paper, then fused using heat.
+Why is one picture sharper? Zoom in on a photo on your phone. You see tiny squares. They are called pixels. Resolution means how many pixels.
+In the exam, you write: higher resolution means larger screens have less pixellation. To pick the best picture quality, you write: screen resolution.
+Now, an engineer who needs a huge building drawing. In the exam, you write: a plotter gives large-format prints or drawings, which are precise and accurate.
+And to make a toy you can hold? In the exam, you write: 3D printer.
+Copy these exam words. Output devices: screen, monitor, speakers, headphones.
+Inkjet: nozzle sprays ink droplets. Laser: toner, attracted to the paper, fused using heat.
+A plotter makes large-format drawings. A 3D printer makes a solid object.
+Now, the method. Step one. What must be produced? Sound, a picture, paper, a big drawing, or an object?
+Step two. Name the matching device, like a plotter for a big drawing.
+Step three. For a printer, write each step in order. Step four. To compare, give a difference, and a because.
+Exam trap! For a video call, the camera and the microphone are input devices. The scheme does not accept them as output.
+Second trap. Best picture quality? Not screen size. Screen size is only how big the screen is. Write screen resolution.
+Now, a real exam question, from November twenty twenty, Paper one R. An inkjet printer forms an image on a page by spraying ink through a nozzle. Describe how a laser printer forms an image on a page. Two marks.
+Be careful. Not the inkjet. We want the laser. Two marks, so two steps. First, toner sticks to the paper. Then heat fuses it.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-four, Paper one. Give two output devices required to make a video call. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One output device is speakers, or headphones. The other is the screen, or monitor. Perfect!
+Remember. Output devices show or play the result. Laser: toner, attracted to the paper, fused using heat.

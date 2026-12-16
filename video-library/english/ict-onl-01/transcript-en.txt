@@ -1,11 +1,24 @@
-Idea. Imagine someone posts you a letter that looks like it is from your bank, but it is a fake. Online, data faces many risks like this. A risk is something that could harm your data. Data can be put at risk by unauthorised access, accidental deletion, theft, malware, phishing and pharming. Malware is harmful software. A virus attaches itself to a host file and spreads harmful code. A worm copies itself without a host. Spyware records what you do, such as the keys you press. Ransomware locks your files until a payment is made. Phishing and pharming are different. Phishing uses a fake email or message that tricks you into giving personal details or clicking a link. Pharming sends you to a fake website that looks real, even when you typed the right address. The site then collects your details. Look for warning signs, such as an odd web address, no padlock or https, poor spelling and an urgent demand to act. Questions of this type ask you to name, describe or explain a risk, or they show a suspicious email or web page.
-
-Method. Step one, name the threat exactly, such as phishing or ransomware. Step two, say how it works. Step three, say what the victim loses, or what the attacker gains. Step four, use clues in the scenario. For give two, write two different threats. Here is the trap. The single word hacked, or hackers, earns nothing. Say what happens to the data, such as unauthorised access.
-
-Worked example. Here is a real exam question from June twenty twenty five. Viren designs websites at home and at the office. We must explain one reason why he should not open an email attachment from an unknown sender. Two marks. The command word is explain, so I need a reason and a result. The scenario is an email attachment from an unknown sender. Step two, the reason. The attachment may contain malware, such as a virus. Step three, the result. The malware could install on his device. It could then damage, delete or steal his personal data and files. A tempting wrong route is to say it is probably just spam. Spam is annoying, but it is not a reason that harms his data. Reject it. Here is the exam ready answer. The attachment could contain malware or a virus. This could install on his device and damage or steal his personal data and files. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to mix up phishing and pharming. Phishing is a fake message. Pharming is a fake website. Keep them apart.
-
-Your turn. Now you try. This is from June twenty twenty two. Letta uses the internet for work. Describe how pharming is a risk to data. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Point one: pharming sends the user to a fake website that looks real, even when they typed the correct address. Point two: the user enters personal details, such as passwords or bank details, and the fake site collects them, so the data is stolen. A common wrong answer is that pharming is a fake email. That is phishing, so the mark is lost. Pharming is about a fake website. So remember the method. Name the threat exactly. Say how it works. Then say what harm it does to the data.
+Think of your school bag, with your homework inside. Someone opens it without asking, and reads everything. In the exam, you write: unauthorised access.
+Or you rub out your homework by mistake. You write: accidental deletion.
+Now, bad software, that harms your computer. It is called malware. A virus is like a cold that spreads from one person to the next. You write: viruses spread malicious code.
+Ransomware is like a thief who locks your cupboard and asks for money. You write: locks a system... it prevents the user from accessing data... and demands a payment. A payment means money.
+Spyware is like someone watching over your shoulder. You write: spyware records user actions, or keystrokes.
+What about a message from a stranger who says, I am from your bank, send me your details? That is phishing. In the exam, you write: email pretending to be from a bank.
+The harm is fraudulent activity. That means cheating, to steal money.
+Pharming is different. It is like someone changing the signboard, so you walk into a fake shop. You write: redirecting web traffic to a fake site.
+Look for clues in the question. Zara saw a page that looked like her payment website. The domain name is suspicious... and there is no padlock.
+Copy these exam words. Risks to data: unauthorised access, accidental deletion, phishing, pharming.
+Malware: viruses, spyware, ransomware.
+Now, the method. Step one. Name the threat exactly. Phishing, pharming, ransomware or a virus.
+Step two. Say how it works. A fake site... or a locked system... or a message that tricks you.
+Step three. Say the harm. The data can then be used inappropriately. Use any clue in the question, like a strange web address.
+Exam trap! When the question says give two other risks, malware is not accepted. Name a different threat, like phishing, or pharming.
+And hacked, or hackers, is not enough on its own. Expand it. Say unauthorised access.
+Now, a real exam question, from June twenty twenty-two, Paper one. Describe how pharming is a risk to data.
+Two marks, so two linked points. First, how it works. A website poses as an authentic website. Authentic means real.
+Second, the harm. It misleads users to enter their data, such as a password. And the data can then be used inappropriately.
+That is the mark scheme.
+Your turn! A real question from June twenty twenty-five, Paper one. Explain one reason why Viren should not open an email attachment from an unknown sender.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It is a risk to the security of his device, or personal data... because it could contain malware, or phishing content. Perfect!
+Remember. Never open an attachment from a stranger. Name the threat exactly. Then say how it works, and say the harm.

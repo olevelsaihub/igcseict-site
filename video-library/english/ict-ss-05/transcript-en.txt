@@ -1,11 +1,21 @@
-Idea. Imagine a drawer labelled Maths books instead of drawer three. You find things faster. A named range does this for cells. It is a block of cells given a name, and the name shows in the name box above the sheet. SUM adds numbers. PRODUCT multiplies them. COUNTIF counts the cells that meet a condition. LEN counts the characters in a cell, including spaces. Muscle Factory has thirteen letters and one space, so LEN gives fourteen. An absolute reference has dollar signs and does not change when the formula is copied. Replication copies a formula down a column. Multiple worksheets keep information organised. A header repeats text on every printed page. In Paper two, you answer short questions in a document called EVIDENCE. You name, state, describe or explain.
-
-Method. Step one: read each question and spot the command word. Identify needs the exact name. State and give need one short point. Describe says what happens. Explain needs a benefit and a reason. Step two: for a function, say what it does, then work out the result from the cells shown. Step three: name a feature with its exact term, such as named range, not label. Step four: type each answer in EVIDENCE under its question number, then resave. Only the saved evidence is marked.
-
-Worked example. Here is a real task from June twenty twenty four. There are three short questions, four marks in all. Let us look at the sheet first. Here is the extract. Label A points to the name box, which reads CAR_INFORMATION. The cells below it, from A one to C five, are selected. Part one. A name given to a block of cells is a named range. Write exactly that. Do not write cell reference or label, which are not the specification term. Part two. Think about what happens if all the data sits on one sheet. It becomes crowded and hard to find things. So separate sheets keep each topic apart. Part three needs two marks. A tempting answer is just, replication is quicker. Reject it, because it is a benefit with no reason. So the full answer is: named range. Multiple worksheets stop one sheet being cluttered. Replication saves time because the formula is keyed in once, and it also reduces errors. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is saying a function counts, without saying what it counts. COUNTIF counts only the cells that meet the condition, and the answer must say so.
-
-Your turn. Now you try. This is from November twenty twenty one. Look at the small spreadsheet in the question. Write your answer, then choose Continue to Answer.
-
-Answer. Here is Figure one redrawn. LEN counts every character in cell A one, including the spaces. The answer is twenty six. PRODUCT multiplies everything it is given. It multiplies the numbers in A four to C four, which are four, three and three, and then also multiplies by two. Thirty six times two is seventy two. For the benefit, say a function saves time, or it simplifies a long formula. One clear benefit is enough. A common wrong answer to part one is twenty two, counting only the letters. LEN counts the four spaces too, so that loses the mark. So remember the method. Spot the command word, say what the function does, work out the result, and give a reason with because.
+A spreadsheet is a page of boxes called cells, where the computer does your sums. A function is a ready-made button, like the buttons on a shopkeeper's calculator. In the exam, you write: PRODUCT multiplies the cells together.
+Now a school register. The teacher counts only the girls who are present. In the exam, you write: COUNTIF returns the number of matches.
+And a name tag on your school bag. Count every letter, and every space. In the exam, you write: LEN counts the number of characters in a cell.
+Now a price sticker on a shop wall. When you copy a bill, the sticker must not move. In the exam, you write: absolute referencing means cell references remain the same... so if you copy the formula, the references don't change.
+Now a drawer with a label on it. You find things without opening every drawer. In the exam, you write: a named range makes it easier to refer to the range in a formula... without needing to remember the cell references.
+A teacher writes a rule once, and a machine makes a copy for every student. In the exam, you write: formula replication is used to save time or reduce errors... as you only have to key in the formula once.
+Your school bag has a separate copy for each subject, so one copy is not crammed full. In the exam, you write: multiple worksheets are used to organise information... so that one worksheet is not cluttered.
+Copy these into your notes. PRODUCT multiplies. COUNTIF returns the number of matches. LEN counts characters.
+And the features. Absolute... the references remain the same. Named range... easier to refer to the range.
+Now, the method. Step one. Read the command word. Give and State need one point. Explain needs a reason... and then because.
+Step two. If cells are shown, use them. Look at the numbers and words inside the boxes. Work out the result, and refer to the example.
+Step three. Write the exact exam words, then the reason. Do not stop after the first point.
+Exam trap! On a two mark question, one half is not enough. To save time... is one mark. You also need the reason.
+And when the question gives you cells, a generic answer scores nothing. Refer to the given example.
+Now, a real exam question, from November twenty twenty-five, Paper two. Explain one reason why absolute referencing is used in a spreadsheet formula. Two marks.
+Two marks. First, the reference does not move. Then, because... so when you copy the formula, nothing changes. Copy means to paste it into other cells.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-four, Paper two. Explain one reason why formula replication is used in a spreadsheet. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. To save time, or reduce errors... as you only have to key in the formula once. Perfect!
+Remember. Use the exact exam words, and refer to the cells you are given. On a two mark question, give the reason, then because.

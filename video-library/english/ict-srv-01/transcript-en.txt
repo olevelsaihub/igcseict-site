@@ -1,11 +1,26 @@
-Idea. Think of everything you can now do without leaving home. You can buy trainers, book a cinema seat, check your bank balance, or join a lesson. Each one is an online service, which is a service you use over the internet instead of going in person. The tools it gives you are called its features. A shopping site has a product catalogue, a search feature, a basket, a checkout and secure payment. A booking system lets you check availability, pick a date or time, and receive an e-ticket or a confirmation by email or text. An online bank lets you check your balance, make payments and transfers, and use the service at any time and from anywhere. An auction site lets users place bids, search for items, and see timed auctions. Schools use a virtual learning environment, online courses and video conferencing. Gaming, news and entertainment are online services too. But social media is not accepted as a type of online service. Questions ask you to give a service, list features, or explain a benefit.
-
-Method. Step one, find the service named in the question, such as a bank, an auction or a travel booking system. Step two, check the marks and the command word. Step three, recall features for that service, and write one different feature on each line. For an explain question, add because and the cause. Here is the trap. For an explain question, a quick word on its own earns one mark out of two. Add because, and the cause.
-
-Worked example. Here is a real question from November twenty twenty three. A concert venue uses an online booking system. Explain one benefit to customers of using it. Two marks. The question asks for a benefit to customers, so it is about the customer and not the venue. Two marks means a benefit, then because, then the reason. The benefit. Customers save time. The reason. They can book from home, so they do not have to travel to the venue or queue at a ticket office. A tempting wrong route is to write that the venue sells more tickets. That may be true, but it is a benefit to the venue, not to customers. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to repeat a feature in different words, such as pay and payment. It is one idea, so it earns one mark. Give two different features, one on each line, and never repeat a service that the question already prints.
-
-Your turn. Now you try. This is from June twenty twenty two. Letta uses an online travel booking system. List two features of a travel booking system. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Here are two features that belong to a booking system. Feature one: it lets the customer check availability, for example of seats or rooms. Feature two: it sends an e-ticket or a confirmation by email or text message. A common wrong answer is that it saves time, or that it is easy to use. Those are benefits, not features, so they do not describe what the system has or does. So remember: find the service, check the marks, then write one different feature for each mark, and keep every feature about the service in the question.
+Think of everything you can do without leaving home. Buy shoes. Book a cinema seat. Check your bank balance. Each one is an online service. That means a service you use over the internet, instead of going in person.
+In the exam, you write the kind of service: shopping sites, booking systems, banks, and auction sites.
+But social media is not accepted as a type of online service. Schools also use education and training.
+Now a shop website, like the ones you see on your mother's phone. The tools it gives you are called its features. In the exam, you write: a search feature, and a product catalogue.
+A catalogue is the list of things for sale, with pictures and prices. You pick one and put it in the basket. Then you go to the checkout.
+And you pay safely. In the exam, you write: secure payment.
+Booking a seat is different. Like a ticket counter, but online. You choose a day, and check there is a seat. In the exam, you write: a date/time picker, and an availability checker.
+Then the ticket arrives on your phone. In the exam, you write: e-tickets, and email or SMS confirmation.
+And an online bank? No queue at the counter, and it is open all day. You do not wait in a line. In the exam, you write: no queuing, and increased access, any time, anywhere.
+Your money must stay safe. So: encryption, secure data transfer, and anti-fraud measures. Encryption means scrambling data so a thief cannot read it.
+An auction site lets people bid for things. In the exam, you write: placing bids, and timing auctions.
+Copy these exam words. Shop: basket, checkout, secure payment, product catalogue, search feature.
+Booking: availability checker, date picker, e-tickets. Auction: placing bids.
+Now, the method. Step one. Find the service in the question. A bank? An auction? A booking system? The features must belong to that service.
+Step two. Check the marks. One mark for each different feature. Write one feature on each line.
+Step three. For an explain question, write the benefit, then because, and the reason. The second mark is for the reason.
+Exam trap! On an explain question, one quick word earns one mark out of two. Add because, and the reason.
+And do not repeat one idea in different words. Pay... and payment... is one idea. Give two different features.
+Now, a real exam question, from November twenty twenty-three, Paper one. Explain one benefit to customers of using an online booking system. Two marks.
+Customers, not the venue. Think of the ticket counter queue. Online, you book from home. So the benefit is saving time, because there is no need to travel.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-two, Paper one. List two features of a travel booking system. Two marks.
+Say your answers. When you are ready, choose Continue to Answer.
+Answer. Any two from these. An availability checker. A date/time picker, or calendar.
+Or e-tickets, with an email or SMS confirmation. Perfect!
+Remember. Find the service, and check the marks. Write one different feature for each mark. For explain, add because.

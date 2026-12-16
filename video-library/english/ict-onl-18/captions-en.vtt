@@ -1,52 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.724
-Idea. Imagine a huge library with no catalogue. Finding one book would take forever. A search engine is the catalogue of the web. It is a program that finds web pages that match the words you type in.
+00:00:01.200 --> 00:00:14.020
+Imagine a giant library with a million books, and no one knows where anything is. A helper walks along every shelf, looks inside each book, and writes a small card about it.
 
-00:00:14.300 --> 00:00:31.170
-It prepares in advance. Web crawlers, also called spiders, are programs that visit pages across the web. Information about each page, such as its address and keywords, is stored in an index. An index is a database of what the crawlers found.
+00:00:14.620 --> 00:00:23.923
+In the exam, you write: web crawlers, or spiders, browse the World Wide Web. The cards are stored in an index.
 
-00:00:31.750 --> 00:00:47.902
-When you search, your keywords are matched against the index. The matching pages are then ranked, which means put in order, with the best match first. Ranking can depend on keywords, on links from other popular sites, and on your place, language and device.
+00:00:24.873 --> 00:00:36.250
+Now you ask for a book. The helper looks through the cards, and finds the ones that match. In the exam, you write: the index is searched for matching pages.
 
-00:00:48.500 --> 00:01:00.338
-Questions on this type ask in one of three ways. How a search engine works. How you can improve your search. Or how a website owner can improve its rank. Each has different correct points.
+00:00:36.850 --> 00:00:50.041
+Then the best books go first on the table. Ranked means put in order, best first. In the exam, you write: results are ranked, based on location, language, device.
 
-00:01:01.450 --> 00:01:16.957
-Method. Step one: decide which of the three kinds it is. Step two: for improving a search, name a technique, then say what it does. For example, quotation marks around a phrase make the engine look for those words together, in that order.
+00:00:50.641 --> 00:00:58.537
+A shop can also pay to be higher up. In the exam, you write: sponsored adverts improve the ranking.
 
-00:01:17.550 --> 00:01:35.563
-Here are techniques to know. Relevant keywords narrow the search. Quotation marks find an exact phrase. A minus sign leaves a word out. A date filter shows only recent pages. For rank, a site owner uses relevant keywords and gets links from popular sites.
+00:00:59.486 --> 00:01:13.854
+How can a website climb higher? In the exam, you write: include more keywords, that will match with user searches. A keyword is an important word that people type into the search box.
 
-00:01:36.700 --> 00:01:49.657
-Worked example. Here is a real exam question from November twenty twenty five. Ed uses the Internet for shopping. We must explain two ways to use a search engine effectively. Four marks.
+00:01:14.454 --> 00:01:22.365
+And: include links to the site from other sites, that are already popular. Like a famous friend telling everyone about you.
 
-00:01:50.250 --> 00:02:01.572
-Explain means we need a reason as well. So each answer has two parts. A technique for one mark, then because, and what it does for the second mark. Two ways give four marks.
+00:01:24.765 --> 00:01:33.668
+Copy these into your notes. How it works: web crawlers, an index, matching pages, and ranked results.
 
-00:02:02.150 --> 00:02:09.221
-Way one: use relevant keywords, because they narrow the search, so fewer unrelated pages are returned.
+00:01:34.268 --> 00:01:43.375
+Now the second list. Searching well: descriptive keywords, quotation marks, a minus sign, and search filters.
 
-00:02:09.800 --> 00:02:17.617
-Way two: put an exact phrase in quotation marks, because the search engine then looks for those words together, in that order.
+00:01:45.775 --> 00:01:53.219
+Now, the method. Step one. Does the question ask how a search engine works, or how to search better?
 
-00:02:18.200 --> 00:02:31.041
-A tempting wrong route is to write more keywords. It sounds good, but more is not the same as relevant. A hundred random words would not help. Reject it, and say relevant or specific keywords.
+00:01:53.819 --> 00:02:02.114
+Step two. For how it works, take one mark from crawling or indexing, and one mark from matching or ranking.
 
-00:02:31.600 --> 00:02:41.316
-Here is the exam ready answer. Two techniques, each with its effect. This explanation is by olevels dot com, not an official mark scheme.
+00:02:02.714 --> 00:02:15.291
+Step three. For better searching, name the technique, then say why it helps. Results become narrower, and easier to use. Fewer pages, but better pages.
 
-00:02:42.450 --> 00:02:57.915
-Common mistake. A common mistake is to describe a search engine's work with only the word matching. Saying it matches keywords to find the best results misses the crawling and the index. Mention that crawlers store pages in an index.
+00:02:17.691 --> 00:02:32.075
+Exam trap! Do not write that the engine matches keywords to web pages and shows the most relevant results. The scheme does not accept it. Write about the crawlers, the index, and the ranking instead.
 
-00:02:59.050 --> 00:03:16.098
-Your turn. Now you try. This is from November twenty twenty three. A venue promotes events on a website, and Gail uploads new images. Describe one method for improving the search rank of the website. Write your answer, then choose Continue to Answer.
+00:02:32.675 --> 00:02:38.525
+And the word keywords on its own gets no mark. Write relevant keywords.
 
-00:03:17.200 --> 00:03:33.391
-Answer. This is about the site owner, so use the rank method. Include relevant keywords in the page text and titles, for one mark. Then say why: the search engine matches them to what people search for, so the page is ranked higher, for the second mark.
+00:02:40.925 --> 00:02:51.745
+Now, a real exam question, from June twenty twenty-five, Paper one R. Describe how a search engine returns relevant results to a user's query.
 
-00:03:33.950 --> 00:03:46.610
-Another method that earns marks is getting links from other popular sites. A common wrong answer is to say make the website better, or make it more popular. Both are vague, so they lose the marks.
+00:02:52.345 --> 00:02:58.434
+Two marks. One mark for crawling or indexing. One mark for matching or ranking.
 
-00:03:47.200 --> 00:03:52.873
-So remember the method. Decide the kind of question, name the technique, then say what it does.
+00:02:59.034 --> 00:03:00.693
+That is the mark scheme.
+
+00:03:03.093 --> 00:03:12.743
+Your turn! June twenty twenty-five, Paper one. Describe one way of improving search results. It is two marks.
+
+00:03:13.343 --> 00:03:17.590
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:22.990 --> 00:03:38.123
+Answer. Use search filters, to refine the results, for example by date. Or use specific keywords, so the engine understands what you want. Two marks! Either answer would earn full marks.
+
+00:03:38.723 --> 00:03:49.903
+Remember. A search engine crawls, indexes, matches and ranks. To search better, name the technique, and say it narrows the results.

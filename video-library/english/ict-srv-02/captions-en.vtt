@@ -1,52 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.971
-Idea. Think of watching a video online. It starts after a second, and you do not wait for the whole film to arrive. That is streaming. A media file is played while it is still arriving, so the whole file does not have to be downloaded first.
+00:00:01.200 --> 00:00:08.129
+Think of watching a cricket match online. It starts in one second. You do not wait for the whole match to arrive.
 
-00:00:15.550 --> 00:00:30.076
-The first part is held in a buffer, a small area of memory or storage. It plays straight away. While it plays, the next parts keep arriving. Streamed data is not kept as a full copy, so it uses very little storage.
+00:00:08.729 --> 00:00:15.899
+In the exam, you write: streaming is the ability to play a file... without it being fully downloaded.
 
-00:00:30.650 --> 00:00:41.375
-Downloading is different. It saves a complete copy on the device, so you can use it offline. Streaming needs a connection while you play, and keeps nothing afterwards.
+00:00:16.849 --> 00:00:24.922
+Now picture a glass under a tap. You start drinking at once, while the tap keeps filling it. The glass is a tiny store.
 
-00:00:41.950 --> 00:01:00.208
-Online TV has benefits and drawbacks. Benefits are wide choice, watching at any time, any connected device, and pause and rewind. Drawbacks are needing an internet connection, and delay or buffering when it is slow. Write delay or buffering, not lag alone.
+00:00:25.522 --> 00:00:40.269
+In the exam, you write: part of the file is downloaded... to a buffer... and played straight away... whilst more of the file is downloaded. A buffer is a small part of memory, where the data waits a moment.
 
-00:01:01.350 --> 00:01:18.424
-Method. Step one, decide what is asked: how it works, how it differs, or a benefit or drawback. Step two, for how it works, write the stages in the order they happen. For a difference, compare both sides. Step three, link the point to the person in the question.
+00:00:41.219 --> 00:00:55.411
+When the glass is empty, nothing is kept. Streaming is the same. In the exam, you write: the data is not stored permanently, because it is buffered. Permanently means for ever.
 
-00:01:19.000 --> 00:01:26.358
-Here is the trap. For a drawback of a live stream, write delay or buffering. Lag on its own is not accepted.
+00:00:56.361 --> 00:01:11.894
+Downloading is like buying a DVD. You keep it on your shelf, and watch it even with no internet. In the exam, you write: downloaded music can be listened to offline... and downloading saves a copy to the device's hard drive.
 
-00:01:27.500 --> 00:01:40.711
-Worked example. Here is a real question from November twenty twenty. Deshan buys a music CD, and it comes with access to a music streaming service. Describe how streaming works. Four marks.
+00:01:12.494 --> 00:01:20.371
+Streaming is the opposite. In the exam, you write: streaming music involves continuously receiving data over the internet.
 
-00:01:41.300 --> 00:01:49.372
-Four marks for describe means four separate stages, in order. We will name each stage in turn, and put one stage on each mark.
+00:01:21.321 --> 00:01:35.886
+Online TV has good points. You can watch at any time, on any device, and catch up on a missed show. In the exam, you write: always available... catch up... access from any connected device.
 
-00:01:49.950 --> 00:01:59.518
-Stages one and two. A first small part of the file is sent over the internet to the device. It is held in a buffer, which is a small area of memory.
+00:01:36.486 --> 00:01:43.832
+But you need the internet all the time. In the exam, you write: requires an Internet connection.
 
-00:02:00.100 --> 00:02:07.535
-Stages three and four. The device starts playing it at once, while the next parts of the file keep arriving in the buffer.
+00:01:46.232 --> 00:01:56.415
+Copy these exam words into your notes. Streaming: part of the file is downloaded to a buffer, played straight away, whilst more is downloaded.
 
-00:02:08.100 --> 00:02:17.250
-A tempting wrong route is to say the whole file is downloaded first and then played. That describes downloading, not streaming, so reject it.
+00:01:57.015 --> 00:02:02.499
+Online TV: it needs an Internet connection, and there may be a delay or buffering.
 
-00:02:17.800 --> 00:02:25.000
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+00:02:04.899 --> 00:02:14.157
+Now, the method. Step one. Read what the question wants. How it works... how it differs... or a benefit or drawback.
 
-00:02:26.100 --> 00:02:37.288
-Common mistake. A common mistake is to say streaming needs no internet connection. It does, which is also its main drawback. The data must keep arriving while you play.
+00:02:14.757 --> 00:02:22.324
+Step two. For how it works, write the stages in order. For a difference, write both sides.
 
-00:02:38.400 --> 00:02:56.152
-Your turn. Now you try. This is from June twenty twenty one. Hugh creates a website for a band. Explain why streaming allows users with limited storage on their devices to listen to the band's music. Two marks. Write your answer, then choose Continue to Answer.
+00:02:22.924 --> 00:02:31.964
+Step three. Link the point to its reason, using the word because. An explain question pairs the point with its cause.
 
-00:02:57.300 --> 00:03:08.050
-Answer. Streaming only holds a small part of the file in a buffer at a time. The data is not kept as a full copy after it plays, so very little storage is used.
+00:02:34.364 --> 00:02:44.293
+Exam trap! For the drawback of a live show, write delay or buffering. The scheme says do not accept latency or lag.
 
-00:03:08.600 --> 00:03:20.354
-A common wrong answer is just that it saves storage. That repeats the question and gives no reason, so only one mark at most. Say why, using the buffer and no full copy.
+00:02:44.893 --> 00:02:53.310
+And saving storage on its own is not accepted either. You must say why... the data is buffered, and not stored permanently.
 
-00:03:20.950 --> 00:03:31.652
-So remember: decide what is asked, give the stages or compare both sides, and link it to the person. Use the words buffer, and delay or buffering, where they fit.
+00:02:55.710 --> 00:03:08.414
+Now, a real exam question, from November twenty twenty, Paper one. The CD comes with access to a music streaming service. Describe how streaming works. Four marks.
+
+00:03:09.364 --> 00:03:19.551
+Four marks means four stages, in order. A part of the file is downloaded... into a buffer. It plays straight away... while more arrives.
+
+00:03:20.501 --> 00:03:22.159
+That is the mark scheme.
+
+00:03:24.559 --> 00:03:33.622
+Your turn! A band's music is on a website. Explain why streaming lets users with limited storage listen to it. Two marks.
+
+00:03:34.222 --> 00:03:38.469
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:43.869 --> 00:03:55.798
+Answer. The data is not stored permanently... because it is buffered. Two marks! Say it in your own words if you like. The examiners reward understanding.
+
+00:03:56.398 --> 00:04:05.925
+Remember. Streaming plays a file without it being fully downloaded. Only a small part sits in the buffer, and it is not stored permanently.

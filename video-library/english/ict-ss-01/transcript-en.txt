@@ -1,11 +1,20 @@
-Idea. Think about a poster on a classroom wall. The title sits at the top, big, in the middle, with a colour behind it. A spreadsheet works the same way. The top row, which names each column, is called the heading row. Merge and centre joins the selected cells into one cell and puts the text in the middle. Shading is the colour behind the text. Font colour is a different setting, so dark shading needs light text. The function equals NOW puts the current date and time in a cell, and it updates by itself. A footer is text printed at the bottom of every page. A header is the same, at the top. In Paper two, you format the heading row from a list of bullets, then add the date and the footer text.
-
-Method. Step one: select the exact range in the question and click Merge and Centre. A wrong range loses the mark. Step two: set the shading and font colour so they contrast. Step three: set size, bold and underline, type the row height in the Row Height box, and press both centre buttons. Row height and vertical centring are easy to forget. Step four: type equals NOW in the cell named. Step five: open Header and Footer and type the exact text in the place named. Then save.
-
-Worked example. Here is a real task from November twenty twenty five. Ayoki owns a spa retreat. There are four parts: merge, format the heading row, add the date, and add a footer. Seven marks. Here is the top of the sheet, drawn as an example. Select A one to F one, then click Merge and Centre. Six cells become one. Next, set the shading to light green and the font colour to dark green. Click Bold, then Underline. Light shading with dark text contrasts. Now right click the row number, choose Row Height, and type thirty. Reject dragging the row by eye, because it will not give exactly thirty. Then click Centre and Middle Align. In cell A two, type equals NOW with empty brackets, and press Enter. The cell shows the current date and time. Do not type the date by hand. A typed date never changes, so it loses the mark. Finally, open Header and Footer and type CLIFFTOP SPA RETREAT in capitals in the footer. Then resave. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is dark shading with a dark font. The heading cannot be read, so the mark is lost. Check that the colours contrast.
-
-Your turn. Now you try. This is from June twenty twenty four. A car hire company needs a formatted heading row, a date style, and header text. Write your answer, then choose Continue to Answer.
-
-Answer. Select row one. Set dark shading, white bold text, size twenty four, and click both centre buttons. Select the date cells, open Format Cells, choose Custom, and type d d, m m m m, y y y y. The date shows as zero one May twenty twenty four. Open Header and Footer and type May twenty twenty four in the header, the top of the page, not the footer. A common wrong answer is dark shading with black text, or centring across only. The text is lost against the fill, or the vertical centring mark is missed. So remember the method. Select and format the row, add the date function, then add the exact header or footer text.
+Look at the notice board in your school corridor. At the top is a big banner, with large letters in the middle. Under it, the small notices.
+A spreadsheet has a banner too. It is the heading row. In the exam, you write: heading row. To make one wide box, you merge the boxes, like pushing desks together. Write: merge and centre row one.
+Now make the banner stand out. Make the row taller. In the exam, you write: row height. Colours next. A light green banner, with dark green letters.
+The letters have a style. Serif letters have tiny feet, like a printed book. In the exam, you write: font style, serif and bold. Then put the words in the middle, across and down.
+Now your exam copy. Your name is at the top of every page, and the page number at the bottom. In a spreadsheet, the top edge is the header, the bottom edge is the footer.
+In the exam, you write: May twenty twenty-four included in the header. And: automatic time centred in footer. For a date that changes by itself, use a function. A function is a ready-made formula.
+Copy these exam words into your notes. Heading row: merge and centre... row height... and light green shading and dark green text.
+Font style serif and bold... horizontally and vertically centred. And the header and footer, with the function equals now, or equals today.
+Now, the method. Step one. Select the heading row, then merge and centre the cells named.
+Step two. Set each item on the list, one at a time. Height, shading, text colour, font style, alignment. Tick them off as you go.
+Step three. For a header or footer, open Page Layout. For a date that updates, type the function in the cell.
+Exam trap! Dark shading hides dark letters. You need white letters on it. And the heading must be larger than the rest of the text.
+Second trap. Show your proof. A row made shorter is only marked if the row numbers or gridlines can be seen.
+Now, a real exam question, from November twenty twenty-four, Paper two. Set the formatting of the heading row on the products worksheet to: row height sixty. Shading, light green. Font colour, dark green. Font style, serif. Bold. And text alignment, centred both ways. Four marks.
+Four marks. Height, colours, font, and alignment. Write each one in the heading row.
+That is the mark scheme. One mark each. Tick them off.
+Your turn! A real question, from June twenty twenty-two, Paper two. Set the formatting of the heading row to: shading, dark. Font colour, white. Font enhancement, bold and underline. Row height, twenty-eight. Text alignment, vertically centred. Four marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Dark shading. White, bold and underlined letters. A taller row. And vertically centred text. One mark each. Perfect!
+Remember. Merge and centre the heading row. Then set height, shading, font and alignment, one mark each.

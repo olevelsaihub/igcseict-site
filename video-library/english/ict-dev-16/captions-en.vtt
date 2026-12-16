@@ -1,52 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:24.725
-Idea. Think of a teacher in a busy classroom. The teacher decides who speaks, who uses the equipment, and stops anyone taking over. A computer has a manager like that. It is the operating system, or OS. It is system software that manages the computer's hardware and resources. A resource is anything programs need, such as processor time, memory and devices.
+00:00:01.200 --> 00:00:20.838
+Think of a teacher in a busy classroom. The teacher decides who speaks, who uses the board, and stops anyone taking over. A computer has a manager like this too. It sits between the programs and the hardware, and keeps everything fair. We call it the operating system, or O S.
 
-00:00:25.300 --> 00:00:42.717
-The OS does many jobs. These include memory management, resource management, file management and device management. It gives you the user interface, it looks after security, and it handles print spooling. It also lets a mouse or keyboard send data in.
+00:00:21.438 --> 00:00:28.627
+In the exam, you write: the operating system. It lets you enter data with a mouse, and it looks after the computer.
 
-00:00:43.300 --> 00:00:58.392
-Memory management gives each program the RAM it needs, and moves instructions between storage and memory. So several programs can run at once, such as a browser, a music player and a game, without overwriting each other.
+00:00:29.227 --> 00:00:37.287
+Its jobs are many. Write: user interface... file management... security.
 
-00:00:58.950 --> 00:01:17.883
-Resource management shares the processor, memory and devices between tasks fairly, so they do not clash. Print spooling stores print jobs in a queue, so the user can carry on working while the slow printer catches up. Questions ask what a function does, or why it is needed. Always give both.
+00:00:38.237 --> 00:00:53.481
+Now picture a shelf, like your cupboard. Each program that is running gets its own shelf, so nobody steals your books. In the exam, you write: memory management. Memory is assigned to programs.
 
-00:01:19.000 --> 00:01:35.467
-Method. Step one: name the function in the question. Step two: say what the operating system does. Step three: say why it is needed, linking the two with because or so that. For a state question, give functions other than the one already given.
+00:00:54.081 --> 00:01:01.614
+So one program cannot rub out another. Write: it protects memory to prevent overwriting.
 
-00:01:36.050 --> 00:01:46.977
-Here is the trap. Saying what the function is, without why it is needed, earns only one mark. Do not offer virus scanning or backup either. Those are utilities.
+00:01:02.214 --> 00:01:12.937
+Then a browser, a song and a game can all run together, and none of them gets in the way. Write: so that as many programs as possible can run at the same time.
 
-00:01:48.100 --> 00:02:03.586
-Worked example. Here is a real exam question from June twenty twenty five. Viren is choosing a laptop. We must explain why operating systems use memory management. It is two marks: what it does, and why it is needed.
+00:01:13.887 --> 00:01:26.801
+And when the printer is slow? Think of a queue at a shop, or at the school canteen. People wait in a line, so the shopkeeper is not rushed. In the exam, you write: print spooling.
 
-00:02:04.150 --> 00:02:09.791
-Picture the memory as shelves. Each program that is running gets its own part of the shelf.
+00:01:27.401 --> 00:01:39.825
+The jobs wait in a queue. A printer has small memory. Write: printer memory is small, so the data is buffered. Buffered means held ready, while it waits.
 
-00:02:10.350 --> 00:02:15.841
-Point one, what it does. The operating system gives each program the memory it needs.
+00:01:42.225 --> 00:01:51.192
+Copy these into your notes. Memory management: memory is allocated to programs, and protected to prevent overwriting.
 
-00:02:16.400 --> 00:02:23.553
-Point two, why. The programs cannot overwrite each other. So the system does not crash, and it keeps working well.
+00:01:51.792 --> 00:02:00.940
+Print spooling: printer memory is small, so jobs are buffered in a queue. And the user interface, file management and security.
 
-00:02:24.150 --> 00:02:32.095
-A tempting wrong route is to write that it manages the computer. That names no function and gives no reason. Reject it.
+00:02:03.340 --> 00:02:07.997
+Now, the method. Step one. Name the function in the question.
 
-00:02:32.650 --> 00:02:39.850
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+00:02:08.597 --> 00:02:12.052
+Step two. Say what the operating system does.
 
-00:02:40.950 --> 00:02:57.119
-Common mistake. A common mistake is to name utility jobs as operating system functions. Virus scanning and backup are utilities. The operating system manages memory and files, devices, security and the user interface.
+00:02:12.652 --> 00:02:20.155
+Step three. Say why it is needed. Join the two with because. One mark for each.
 
-00:02:58.250 --> 00:03:12.327
-Your turn. Now you try. This is from November twenty twenty one. Kay uses a laptop for work. Explain why print spooling is necessary. It is two marks. Write your answer, then choose Continue to Answer.
+00:02:22.555 --> 00:02:34.971
+Exam trap! Saying only that the function exists earns one mark at most. Virus scanning and backup are not operating system jobs either. You need the effect too.
 
-00:03:13.450 --> 00:03:29.381
-Answer. A print job can be a lot of data, such as an image, and the printer has only a small memory. Print spooling stores the job in a queue, which is a buffer, so the printer is not overloaded. The user avoids a delay and can carry on working.
+00:02:35.571 --> 00:02:43.578
+And when a question already gives memory management, do not write it again. Give a function that is other.
 
-00:03:29.950 --> 00:03:44.375
-The most common wrong answer is that spooling makes printing faster. The printer runs at the same speed as before, and speed is not what the marks are for. They are for the buffer and the small printer memory, so that answer loses them.
+00:02:45.978 --> 00:02:55.451
+Now, a real exam question, from June twenty twenty-five, Paper one. Explain why operating systems use memory management.
 
-00:03:44.950 --> 00:03:51.883
-So remember the method. Name the function, say what the operating system does, then say why it is needed.
+00:02:56.051 --> 00:03:09.137
+Why means the reason, so we need two points: what it does, and what goes wrong without it. Every program needs its own shelf. If it does not get one, the system may crash.
+
+00:03:09.737 --> 00:03:11.395
+That is the mark scheme.
+
+00:03:13.795 --> 00:03:22.125
+Your turn! A real question, from November twenty twenty-one, Paper one. Explain why print spooling is necessary.
+
+00:03:22.725 --> 00:03:26.972
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:32.372 --> 00:03:39.360
+Answer. Image data has to be buffered, because printer memory is small. Perfect!
+
+00:03:39.960 --> 00:03:47.224
+Remember. Name the function, and say what the operating system does. Then say why it is needed.

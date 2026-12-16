@@ -1,55 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.087
-Idea. A computer only understands ones and zeros. Each one or zero is called a bit. Eight bits together make one byte. A byte is enough to store one letter.
+00:00:01.200 --> 00:00:15.246
+Think of a light switch. It is on, or it is off. A computer keeps everything as tiny switches like this. Each one is a one or a zero. One switch is called a bit.
 
-00:00:11.650 --> 00:00:26.411
-Bigger amounts need bigger units. These are the kibibyte, mebibyte, gibibyte and tebibyte. Each one is one thousand and twenty four times the unit below it. It is not one thousand, because computers count in twos.
+00:00:15.846 --> 00:00:24.474
+Eight switches together make one byte. In the exam, you write: multiplying by eight, for converting bytes to bits.
 
-00:00:27.000 --> 00:00:39.984
-From smallest to largest, the order is byte, kibibyte, mebibyte, gibibyte, tebibyte. Remember the letters K, M, G, T. To compare two sizes, change both into the same unit first.
+00:00:25.424 --> 00:00:34.249
+Now think of a tiffin box. Picture a big box that holds a whole pile of small boxes. Each step up is a bigger box.
 
-00:00:40.550 --> 00:00:55.696
-Questions of this type ask you to build an expression for the bits in a capacity, to say how many files fit, or to put units in order. To get bits, multiply by one thousand and twenty four for each step down to bytes, then by eight.
+00:00:34.849 --> 00:00:46.193
+For computers, each bigger box holds one thousand and twenty-four smaller ones. In the exam, you write: multiplying by one thousand and twenty-four.
 
-00:00:56.800 --> 00:01:11.911
-Method. Step one: write the ladder. Step two: count the steps from your unit down to bytes. That is how many times you multiply by one thousand and twenty four. Step three: multiply by eight, to turn bytes into bits.
+00:00:46.793 --> 00:00:58.163
+The boxes go up in this order. K... M... G... T. Each one is one thousand and twenty-four times bigger than the one before.
 
-00:01:12.500 --> 00:01:23.389
-To find how many files fit, change the capacity into the unit of one file. Then divide by the size of one file. The units must match before you divide.
+00:00:59.113 --> 00:01:14.119
+How many steps do we take down the ladder? From G to M is one. M to K is two. K to bytes is three. In the exam, you write: power three on one thousand and twenty-four.
 
-00:01:23.950 --> 00:01:33.283
-Here are the traps. Use one thousand and twenty four, never one thousand. Show one full expression, with every multiplication on the same line.
+00:01:14.719 --> 00:01:24.176
+Then bytes to bits is just times eight. Join everything on one line. A complete expression, with each component multiplied.
 
-00:01:34.400 --> 00:01:49.491
-Worked example. Here is a real exam question from November twenty twenty five. We must construct an expression for the number of bits in two hundred and fifty six gibibytes. We do not have to work out the answer. It is three marks.
+00:01:26.576 --> 00:01:32.303
+Copy these into your notes. Multiplying by eight... for converting bytes to bits.
 
-00:01:50.050 --> 00:02:03.733
-First, count the steps down to bytes. Gibibytes to mebibytes is one step. Mebibytes to kibibytes is two. Kibibytes to bytes is three. So we multiply by one thousand and twenty four, three times.
+00:01:32.903 --> 00:01:41.634
+Multiplying by one thousand and twenty-four... for bytes in K I B. And power three on one thousand and twenty-four.
 
-00:02:04.300 --> 00:02:09.390
-Next, bytes to bits. Every byte is eight bits, so we multiply by eight.
+00:01:44.034 --> 00:01:50.067
+Now, the method. Step one. Count the steps down from your unit to bytes.
 
-00:02:09.950 --> 00:02:18.622
-Now join everything into one expression. Two hundred and fifty six, times one thousand and twenty four three times, times eight.
+00:01:50.667 --> 00:01:56.319
+Step two. Multiply by one thousand and twenty-four, once for each step.
 
-00:02:19.200 --> 00:02:30.794
-A tempting wrong route is to use one thousand for each step, or to forget the eight. Reject both. One thousand is not accepted, and leaving out the eight gives bytes, not bits.
+00:01:56.919 --> 00:02:04.376
+Step three. Multiply by eight. Write it all in one line. You need not work out the final number.
 
-00:02:31.350 --> 00:02:44.839
-Here is the exam ready answer. One mark for the eight, one for one thousand and twenty four, and one for the full expression. This explanation is by olevels dot com, not an official mark scheme.
+00:02:06.776 --> 00:02:15.784
+Exam trap! Showing a number only once is not enough. The scheme says: not sight of. You must multiply by it.
 
-00:02:45.950 --> 00:03:01.564
-Common mistake. A common mistake is to divide before the units match. Suppose a card holds a hundred gibibytes and each video is four mebibytes. Dividing a hundred by four is wrong. Change the gibibytes into mebibytes first.
+00:02:16.384 --> 00:02:23.128
+And a loose set of numbers loses marks. All three marks need a complete expression.
 
-00:03:02.700 --> 00:03:22.756
-Your turn. Now you try. This is from June twenty twenty two. Letta has a camera with a one hundred and twenty eight gibibyte memory card. Each photograph uses three mebibytes. Construct an expression for how many photographs can be stored. It is two marks. Write your answer, then choose Continue to Answer.
+00:02:25.528 --> 00:02:44.053
+Now, a real exam question, from November twenty twenty, Paper one R. The laptop can store sixty-four G i B of data. Construct an expression to show how many bits are in sixty-four G i B. Construct means write it as a calculation.
 
-00:03:23.900 --> 00:03:40.218
-Answer. Change gibibytes into mebibytes by multiplying by one thousand and twenty four. Then divide by three. The expression is open bracket, one hundred and twenty eight times one thousand and twenty four, close bracket, divided by three.
+00:02:44.653 --> 00:02:55.163
+G to M, M to K, K to bytes. Three steps. So one thousand and twenty-four, three times. Then times eight.
 
-00:03:40.800 --> 00:03:52.499
-The most common wrong answer is one hundred and twenty eight divided by three. That divides gibibytes by mebibytes, so the units do not match. It earns at most one of the two marks.
+00:02:55.763 --> 00:02:58.700
+That is the mark scheme. One mark each.
 
-00:03:53.050 --> 00:04:04.549
-So remember the method. Write the ladder, count the steps, multiply by one thousand and twenty four for each, and by eight for bits. For files, match the units, then divide.
+00:03:01.100 --> 00:03:13.729
+Your turn! A real question, from June twenty twenty-three, Paper one. Which one of these is the largest amount of data? Hint. Change them all to the same unit first.
+
+00:03:14.329 --> 00:03:18.576
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:23.976 --> 00:03:36.165
+Answer. It is B. A T i B is the biggest box here. Point one T i B is about one hundred G i B... far more than the rest. Perfect!
+
+00:03:36.765 --> 00:03:47.255
+Remember. Multiplying by one thousand and twenty-four for each step down to bytes. Then multiplying by eight, in one complete expression.

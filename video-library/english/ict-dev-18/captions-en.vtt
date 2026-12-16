@@ -1,55 +1,70 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:20.356
-Idea. Imagine a series of books, with each book put in any gap on the shelf. Book one is at one end, and book two is in the middle. Finding the whole series takes ages. A file on a disk is stored in small pieces called blocks. When the blocks of one file are scattered around the disk, the file is fragmented.
+00:00:01.200 --> 00:00:24.354
+Imagine a set of school books. Book one is at one end of the shelf. Book two is in the middle. Book three is somewhere else. Finding the whole set takes ages, and you walk up and down the shelf. A file on a disk is stored in small pieces, called blocks. When they are scattered like these books, the file is fragmented.
 
-00:00:20.950 --> 00:00:30.057
-This happens as files are saved, changed and deleted. Gaps appear that are too small for a whole file, so the file is split across the gaps.
+00:00:24.954 --> 00:00:30.086
+In the exam, you write: the data was allocated randomly to free space.
 
-00:00:30.650 --> 00:00:41.390
-Defragmentation is a utility. It moves the blocks of each file next to each other, in order. It also moves all the empty blocks together at one end of the disk.
+00:00:31.036 --> 00:00:43.472
+So we tidy the shelf. Put each set of books together, and leave all the empty space at the end. This tidying is done by a utility. In the exam, you write: defragmentation.
 
-00:00:41.950 --> 00:00:59.721
-On a hard disk, a head moves and the disk spins to reach each block. With the blocks together, the head moves less, so the file loads faster. An SSD has no moving parts, so it gains nothing. Questions ask you to redraw a diagram, name the storage, or explain the benefit.
+00:00:44.072 --> 00:00:53.286
+Write: by defragmenting file data, by placing file data in adjacent sectors. Adjacent means next to each other.
 
-00:01:00.850 --> 00:01:17.275
-Method. Step one: list each file's blocks from the diagram and count them. Step two: write each file's blocks next to each other, in order. Step three: put all the empty blocks together at the end. Step four: check that every block appears once.
+00:00:54.236 --> 00:01:08.852
+Why does it help? A hard disk has a spinning plate, and an arm that moves across it, like a record player. In the exam, you write: it reduces the need to spin the disc, or seek across the platter surface.
 
-00:01:17.850 --> 00:01:31.524
-For an explain question, say the blocks are next to each other, so the head moves less and access is faster. The trap is leaving gaps between files, or writing blocks out of order, such as X two before X one.
+00:01:09.451 --> 00:01:12.797
+The result: it speeds up access to data.
 
-00:01:32.650 --> 00:01:47.967
-Worked example. Here is a real exam question from June twenty twenty five. A hard drive stores four files, W, X, Y and Z, in blocks. We must show the disk after defragmentation. It is two marks.
+00:01:13.397 --> 00:01:22.448
+Only these disks need it. A flash drive has nothing that spins. Write: magnetic... or hard disk.
 
-00:01:48.550 --> 00:01:52.919
-Here is the disk, with sixteen blocks. Free means an empty block.
+00:01:24.848 --> 00:01:32.088
+Copy these exam words. Defragmentation: placing file data in adjacent sectors.
 
-00:01:53.500 --> 00:02:01.432
-Count the blocks. W has two, X has two, Y has three and Z has two. That is nine blocks, so seven are free.
+00:01:32.688 --> 00:01:38.402
+It speeds up access to data. It is for magnetic disks, the hard disk.
 
-00:02:02.000 --> 00:02:12.190
-Now write each file in one run, in order, with no gaps. W one, W two, X one, X two, Y one, Y two, Y three, Z one, Z two.
+00:01:39.002 --> 00:01:44.533
+And in a diagram, each set of file blocks together, and the free space blocks together.
 
-00:02:12.750 --> 00:02:18.562
-Then put all the empty blocks together after the last file. That is seven free blocks in a row.
+00:01:46.933 --> 00:01:56.352
+Now, the method for a diagram. Step one. List each file's blocks, and count them. Read the diagram from left to right.
 
-00:02:19.150 --> 00:02:28.973
-A tempting wrong route is to leave the gaps where they are and just move a few blocks. Reject it. Gaps between files mean the free space is not together.
+00:01:56.952 --> 00:02:02.451
+Step two. Write each file's blocks together, in order, with no gaps.
 
-00:02:29.550 --> 00:02:42.509
-Here is the exam ready answer. One mark for every file together and in order, and one for the free blocks together. This explanation is by olevels dot com, not an official mark scheme.
+00:02:03.051 --> 00:02:12.768
+Step three. Put all the empty blocks together, at the end. Step four. Check. Every block must appear once.
 
-00:02:43.650 --> 00:03:03.755
-Common mistake. A common mistake is to say that SSDs need defragmenting. An SSD has no moving parts, so it reaches every block equally fast. Defragmentation is for magnetic hard disks only. Another mistake is to say it deletes unneeded files. It does not delete anything.
+00:02:15.168 --> 00:02:23.572
+Exam trap! An extra block, or a missing block, in a file loses the mark. Count every file first.
 
-00:03:04.900 --> 00:03:23.762
-Your turn. Now you try. This is from June twenty twenty three. Four files, A, B, C and D, are stored in blocks on a disk, as shown. Complete the diagram to show the disk after defragmentation. It is two marks. Write your answer, then choose Continue to Answer.
+00:02:24.172 --> 00:02:36.791
+Gaps between the files are wrong, because free space must be in one piece. The empty blocks must be all together. But the files do not have to be in alphabetical order.
 
-00:03:24.900 --> 00:03:37.352
-Answer. Count first. A has two blocks, B two, C three and D two. That is nine blocks, so seven are free. Write each file together in order, then put all seven free blocks at the end.
+00:02:39.191 --> 00:02:59.753
+Now, a real exam question, from June twenty twenty-five, Paper one. Four files, W, X, Y and Z, are stored on a hard drive. Each file is made of blocks. Complete the diagram to show the storage after running a defragmentation utility. Two marks.
 
-00:03:37.950 --> 00:03:51.331
-The most common wrong answer leaves gaps in the middle, or writes blocks out of order, such as B two before B one. Gaps mean the free space is not together, and the order must be kept. Both lose a mark.
+00:03:00.703 --> 00:03:14.775
+Count first. W has two blocks. X has two. Y has three. Z has two. Nine blocks. The paper's scheme wants at least seven free blocks together at the end.
 
-00:03:51.900 --> 00:03:59.018
-So remember the method. List and count the blocks, group each file in order, put the free blocks together, and check.
+00:03:15.375 --> 00:03:21.605
+Now write each file together, in order. Then the seven free blocks, all together at the end.
+
+00:03:22.555 --> 00:03:24.214
+That is the mark scheme.
+
+00:03:26.614 --> 00:03:41.025
+Your turn! A real question, from November twenty twenty-one, Paper one. Describe how utility software can reduce access times for large files stored on magnetic media. Two marks.
+
+00:03:41.625 --> 00:03:45.872
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:51.272 --> 00:04:02.008
+Answer. By defragmenting file data, by placing file data in adjacent sectors. That reduces the need to spin the disc. Perfect!
+
+00:04:02.608 --> 00:04:08.977
+Remember. Put each file's blocks together. Then put all the free space together.

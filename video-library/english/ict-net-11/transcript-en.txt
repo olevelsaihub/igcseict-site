@@ -1,11 +1,23 @@
-Idea. Imagine going to a library. The road gets you there. The shelves hold the books. The librarian helps you find one, and a guard stops some books being taken out. Online, four things do these jobs: an ISP, a web browser, a search engine and filter software. An internet service provider, or ISP, gives users access to the internet, usually for a fee. A web browser is software that requests web pages and displays them, for example when you type an address. To show a page, the browser asks a DNS server for the IP address of the website, fetches the page, reads the HTML and displays it. A search engine is a website. It finds web pages that match the words you type, and ranks them. So the browser displays pages, and the search engine finds them. They are not the same job. Filter software compares a requested web address, called a URL, or the words on a page, against a list of blocked sites or keywords. If it matches, the page is stopped. Families and schools use filters so that children do not see unsuitable content. An email filter can also stop spam. Questions ask for the job of each, or how one works.
-
-Method. Step one, match the word in the question to its job: connection, display, find or block. Step two, for a describe question, give two linked points in order. Step three, for an explain question, say what it blocks and who it protects. Here is the trap. The ISP gives access to the internet. The browser does not. The browser only displays pages once you are connected.
-
-Worked example. Here is a real question from June twenty twenty four. Joe connects to the Internet. Describe the role of a web browser when connecting to the Internet. Two marks. Two marks means two linked steps, in the right order. We plan the journey of one web page, from the address you type to the page you see. Step one. The user types a URL. The browser sends a request to a DNS server to get the IP address of the web server. Step two. The browser fetches the page from the web server, interprets the HTML, and displays the page to the user. A tempting wrong route is to write only that the browser opens the website. It misses the DNS step and the HTML, so it gives no detail. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say a browser searches for information. Searching is the job of a search engine. The browser displays the page that you find.
-
-Your turn. Now you try. This is from June twenty twenty two. Letta uses the Internet for work. Describe how filter software works. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. The filter checks each website address, or the words on the page, against a list of blocked sites or keywords. If the address or word is on the list, the filter blocks the page. A common wrong answer is that a filter removes viruses. That is anti malware software. A filter blocks content that appears on its list. So remember: match the word to its job, give linked points in order, and say what is checked and who it protects.
+Imagine going to a library. First, the road that gets you there. The road is your ISP, the Internet Service Provider. In the exam, you write: to provide internet access.
+Next, a web browser. It is like a delivery rider. You tell it the website name, and it brings back the page. In the exam, you write: to check or interpret a URL. A URL is the web address you type.
+The rider must find the shop. So it asks a directory, like a phone book for websites. In the exam, you write: send a request for an IP to a domain name server.
+Then the rider fetches the page. In the exam, you write: then fetch the resource.
+Last, the browser reads the page. In the exam, you write: it interprets HTML... then displays the contents to the user. HTML is the code a web page is written in.
+Now the librarian. You say what you want, and the librarian finds the books. That is a search engine. In the exam, you write: it produces results, by comparing information entered by the user.
+And a guard at the library door. He holds a list of books children may not borrow. That is a filter. In the exam, you write: checking the requested IP or URL against a blocked list.
+A filter can also check words against a list of keywords. In the exam, you write: checks words against a list of blocked keywords.
+Copy these exam words into your notes. ISP: provide internet access. Search engine: produce results by comparing information entered by the user.
+Browser: request an IP from a domain name server, fetch the resource, interpret HTML, display. Filter: check against a blocked list.
+Now, the method. Step one. Match the question to its job. Connect... display... find... or block.
+Step two. On a describe question, give two linked points, in order.
+Step three. For a browser, include the domain name server. For a filter, include the list it checks.
+Exam trap! An ISP gives access to the Internet. Searching websites is done by a search engine. Rendering HTML is done by a web browser.
+Second trap. Marks are for linked points. A request for an IP earns one mark. Sending it to a domain name server earns the next.
+Now, a real exam question, from June twenty twenty-four, Paper one. Describe the role of a web browser when connecting to the Internet. Two marks.
+Two linked points. First, it sends a request for an IP to a domain name server.
+Then it fetches the resource, and displays the contents to the user.
+That is the mark scheme. Any two linked points earn the two marks.
+Your turn! A real question from June twenty twenty-two, Paper one. Describe how filter software works. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It checks words... against a list of blocked keywords. Two marks!
+Remember. An ISP provides internet access. A filter checks against a blocked list.

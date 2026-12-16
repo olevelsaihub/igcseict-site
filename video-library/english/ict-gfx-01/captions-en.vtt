@@ -1,49 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.260
-Idea. Zoom in on a photo on your phone until it goes blocky. Each block is a pixel, a tiny coloured square. An image made from a grid of pixels is called a bitmap.
+00:00:01.200 --> 00:00:09.184
+Zoom in on a photo on your phone... until it goes blocky. Each block is a pixel, a tiny coloured square.
 
-00:00:11.850 --> 00:00:24.595
-A vector image is different. It is made from shapes, such as lines, curves and rectangles, stored as mathematical descriptions. The computer redraws the shapes at any size you ask for.
+00:00:09.784 --> 00:00:23.836
+In the exam, you write: bitmap images are made up of tiny dots called pixels. And when you make them bigger, the dots only stretch. Bitmap images are pixelated when enlarged.
 
-00:00:25.150 --> 00:00:38.041
-This gives each type its strengths. Enlarge a bitmap, and it looks blocky. Enlarge a vector, and it stays sharp. Bitmaps suit photos. Vectors suit logos, and their files are usually small.
+00:00:24.436 --> 00:00:32.974
+And every pixel must be stored. So bitmap images have a large file size. They take up more storage space.
 
-00:00:38.600 --> 00:00:52.967
-In Paper two, you may be asked to give a feature, a benefit or a drawback of one type. Or to explain why a type suits a logo or a photo. Give needs a short statement. Explain needs the feature and its result.
+00:00:33.924 --> 00:00:51.855
+A vector image is different. Think of a cricket team badge, drawn with a circle and a square. The computer does not store dots. It stores the shapes. In the exam, you write: made up of lines, curves, points, shapes.
 
-00:00:54.100 --> 00:01:09.027
-Method. Step one: decide which type the question is about, and what it is used for, a logo or a photograph. Step two: pick one clear feature of that type, such as made of pixels, or resizes without losing quality.
+00:00:52.455 --> 00:01:06.631
+Each shape is saved as a few numbers. In the exam, you write: based on mathematical equations. It uses co-ordinates. Co-ordinates are numbers that give a position, like a seat number in the cinema.
 
-00:01:09.600 --> 00:01:21.865
-Step three, for an Explain question: add the result for the user, using because or so. Step four: link it to the use in the question, such as a logo printed on many documents.
+00:01:07.581 --> 00:01:20.914
+Now the same badge on a small cap... and on a huge stadium banner. A vector stays sharp. In the exam, you write: the image can be enlarged without loss of quality.
 
-00:01:22.450 --> 00:01:31.697
-The trap is giving the same idea twice in a Give two answer, such as scalable and can be enlarged. That is one idea, so it earns one mark.
+00:01:21.514 --> 00:01:29.084
+It can also be made smaller without loss of detail. And with only shapes to store, it has a small file size.
 
-00:01:32.800 --> 00:01:46.929
-Worked example. Here is a real task from June twenty nineteen. Simon runs a diving company, and needs a logo for his documents. Explain one drawback of using a bitmap image for a logo. Two marks.
+00:01:30.034 --> 00:01:44.290
+So which one for a holiday photo? A photo has thousands of colours and tiny details. In the exam, you write: bitmap images look realistic, as they represent lots of colours.
 
-00:01:47.500 --> 00:01:58.624
-The word is bitmap, so the feature is the pixels. The word is logo, so the use is a picture that is resized for many documents. Put those together to find the drawback.
+00:01:44.890 --> 00:01:52.780
+But a vector has a limit. It is less suitable for complex graphic displays, and has limited colour options.
 
-00:01:59.200 --> 00:02:09.896
-A tempting wrong route is to write that a bitmap is poor quality. Reject it. It is vague, and a bitmap can be very sharp. You must say what happens when it is enlarged.
+00:01:55.180 --> 00:02:04.342
+Copy these exam words. Bitmap: tiny dots called pixels... pixelated when enlarged... a large file size.
 
-00:02:10.450 --> 00:02:27.195
-Now write it. The drawback is that the logo looks blocky or blurred when it is made bigger. The reason is that a bitmap is made of pixels, so enlarging it only stretches them. This explanation is by olevels dot com, not an official mark scheme.
+00:02:04.942 --> 00:02:13.197
+Vector: shapes, mathematical equations... enlarged without loss of quality... and a small file size.
 
-00:02:28.300 --> 00:02:39.552
-Common mistake. The most common mistake is mixing up the two types. A student writes that a bitmap is made from shapes and formulas. That is a vector, so the answer is wrong.
+00:02:15.597 --> 00:02:23.811
+Now, the method, in the software. Step one. Open the document the question names, and click in the answer box.
 
-00:02:40.700 --> 00:02:56.684
-Your turn. Now you try. This is from June twenty twenty five. Kimora owns a cruise company and needs a logo. Give two reasons why a logo is usually created using vector graphics. Write your answer, then choose Continue to Answer.
+00:02:24.411 --> 00:02:31.618
+Step two. Find the type... bitmap or vector... and the use. A logo, or a photograph.
 
-00:02:57.800 --> 00:03:13.318
-Answer. Two different reasons. One: a vector can be made bigger or smaller with no loss of quality, so one logo fits a small card and a large sign. Two: vector files are usually small, and each shape can be edited on its own.
+00:02:32.218 --> 00:02:39.906
+Step three. Type the feature. For an explain question, add the result. Then save the document again.
 
-00:03:13.900 --> 00:03:25.695
-A common wrong answer is that vector images are better quality. That is too vague. A vector is not sharper at its normal size. The point is that it does not lose quality when resized.
+00:02:42.306 --> 00:02:52.782
+Exam trap! In a give two answer, larger and smaller are one idea. Resizing. You still need a different second reason.
 
-00:03:26.250 --> 00:03:32.275
-So remember the method. Name the type, give one clear feature, then add the result for the user.
+00:02:53.382 --> 00:03:01.633
+And do not mix the two types up. Shapes and equations belong to the vector. Pixels belong to the bitmap.
+
+00:03:04.033 --> 00:03:15.683
+Now, a real exam question, from November twenty twenty-one, Paper two. Explain one reason why bitmaps are suitable for photographic images. Two marks.
+
+00:03:16.283 --> 00:03:25.873
+We answer in the document. Type the reason, then because. A photograph needs detail. Detail comes from a high pixel count.
+
+00:03:26.823 --> 00:03:28.482
+That is the mark scheme.
+
+00:03:30.882 --> 00:03:42.594
+Your turn! A real question, from June twenty twenty-five, Paper two. Give two reasons why a logo is usually created using vector graphics. Two marks.
+
+00:03:43.194 --> 00:03:47.441
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:52.841 --> 00:04:03.047
+Answer. Reason one, a logo gets resized. It can be made larger without distortion... or made smaller without loss of detail.
+
+00:04:03.647 --> 00:04:09.667
+Reason two, a different idea. It has a small file size. Perfect!
+
+00:04:10.267 --> 00:04:18.858
+Remember. Bitmap means pixels. Vector means shapes. Give the feature, then the result for the use.

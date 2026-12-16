@@ -1,58 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:14.547
-Idea. Think of an exercise book where every page has the same margin and the page number in the same corner. In a presentation, one special slide does that job for all the slides. It is called the slide master.
+00:00:01.200 --> 00:00:18.790
+Look at your exercise book. You did not draw the margin again on every page. Every page has the same margin, and the page number in the same corner. In a presentation, one special slide does that job for all the slides. It is called the master slide.
 
-00:00:15.100 --> 00:00:26.593
-The master holds the background, fonts, logo, footer and slide number. Change it once, and every slide changes. So the presentation stays consistent, and you save time.
+00:00:19.390 --> 00:00:27.052
+In the exam, you write: consistency of slides. Consistent means every slide looks the same.
 
-00:00:27.150 --> 00:00:38.776
-A placeholder is a reserved box on a slide for a title, text, a picture or a footer. Placeholders keep each item in the same position and style on every slide.
+00:00:27.652 --> 00:00:36.423
+Change the master once, and every slide follows. Write: less time consuming... and fewer errors.
 
-00:00:39.350 --> 00:00:51.391
-In Paper two, you may edit the master to follow a house style. That is the company's own rules, such as the font or the logo position. Or you may explain why masters are useful.
+00:00:37.373 --> 00:00:59.526
+And what is a placeholder? Think of a school register, with a box ready for every name. A placeholder is a reserved box on a slide, for a title, text or a picture. In the exam, you write: the placeholders are all pre-formatted. That means already styled.
 
-00:00:52.500 --> 00:01:03.493
-Method. Step one: open the View menu, choose Slide Master, and click the top slide, called the parent. Settings on the parent pass down to every layout below it.
+00:01:00.476 --> 00:01:14.449
+Now picture a company with its own rules. The name in plain letters, a dark band for the title, and the logo in one place. In the exam, you write: sans serif font for the company name.
 
-00:01:04.050 --> 00:01:13.571
-Step two: set every item the task lists, and insert the logo where the house style says. Each bullet is a mark, so each one must be easy to see.
+00:01:15.049 --> 00:01:20.014
+The title area gets a dark background colour, and the title text is white.
 
-00:01:14.150 --> 00:01:26.495
-Step three: open Insert, then Header and Footer. Type the footer, add the slide number, and hide them on the title slide if asked. Click Apply to All, close master view, and check the slides.
+00:01:20.614 --> 00:01:22.760
+The logo goes at the bottom centre.
 
-00:01:27.600 --> 00:01:43.361
-Worked example. Here is a real task from November twenty twenty. Lucia owns Lang Getaways. Edit the master to follow her house style, darken the title area, make the title white, add the logo, and set the footer. Seven marks.
+00:01:25.160 --> 00:01:33.725
+Copy these exam words. Master slide: consistency of slides, less time consuming, fewer errors.
 
-00:01:43.950 --> 00:01:55.202
-Open Slide Master view and click the parent slide. The house style says sans serif for the company name, so select the name and choose a sans serif font such as Arial.
+00:01:34.325 --> 00:01:44.798
+Placeholders: all pre-formatted. And the house style: sans serif, dark title area, white title text, logo at the bottom centre.
 
-00:01:55.800 --> 00:02:06.978
-Now select the title area only, and fill it with dark blue. Then set the title text to white. Do not fill the whole slide, because the task says the title area.
+00:01:47.198 --> 00:01:58.051
+Now, the method. Step one. Open Slide Master view, and click the top slide. Settings made there pass to every slide.
 
-00:02:07.550 --> 00:02:17.814
-A tempting wrong route is to change the colours on one normal slide. Reject it. New slides would not follow the change, and the task says edit the master.
+00:01:58.651 --> 00:02:08.363
+Step two. Set every item the task lists. The colours, the fonts and the logo all go on the master. Each item is a mark.
 
-00:02:18.400 --> 00:02:25.344
-Part two: insert the logo from Task A one a, and drag it to the bottom centre, because the house style says so.
+00:02:08.963 --> 00:02:17.286
+Step three. Add the footer, then apply it to all. Close the master, and check the title slide and one other slide.
 
-00:02:25.900 --> 00:02:35.445
-Part three: open Insert, then Header and Footer. Type Created by and your name for the centre section. Tick the slide number for the right section.
+00:02:19.686 --> 00:02:27.978
+Exam trap! Colour the whole slide dark, and you lose the mark. The mark is the title area only.
 
-00:02:36.000 --> 00:02:49.215
-Tick Don't show on title slide, then click Apply to All and close master view. Check the title slide and one other slide. This explanation is by olevels dot com, not an official mark scheme.
+00:02:28.578 --> 00:02:42.812
+And never edit one normal slide. A change there stays there. Edit the master, so every slide follows. On an explain question, give the benefit, then the reason.
 
-00:02:50.350 --> 00:03:01.548
-Common mistake. The most common mistake is editing one normal slide, or a lower layout, instead of the top parent slide. New slides then do not follow the change.
+00:02:45.212 --> 00:03:07.300
+Now, a real exam question, from November twenty twenty, Paper two. Change the footer of the master slide. In the centre section, enter the text Created by, and your name. In the right section, add the slide number. And set the footer to display on all slides, apart from the title slide. Three marks.
 
-00:03:02.650 --> 00:03:18.217
-Your turn. Now you try. This is from November twenty twenty one. Medi owns The Lawn Agency. Give two advantages of using a master slide when creating a presentation. Write your answer, then choose Continue to Answer.
+00:03:08.250 --> 00:03:15.658
+Here is the footer strip of the master, in three sections. The name goes in the centre. The number goes on the right.
 
-00:03:19.350 --> 00:03:34.107
-Answer. Two different ideas. One: a change made once on the master updates every slide, which saves time. Two: every slide has the same fonts, colours and logo, so the presentation looks consistent.
+00:03:16.258 --> 00:03:21.027
+Then tick, do not show on the title slide, and apply to all.
 
-00:03:34.700 --> 00:03:44.385
-A common wrong answer is consistent for one advantage, and same look for the other. Those are one idea said twice, so they earn one mark only.
+00:03:21.977 --> 00:03:23.636
+That is the mark scheme.
 
-00:03:44.950 --> 00:03:54.026
-So remember the method. Open the parent slide in Slide Master view, set the style, logo and footer there, then Apply to All and check.
+00:03:26.036 --> 00:03:37.424
+Your turn! A real question, from June twenty twenty-three, Paper two. Explain one benefit of using placeholders when creating a presentation. Two marks.
+
+00:03:38.024 --> 00:03:42.271
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:47.671 --> 00:04:00.689
+Answer. Two marks, so a benefit, then a reason. The benefit is consistency of slides. The reason is, the placeholders are all pre-formatted. Perfect!
+
+00:04:01.289 --> 00:04:09.905
+Remember. Set everything on the master, not on one slide. Then every slide follows, with consistency.

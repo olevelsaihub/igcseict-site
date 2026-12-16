@@ -1,11 +1,24 @@
-Idea. Picture a school with a thousand students. Each one has a name and a number on an ID card. A network has the same job. Many devices are connected, and data must reach the right one. So devices are identified in three ways: an IP address, a MAC address, and a device name. MAC stands for Media Access Control. A MAC address is set by the manufacturer inside the network interface card, the part that connects a device to a network. It is fixed, and it is unique to that device. The first half shows the manufacturer. The second half shows the individual card. An IP address stands for Internet Protocol. It is given to a device by the network, so it can change. It has two parts. The network part says which network. The host part says which device on that network. In one nine two dot one six eight dot one dot thirty four, the host part is thirty four. A device name is chosen by a person, so two devices can share a name. That makes it the least reliable. We identify devices so data goes to the right one, so unwanted devices can be blocked, and so activity can be tracked. Questions ask you to name identifiers, explain their parts, or compare them.
-
-Method. Step one, name the identifier the question asks about. Step two, give its key fact: a MAC address is fixed and unique, an IP address is given and can change, a device name may repeat. Step three, for an explain question, add the word because and the result. Here is the trap. Do not mix up MAC and IP. A MAC address is fixed to the card. An IP address is given by the network and can change.
-
-Worked example. Here is a real question from June twenty twenty four. Joe connects to the Internet. We must explain one benefit of using a MAC address rather than an IP address. Two marks. Two marks means two linked points. First the benefit, then the reason. The benefit. A MAC address is a more reliable way to identify a device. The reason. It is hard coded into the network interface card, so it is fixed and unique to that device. An IP address can be changed or given to another device. A tempting wrong route is to write that a MAC address is more secure. It sounds good, but it gives no reason, so it earns nothing. Use more reliable, with hard coded as the reason. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say MAC stands for machine access code. It stands for Media Access Control.
-
-Your turn. Now you try. This is from June twenty twenty three. Camille designs controllers for a games console. Here is an IP address. Part one is the first three numbers. Part two is the last number. State what the labelled parts are used for. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Part one is the network ID. It identifies which network the device is on. Part two is the host ID. It identifies the individual device on that network. A common wrong answer is manufacturer and card. That describes the two halves of a MAC address, not an IP address, so it loses the marks. So remember: name the identifier, give its key fact, then add the reason or the meaning of its parts.
+Picture a school with a thousand students. Each one has an ID card, with a name and a number. A network is the same. Data must reach the right device. In the exam, you write: three ways to identify a device.
+MAC means Media Access Control. It is stamped on the network card at the factory, like a number on a motorbike.
+In the exam, you write: a MAC address is used to uniquely identify a Network Interface Controller. That is the network card inside the device.
+In the exam, you write: via a number that has been allocated by the manufacturer... and cannot be changed.
+The address has two halves.
+The first half is the manufacturer. The second half is the card. In the exam, you write: organisation or manufacturer identifier... and Network Interface Controller identifier.
+Now an IP address. Think of your home address. A street name, then a house number. An IP address has two parts too. In the exam, you write: Network ID... and Host or Device ID.
+Why does a network need to know each device? In the exam, you write: security. Communication, which is transmitting data to the correct device. And logging.
+A network operating system manages the users. In the exam, you write: users can be added or deleted, and user permissions can be edited.
+Copy these exam words into your notes. MAC: it uniquely identifies a card, it is allocated by the manufacturer, and it cannot be changed.
+IP: Network ID, then Host or Device ID. And the reasons: security, communication, logging.
+Now, the method. Step one. Name the identifier the question asks about. MAC, IP, or device name.
+Step two. Give its key fact. A MAC address is unique and cannot be changed. An IP address has a Network ID and a Host ID.
+Step three. For an explain question, add the because, and the result.
+Exam trap! A MAC address is fixed. It must not be changed regularly.
+Second trap. Do not mix up the parts. Manufacturer belongs to a MAC address. Network ID belongs to an IP address.
+Now, a real exam question, from June twenty twenty-two, Paper one R. Explain one advantage of using Media Access Control addresses rather than Internet Protocol addresses to identify devices on a local area network. Two marks.
+Point one. A MAC address is unique, and it cannot be changed.
+Point two. It is built into the network card at the factory.
+That is the mark scheme. Any two points earn the two marks.
+Your turn! A real question from June twenty twenty-three, Paper one. Here is an IP address. State what the labelled parts of this address are used for. Part one is the first three numbers. Part two is the last number. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Part one is the Network ID. Part two is the Host or Device ID. Two marks!
+Remember. A MAC address uniquely identifies a card, and it cannot be changed. An IP address is a Network ID, plus a Host or Device ID.

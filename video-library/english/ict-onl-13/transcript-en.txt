@@ -1,11 +1,22 @@
-Idea. When you sign up to a website, you give your name and email. That is personal data, which means information about a person who can be identified. Data protection law gives rules to organisations that store it, and rights to the people the data is about. These are the duties of the organisation. Use data only for limited, stated purposes. Collect only the minimum needed. Keep it accurate and up to date. Do not keep it longer than necessary. Store it securely. And process it fairly, with consent. Now the rights of the individual. People can ask to see their data. They can have errors corrected or deleted. They can object to some uses, such as direct marketing. Some data, such as data about religious beliefs, has stronger legal protection. Cookies are small files that a website saves on your device. Laws require website owners to get informed consent first. That means visitors are told and agree. This protects their privacy. Questions ask for legal duties, for rights, or for why the laws are needed. First decide which one, because duties belong to the organisation and rights belong to the person.
-
-Method. Step one: decide if the question is about the duties of the organisation or the rights of the individual. Step two: name the duty or right clearly. Step three: add the reason or effect. Step four: in discuss answers, cover both duties and rights, and say why they matter. Here is the trap. Writing you cannot share data, with no condition, is rejected. Say the real duty, such as data may only be used for the purpose it was collected for.
-
-Worked example. Here is a real exam question from November twenty twenty five. Ed works as a taxi driver. Explain why data protection laws give employees more control over the personal information their employers hold about them. It is worth two marks. Control means the rights of the individual. Two marks means one pair: the right, then the effect. The right is that employees can see their data and ask for wrong information to be corrected. The effect is that the information held about them is more likely to be accurate. That is what control means here. A tempting wrong route is to write that employers cannot share the data. It has no condition, and it does not answer why employees have control. Reject it, and use the right to correct. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. The information held about employees is more likely to be accurate, because they have the legal right to see their data and ask for wrong information to be corrected.
-
-Common mistake. A common mistake is to mix up duties and rights. If the question asks for a duty of the organisation, a right of the person scores nothing, and the other way round.
-
-Your turn. Now you try. This is from June twenty twenty four. Joe streams a radio show. Explain two specific legal requirements Joe must comply with when storing a listener's personal information. It is four marks. Write your answer, then choose Continue to Answer.
-
-Answer. Requirement one: the data must be accurate and kept up to date. So Joe does not send notifications to wrong addresses or act on wrong details. Requirement two: the data must be stored securely. So it cannot be stolen or seen by people with no right to it. A common wrong answer is Joe cannot share the data. With no condition, that is rejected, so say what the law actually requires. So remember the method. Decide duty or right, name it clearly, then add the reason or effect.
+When you sign up to a website, you give your name and your email. That is personal data, which means facts about you. The law makes the website follow rules.
+These are duties of the organisation. In the exam, you write: data must be used for limited, specific purposes. And only the minimal necessary.
+Think of your school record. The school must keep it accurate, and up to date. And not keep it longer than needed.
+A school keeps records in a locked cupboard. In the exam, you write: data must be processed securely, and provided with consent. Consent means you said yes.
+Now, your rights. It is your data, so you may ask to see it. In the exam, you write: right to access their data. And to have it rectified or deleted. Rectified means corrected.
+You can stop the annoying adverts too. In the exam, you write: prevent processing for direct marketing. And request to know how their data is being used.
+Some data is more private, like your religion. In the exam, you write: data that relates to religious beliefs gets stronger legal protection.
+And cookies. A cookie is a small file a website saves on your device. In the exam, you write: laws are needed to protect privacy, because personal data is gathered.
+Copy these into your notes. Duties of the organisation: limited purposes, accurate, up to date, secure.
+Rights of the person: access their data, have it rectified or deleted, and request to know how it is used.
+Now, the method. Step one. Decide: is the question about the duty of the organisation, or the right of the person?
+Step two. Name it in the exam words, from your notes.
+Step three. If the question says explain, or describe, add a because. What does the rule achieve? So... people are not harmed.
+Exam trap! Do not write cannot share the data, on its own. The scheme does not accept it. Say the real rule, for example, use the data for limited purposes.
+And some choices are plain wrong. Keeping data for ever is not a legal requirement. The rule is, no longer than necessary.
+Now, a real exam question, from June twenty twenty-five, Paper one. Some shopping websites collect lots of data about users. Describe how data protection laws give users more control over their personal information.
+Two marks, a linked pair. First, a right: the right to access their data. Then, because the law says the data must be accurate.
+That is the mark scheme.
+Your turn! June twenty twenty-four, Paper one. Joe stores information about his listeners. Explain two specific legal requirements Joe must comply with when storing a listener's personal information. It is four marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One. Joe must only process data that is accurate... so people are not negatively affected by irrelevant outcomes. Two. Joe must keep data securely... so unauthorised access, or misuse, is prevented. Four marks!
+Remember. Duty or right first. Then the exam words, and a because.

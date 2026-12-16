@@ -1,11 +1,22 @@
-Idea. When you choose a school bag, you think about weight, size and cost. Choosing storage is the same. Every type has strengths and weaknesses, so we compare them. Durability means how well something survives knocks and wear. An SSD, a memory card and a USB stick all use flash memory. They have no moving parts, so they are fast, light, tough and use little power. They cost more for each gigabyte. A hard disk drive is cheap for its capacity, but it has moving parts, so it is heavier, uses more power and can be damaged by knocks. Optical discs are cheap and easy to post, but they hold little, are slow and scratch easily. Magnetic tape holds a huge amount cheaply and lasts a long time, so it is used for backups. But tape is read in order, so access is slow. Questions of this type ask for a benefit, a drawback, a ranking, or which storage a person should choose. For speed, the usual order, fastest first, is SSD, then hard disk, then optical.
-
-Method. Step one: spot the storage types in the question. Step two: pick one trait, such as speed or durability. Step three: say which type is better and give the reason, such as no moving parts. Step four: link it to the user. Here is the trap. Faster or better, with no reason, earns nothing. In an eight mark discussion, cover every point listed, give benefits and drawbacks, link to the person, and end with a clear conclusion.
-
-Worked example. Here is a real exam question from November twenty twenty three. Lower capacity is already given, so we cannot use it. We must explain two other disadvantages of optical media compared with solid state media. It is four marks, so two pairs: a disadvantage and its effect. We choose two traits from our list, durability and speed. Each one needs its effect. Disadvantage one. Optical discs scratch easily. So the data on a scratched disc may become unreadable, or even lost. Disadvantage two. Optical drives are slower than solid state. The disc has to spin and the laser has to move. So files take longer to open and save. A tempting wrong route is to say optical discs cost more. They do not. They are cheap, so that is not a disadvantage. Reject it, and use the scratches and the speed. Here is the exam ready answer. Two disadvantages, each with its effect. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say hard disks use less power than SSDs. It is the other way round. An SSD has no moving parts, so it needs less power. This is why tablets and phones use flash.
-
-Your turn. Now you try. This is from November twenty twenty five. Ed buys a tablet computer. Explain why magnetic storage is not used in tablet computers. It is two marks. Write your answer, then choose Continue to Answer.
-
-Answer. A magnetic hard disk has moving parts. So it can be damaged if the tablet is knocked or dropped. It also uses more power and is heavier, which is poor for a light tablet that runs on a battery. One trait with its effect earns the two marks. The most common wrong answer is that magnetic storage is not as good as flash. That gives no trait and no reason, so it loses the mark. Say what is different, then why it matters on a tablet. So remember the method. Pick a trait, give the reason, then link it to the user.
+Think about choosing a school bag. You ask: is it light? Is it strong? Is it cheap? Choosing storage is the same. Every type has strengths and weaknesses.
+A ceiling fan spins and spins. Spinning parts wear out and use power. A hard disk drive spins inside, like that. In the exam, you write: a mechanical process.
+A solid state drive has nothing spinning. It is like a printed notice board. In the exam, you write: no moving parts.
+No moving parts means a phone can be dropped, and the data is safe. In the exam, you write: smartphones are portable... and longer battery life, because it uses less power.
+Flash memory is like that too. Write: faster access... low energy consumption. But there is a price. Write: more expensive per M i B than H D D, optical or tape.
+And discs? A DVD is like a printed song book. It is cheap, but you cannot write on it again. In the exam, you write: the D V D R is not writable... and D V Ds have slow access times.
+A Blu-ray disc is better than a C D. Write: can store more data... and more resilient, robust.
+Magnetic tape is like a long cassette. It holds a huge amount, but you can wind it in order only. People use it for backup copies. In the exam, you write: it can be re-written, so it can be reused.
+Copy these into your notes. Solid state: no moving parts, low energy consumption, faster access.
+Hard disk drive: a mechanical process, with R P M and platters. Optical: slow access times. Tape: can be re-written, so reused.
+Now, the method. Step one. Find the storage type in the question.
+Step two. Write one characteristic, such as no moving parts.
+Step three. Add because, and the effect on the user. One mark for the characteristic. One mark for how it affects the use.
+Exam trap! Saying a drive is simply better, with no reason, earns nothing. Name the characteristic, then its effect.
+And do not say solid state is cheaper. The scheme says more expensive per M i B.
+Now, a real exam question, from June twenty nineteen, Paper one. Explain one benefit of using solid state storage with a smartphone.
+A phone is carried in a bag and is often dropped. So the benefit is no moving parts... and the effect is less risk of damage.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-one, Paper one. Kay makes copies of her work files. Explain one other reason magnetic tape is a good choice.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It can be re-written, so it can be reused. Perfect!
+Remember. Name a characteristic, such as no moving parts. Then say how it affects the use.

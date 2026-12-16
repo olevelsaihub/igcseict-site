@@ -1,52 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:17.775
-Idea. Think about a phone that turns the screen sideways when you tilt it. Something inside noticed the movement. That part is a sensor. A sensor measures a physical quantity, such as movement, light, distance, pressure or rain, and sends the reading to a processor.
+00:00:01.200 --> 00:00:18.944
+Tilt a phone sideways, and the picture turns with it. Something inside noticed the movement, and told the screen to turn. That part is a sensor. A sensor measures something in the world, like movement, light or distance, and sends a reading.
 
-00:00:18.350 --> 00:00:33.954
-Phones and tablets are full of sensors. An accelerometer detects movement, so it can turn the screen, count steps or switch the phone off when dropped. A proximity sensor detects a nearby object, and a light sensor measures brightness.
+00:00:19.544 --> 00:00:27.122
+In the exam, you write: accelerometer, or motion sensor. It lets the phone rotate the screen.
 
-00:00:34.550 --> 00:00:50.686
-Cars use sensors too, to improve safety and convenience. A tyre pressure sensor detects the air pressure. A distance sensor detects objects nearby. A rain sensor detects water on the windscreen, and a light sensor detects darkness.
+00:00:28.072 --> 00:00:47.220
+A tablet has more sensors. One notices something close, like your face on a call. Write: proximity sensor. One measures how bright the room is. Write: light sensor. And one finds where you are. Write: GPS.
 
-00:00:51.250 --> 00:01:06.362
-The processor compares each reading with a stored value, then causes an action. The action is only worth a mark when it is linked to a condition: if this happens, then that happens. Questions of this type ask you to describe one of these.
+00:00:48.170 --> 00:00:59.218
+The sensor only measures. The processor, the brain, decides what to do. In the exam, you write: data sent from a sensor.
 
-00:01:07.500 --> 00:01:24.761
-Method. Step one: name the sensor and say what it detects. Step two: say the reading goes to the processor, which compares it with a stored limit. Step three: state the automatic action. Step four: for a discussion, give gains and risks, then a conclusion.
+00:01:00.168 --> 00:01:12.287
+Now a car. When you reverse near a wall, the car beeps. In the exam, you write: if a car, object or pedestrian is close. That is the condition.
 
-00:01:25.350 --> 00:01:33.658
-Here is the trap. An action on its own earns nothing. The car warns the driver is not enough. Say when it warns the driver.
+00:01:12.887 --> 00:01:18.086
+Then the result. Write: applies the brakes... or sounds an alarm.
 
-00:01:34.800 --> 00:01:53.826
-Worked example. Here is a real exam question from November twenty twenty five. Ed works as a taxi driver. Cars use an anti lock braking system, called ABS, to make braking more stable. We must describe how one other sensor can improve vehicle safety. Two marks.
+00:01:19.036 --> 00:01:34.404
+Cars have more. A tyre sensor feels low air. A light sensor sees the dark. A rain sensor feels water. Write each one, with what it does. Automatically means by itself, with no driver needed.
 
-00:01:54.400 --> 00:02:05.130
-Two marks means two linked points. First the sensor and what it detects. Then the action it causes. We will choose a rain sensor, because it clearly improves safety.
+00:01:36.804 --> 00:01:45.501
+Copy these exam words. Tablet and phone: accelerometer, proximity sensor, light sensor, GPS.
 
-00:02:05.700 --> 00:02:14.231
-Mark one. A rain sensor detects water on the windscreen. Its reading goes to the processor, which compares it with a stored value.
+00:01:46.101 --> 00:01:52.883
+Car: if a car, object or pedestrian is close, applies the brakes or sounds an alarm.
 
-00:02:14.800 --> 00:02:27.053
-Mark two. If the processor finds there is water, the wipers are turned on automatically. So the driver can see clearly and keeps both hands on the wheel. That is the improvement to safety.
+00:01:55.283 --> 00:02:04.645
+Now, the method. Step one. Name the sensor, and say what it detects. Not just the sensor name. The thing it detects too.
 
-00:02:27.650 --> 00:02:38.562
-A tempting wrong route is to write about ABS, because we already know it. Reject it. The question asks for one other sensor, and ABS is given in the question.
+00:02:05.245 --> 00:02:13.587
+Step two. Say the reading goes to the processor. The processor checks it, and says what happens, with if.
 
-00:02:39.150 --> 00:02:55.223
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. A rain sensor detects water on the windscreen. The car then turns the wipers on automatically, so the driver can see clearly.
+00:02:14.187 --> 00:02:22.261
+Step three. Say the action that follows, such as the brakes, or a warning. The action must be linked to the condition.
 
-00:02:56.350 --> 00:03:08.306
-Common mistake. A common mistake is to say the sensor decides. A sensor only measures. The processor takes the reading, compares it with a stored value, and makes the decision.
+00:02:24.661 --> 00:02:37.837
+Exam trap! An action with no condition earns nothing. Notify the driver when it is time to refuel, scores zero. Say first when it happens, with the word if.
 
-00:03:09.450 --> 00:03:29.348
-Your turn. Now you try. This is from June twenty twenty three. Camille uses digital devices for work. A distance sensor is used as an input for an embedded system in a car. Describe how a distance sensor is used by the embedded system. Write your answer, then choose Continue to Answer.
+00:02:38.437 --> 00:02:46.030
+And when the question already names a sensor, choose a different one. Answers about ABS are not accepted.
 
-00:03:30.450 --> 00:03:45.955
-Answer. Mark one: the sensor detects how far away an object is, such as another car, and sends the reading to the processor. Mark two: if the object is too close, the processor sounds a warning to the driver or applies the brakes.
+00:02:48.430 --> 00:03:04.425
+Now, a real exam question, from June twenty twenty-three, Paper one. Describe how a distance sensor is used by an embedded system in a car. Two marks. An embedded system is a small computer built inside the car.
 
-00:03:46.550 --> 00:03:55.838
-A common wrong answer is it beeps. An output with no condition earns no mark. The answer must say when it beeps: when an object is too close.
+00:03:05.025 --> 00:03:18.962
+Two marks, so two linked points. A distance sensor measures how far away things are. One mark for the condition, when something is close. One mark for the output, what the car then does.
 
-00:03:56.400 --> 00:04:04.846
-So remember the method. Name the sensor and what it detects. Say the processor compares the reading. Then give the linked action.
+00:03:19.562 --> 00:03:21.221
+That is the mark scheme.
+
+00:03:23.621 --> 00:03:35.942
+Your turn! A real question, from November twenty twenty-five, Paper one. Think of your own tablet at home. Give two sensors used in a tablet computer. Two marks.
+
+00:03:36.542 --> 00:03:40.893
+Say your answers. When you are ready, choose Continue to Answer.
+
+00:03:46.293 --> 00:03:57.187
+Answer. Any two from the list. For example, accelerometer, and proximity sensor. Or light sensor, or GPS. Perfect!
+
+00:03:57.787 --> 00:04:11.783
+Remember. Tablets and cars are full of sensors, and each one detects one thing. The sensor detects. The processor decides. Always give the condition, then the action.

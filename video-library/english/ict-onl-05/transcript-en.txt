@@ -1,11 +1,23 @@
-Idea. Think of the self checkout tills in a supermarket. Fewer people are needed on the tills, but someone must fix the machines. Technology changes jobs in the same way. Employment means having a paid job. The internet and artificial intelligence, or A I, change which jobs exist, and what skills workers need. The internet created new jobs, such as web designers and cybersecurity staff. Some jobs are lost when tasks are automated or done by A I. Workers often need new skills, such as using online tools, data analysis and digital marketing. Working practices are different. They are how a team works together. Teams can use hosted applications, shared storage and online communication tools. So team members can work at any time, and in any place with an internet connection. Online teamwork has problems too. There is less face to face contact, shared understanding can be poor, people get distracted, and they may work beyond normal hours. Questions of this type ask for impacts on jobs, or on how a team works.
-
-Method. Step one, decide whether the question is about employment or about working practices. The scheme rejects answers on the wrong one. Step two, state one clear impact. Step three, add because, and give the reason. For two impacts, write two separate pairs. Here is the trap. There are more jobs gives no reason, and no kind of job. Say which jobs, and why they appear or disappear.
-
-Worked example. Here is a real exam question from June twenty twenty three. Camille designs controllers for a games console, and works remotely as part of a team. We must explain two negative impacts the internet has on the team's working practices. Four marks. Four marks means two pairs. Each pair is an impact and a reason. That is two marks each. Pair one. The team may lose shared understanding and communication. That is the impact. The reason: they work alone, with little face to face contact with colleagues. Pair two. Team members may work beyond their normal hours. That is the impact. The reason: the internet can be reached at any time, so they find it hard to switch off. A tempting wrong route is to give the same impact twice, such as the team feel lonely, and the team feel isolated. These are one idea in two sets of words, so only one pair earns marks. Reject it. Here is the exam ready answer. One, the team may lose shared understanding, because they work apart with little face to face contact. Two, they may work beyond normal hours, because the internet can be reached at any time. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write about the wrong topic. If the question asks about employment, do not write about flexible working. Flexible working is a working practice. Employment is about jobs and skills.
-
-Your turn. Now you try. This is from June twenty twenty five. Viren designs a shopping website. Artificial intelligence is increasingly used in web design. Explain one way this could impact employment in web design companies. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. The impact: fewer web designers may be needed. The reason: A I can do routine design tasks automatically, so the company needs fewer people for that work. Another correct pair is that new jobs appear, because someone must check and manage the A I. A common wrong answer is that robots take all the jobs. It does not say which tasks are automated, and it is not true. The mark is lost. Name the tasks, and say what happens to the jobs. So remember the method. Decide whether it is about jobs or about teamwork. State one clear impact. Then add because, and the reason.
+Employment just means having a paid job. Think about the self checkout tills in a supermarket. Fewer people are needed at the tills... but someone must fix the machines.
+So technology changes jobs. Some jobs are new, and some are different. In the exam, you write: new job opportunities... because the nature of jobs has changed.
+Skills are the things a worker knows how to do. New machines need new skills... like learning to use a tablet to take orders. In the exam, you write: there are new skill requirements... because of technological developments.
+Sometimes a machine does the work of a person. That worker may lose the job. In the exam, you write: potential job losses... because many jobs will be replaced by technology.
+Now think of your class group on WhatsApp. Friends work on one project, each from their own home. That is how a team works together. We call this their working practices. In the exam, you write: they can collaborate.
+Using hosted applications... hosted storage... and online communications software. Hosted means kept on someone else's computer, on the internet.
+But working alone has a cost. Isolation means being alone, with no friends nearby. In the exam, you write: a loss of communication, or shared understanding.
+Because of increased isolation.
+Copy these exam words. Jobs: new job opportunities... new skill requirements... potential job losses.
+Teams: they can collaborate... or a loss of communication.
+Now, the method. Step one. Read the question slowly. Ask: is it about jobs, or about how a team works? The mark scheme rejects the wrong one.
+Step two. Give the impact. One clear change, such as jobs lost, or a new skill needed.
+Step three. Write because, and give the reason. Each impact and its reason is marked as a pair. If a question asks for two impacts, write two separate pairs.
+Exam trap! Do not write there are a lot of job opportunities. It is not accepted without clarification. Say which change, and why.
+And if the question asks about employment, do not write about flexible working. That is how a team works, not about jobs.
+Now, a real exam question, from November twenty twenty-five, Paper one. Explain one impact of the Internet on employment. Two marks.
+Two marks, so one pair. The impact, then because. The question says employment, so we write about jobs. We pick job losses, and say why jobs go.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-five, Paper one. Artificial intelligence is used in web design. Explain one way this could impact employment in web design companies. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. AI means computers doing jobs that need human thinking. AI tools could automate repetitive design tasks... reducing the demand for designers.
+Or a new job. Knowing AI, plus web design, could lead to new job opportunities. Either pair earns both marks. Perfect!
+Remember. Decide: is it jobs, or is it the team? Give the impact, then because, then the reason.

@@ -1,49 +1,61 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:15.222
-Idea. Think of sending a video to a friend. Sometimes it arrives in seconds. Sometimes it takes ages. What changed? Data transfer speed is how quickly data moves from one device to another. Several things can change it.
+00:00:01.200 --> 00:00:18.606
+Think of your mother calling you from the far end of the street. The further away, the weaker her voice. So you shout, please say that again! Your phone does the same thing. It asks the router to send the missing pieces again, and that takes extra time.
 
-00:00:15.800 --> 00:00:33.611
-A wireless signal gets weaker the further a device is from the access point. Walls and floors weaken it too. A weak signal means some data packets are lost or damaged. A packet is a small piece of data. Lost packets must be sent again, and that slows the transfer.
+00:00:19.206 --> 00:00:31.401
+In the exam, you write: a signal degrades... it gets weaker as it travels. So more packets of data have to be requested again. A packet is a small piece of data.
 
-00:00:34.200 --> 00:00:55.179
-Interference is unwanted signals from other electrical equipment, such as a microwave oven. It can corrupt data in the air or in a cable. Long copper cable weakens the signal. Fibre optic cable sends data as light and is faster than copper. Shielded cable has a metal layer that blocks interference.
+00:00:32.351 --> 00:00:47.789
+A thick wall can block the signal. And a microwave oven can mess it up. In the exam, you write: physical blockages... and electromagnetic signals from other sources. These can cause the signal quality to be degraded.
 
-00:00:55.750 --> 00:01:13.317
-A larger file has more data to send, so it takes longer. Compression reduces file size, by storing the data more efficiently or removing data that is not needed. The file is then quicker to send and uses less storage. Some compression loses quality.
+00:00:48.739 --> 00:00:58.109
+Now packing a school bag. Too many books... and it is heavy and slow. Take out the extra, and the bag is small and light.
 
-00:01:14.450 --> 00:01:36.725
-Method. Step one: name the factor, such as distance, obstacles, interference, cable type or file size. Step two: give the mechanism, which is why that factor changes the speed. For example, a weaker signal means packets are lost and sent again. Step three: for compression, say the file size is reduced, then give the gain.
+00:00:58.709 --> 00:01:10.625
+In the exam, you write: compression reduces the file size... so there is less data to transfer, and it is sent more quickly. A file is one saved thing, like a photo.
 
-00:01:37.300 --> 00:01:45.982
-Here is the trap. If the question already says the transfer is quicker or slower, saying it again earns nothing. Write the cause instead.
+00:01:11.225 --> 00:01:20.202
+A small file also fits more photos on your phone. In the exam, you write: she can store, or take, more photos.
 
-00:01:47.100 --> 00:02:02.809
-Worked example. Here is a real exam question from June twenty twenty three. Camille uploads photographs through a wireless access point. Explain one reason why moving closer to the access point reduces transfer time. Two marks.
+00:01:22.602 --> 00:01:33.174
+Copy these exam words into your notes. Factors: range or distance... interference... physical blockages... and bandwidth.
 
-00:02:03.400 --> 00:02:15.622
-The question already says the time is reduced. So I must not just write that it is faster. I need the reason. Step one: what changes when Camille moves closer? The signal gets stronger.
+00:01:33.774 --> 00:01:40.690
+Compression: it reduces the file size, so it is sent more quickly... with less data to transfer.
 
-00:02:16.200 --> 00:02:26.310
-Step two: what does a stronger signal do to the data? Fewer data packets are lost or damaged. So fewer packets need to be sent again, and that saves time.
+00:01:43.090 --> 00:01:51.062
+Now, the method. Step one. Name the factor. Is it distance, a wall, or another signal?
 
-00:02:26.900 --> 00:02:35.656
-A tempting answer is that moving closer makes the upload faster. Reject it. That only repeats the question, so it earns no mark.
+00:01:51.662 --> 00:01:58.495
+Step two. Give the cause. More packets are requested again... because the signal degrades.
 
-00:02:36.250 --> 00:02:53.935
-Here is the exam ready answer. The signal gets stronger when Camille is nearer the access point. This means fewer data packets are lost or damaged, so the data does not need to be sent again. This explanation is by olevels dot com, not an official mark scheme.
+00:01:59.095 --> 00:02:06.068
+Step three. For compression, say it reduces the file size... so there is less data to transfer.
 
-00:02:55.050 --> 00:03:06.932
-Common mistake. A common mistake is to say that shielded cable conducts better. It does not. The shield blocks interference, so fewer errors happen and less data is sent again.
+00:02:08.468 --> 00:02:18.464
+Exam trap! The question already says it is quicker. If you only write speed, or latency... that repeats the question. Write the cause.
 
-00:03:08.050 --> 00:03:23.922
-Your turn. Now you try. This is from November twenty twenty. Kasuni needs to submit her project file online. Explain why she compresses her file before uploading it. Two marks. Write your answer, then choose Continue to Answer.
+00:02:19.064 --> 00:02:28.540
+Another trap. Do not write the strength of the connection. Write signal strength. Those exact words earn the mark.
 
-00:03:25.050 --> 00:03:36.363
-Answer. Compression reduces the size of the file. A smaller file has less data to send, so it uploads more quickly. It also uses less bandwidth and less storage.
+00:02:30.940 --> 00:02:47.555
+Now, a real exam question, from June twenty twenty-three, Paper one. Explain one reason why moving closer to the wireless access point reduces transfer time. The access point is the box that sends out the Wi-Fi. Two marks.
 
-00:03:36.950 --> 00:03:47.125
-A common wrong answer is just that compression makes the file smaller. That is only the first half. It earns one mark. Add the gain, such as a quicker upload.
+00:02:48.155 --> 00:02:57.352
+The question already says it is quicker, so I need the cause. Closer means a stronger signal. So the data does not have to be sent again.
 
-00:03:47.700 --> 00:03:57.226
-So remember the method. Name the factor, give the mechanism, then state the gain. For compression, the size is reduced, so there is less to send.
+00:02:57.952 --> 00:02:59.610
+That is the mark scheme.
+
+00:03:02.010 --> 00:03:11.545
+Your turn! Kasuni needs to submit her project file online. Explain why Kasuni compresses her file before uploading it. Two marks.
+
+00:03:12.145 --> 00:03:16.392
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:21.792 --> 00:03:33.512
+Answer. Compression reduces the file size... meaning it uploads more quickly. Two marks! First the file gets smaller. Then comes the gain.
+
+00:03:34.112 --> 00:03:43.491
+Remember. Name the factor, and give the cause. Compression reduces the file size, so there is less data to transfer.

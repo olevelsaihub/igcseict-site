@@ -1,11 +1,21 @@
-Idea. Think of the badge on a football shirt. It is a few simple shapes and a name, and you can recognise it from far away. A logo is a simple picture, made from shapes, lines and text, that stands for a company. You build it in graphics software, using the tools for rectangles, circles, lines and arrows. Each shape is drawn separately, and has a fill colour inside it and an outline colour around the edge. The company name uses the font style the task asks for. Sans serif letters have no small feet, like Arial. Serif letters have small feet, like Times. Fit for purpose means simple, easy to read, and clear when small. In Paper two, the task gives a design and a list of shapes, colours and text. You draw it, set any size it gives, and save it with the exact file name.
-
-Method. Step one: turn the list into a tick list, one line for each shape, colour and text item. Step two: if the task gives a size, set the canvas size before you draw, because a wrong size loses the mark. Step three: draw the shapes, bottom layer first, and set the fill, outline and size to match. Step four: add the name in the font style asked for, in a colour that is easy to read. Step five: align the shapes, check the logo is simple, and group the shapes, so they move and resize as one object. Step six: save with the exact file name.
-
-Worked example. Here is a real task from November twenty twenty five. Ayoki owns Clifftop Spa Retreat, and wants a logo from five instructions. Seven marks, so every instruction counts. Start a new file. Draw the cliff top shape with three peaks, using the polygon or freeform tool. Then set its fill colour to dark blue. Next, draw the white shape on top of the dark blue shape. Then draw the circle for the border, fill it orange, and send it behind the cliff shape. Layer order matters. A tempting wrong route is to draw the circle last. It then covers the cliff shape. Reject it. Send the circle to the back. Add a box under the cliff shape. Give it a dark blue border, which is the outline, not a fill. Then type the company name in a sans serif font such as Arial, in a colour that is easy to read. Finally, select all the shapes and group them. Save the file as LOGO. Here is the tick list the marks follow. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is not matching the design item by item. A colour is wrong, a shape is missing, or the font is serif when the task says sans serif. Tick each item against the list.
-
-Your turn. Now you try. This is from June twenty twenty four. Maria owns Hire It, a car hire company, and needs a logo. Use rectangle, circle and line shapes to show car hire, with the name in a bold serif font. Write your answer, then choose Continue to Answer.
-
-Answer. Draw a rectangle for the car body, two circles for the wheels, and a line for the road. Then type Hire It in a bold serif font, and group the shapes. Save as LOGO. A common wrong answer is a name in a sans serif font, or a drawing that uses only two kinds of shape. Then the font mark, or the shapes mark, is lost. So remember the method. Make a tick list, draw and format each shape, add the name, then group and save.
+Think of the badge on a football shirt. It is only a few simple shapes... and you can spot it from far away. A logo is a simple picture that stands for a company. In the exam, you write: a combination of lines or shapes.
+The colour inside a shape is called the fill. In the exam, you write: shapes are filled with colour.
+A car hire company? Draw a car. A rectangle for the body, circles for the wheels, and a line for the road. In the exam, you write: use all three shapes. Rectangle, circle and line.
+Now the name. Letters can have tiny feet, or no feet. Feet... is serif. In the exam, you write: the company name in a serif font. No feet is sans serif.
+Before you draw on paper, you choose the paper size. In the exam, you write: correct dimensions. Dimensions are the width and height. For a slide, nineteen twenty by ten eighty pixels. A pixel is one tiny dot.
+Why do logos use vector graphics? In the exam, you write: the image can be made larger without distortion. And it takes up little storage space.
+One more tip. When the picture is finished, stick the pieces together, like a sticker sheet. That is grouping. In the exam, you write: the elements of the image can be moved together.
+Copy these exam words into your notes. The drawing: a combination of lines or shapes, filled with colour.
+The name: serif font... correct spelling and case. The size: correct dimensions.
+Now, the method. Step one. Make a tick list from the task. One line for every shape, colour and word.
+Step two. If a size is given, set the dimensions first. Then draw each shape, and fill it with colour.
+Step three. Type the name, spelt correctly, in the font asked for. Then group the shapes, and save with the exact file name.
+Exam trap! A single line or a single shape. The scheme says: do not award for a single line or shape.
+Another trap. The task asks for initials, T S R. Do not write the whole name. The scheme says: do not award if the long name is included.
+Now, a real exam question, from June twenty twenty-four, Paper two. Create the logo. The logo must be fit for purpose, and combine rectangle, circle and line shapes, represent the theme of car hire, and include the company name Hire It in a bold, serif font.
+Draw it. Rectangle body, circle wheels, a line road. Then type the name, in a serif font.
+That is the mark scheme.
+Your turn! A real question, from November twenty twenty-five, Paper two. Give one reason why you group shapes together when creating graphics.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Any one of these. The elements can be moved together. Or it is easier to align all the shapes at the same time. Or resizing, flipping and rotating can be done at the same time. Perfect!
+Remember. Draw every shape from the list. Fill it with colour, name it, and group it.

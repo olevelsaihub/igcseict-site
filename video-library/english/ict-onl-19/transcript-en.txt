@@ -1,11 +1,21 @@
-Idea. Anyone can put anything on the Internet. So before you use information, you must judge it. Information is fit for purpose if it is good enough for the job you need it for. To evaluate means to judge how good something is. There are five properties to check. Accuracy means it is correct. Age means it is up to date. Relevance means it is about your topic. Reliability means the source can be trusted. Bias means it gives only one view. Reliability depends on who wrote it. A known publisher or an expert can be trusted. A user generated site, where anyone can add or edit content, may be less reliable, because the author may be unknown. Questions of this type give you information, such as search results or a post. You name what is wrong with it, give the evidence from the scenario, and say the effect. Sometimes you must give a way to check it.
-
-Method. Step one: name the property, such as age or bias. Step two: point to the evidence in the question, for example a date or a claim. Step three: say the effect, such as out of date facts or a one sided view. If asked how to check information, give a method: compare it with other sources, check the date, or check who wrote it. The trap is saying check Google. That names no method. Compare with another source instead.
-
-Worked example. Here is a real exam question from June twenty twenty five. Viren searches the web, and three results appear. None of them is fit for purpose. We must explain one reason why. Two marks. Let us look at each result against the topic, which is climate change and farming. Then we pick one problem to explain. The second result is a study from two thousand and three. That is more than twenty years old. So the property is age. The information may be out of date. Now the reason. The search did not use a date filter. A date filter shows only recent results. So the old study was not removed. A tempting wrong route is to write that the results are bad. That names no property, so it earns nothing. Reject it and say out of date, with the two thousand and three study as evidence. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to say the results are wrong, with no property and no evidence. For the miracle result, the property is reliability, because it claims to reverse climate change instantly, and nobody can trust that. Match the property to the evidence.
-
-Your turn. Now you try. This is from November twenty twenty four. Peta studies online. Explain one drawback to Peta of gathering information from a user generated reference site. Write your answer, then choose Continue to Answer.
-
-Answer. The property is reliability. Anyone can add or edit the content, so the information may be wrong or biased. Or: the author may be unknown, so Peta cannot tell whether the source can be trusted. One mark for the drawback, one for the reason. A common wrong answer is that the site may have viruses, or that it is not secure. That is about security, not about the quality of the information. So it loses the mark. So remember the method. Name the property, use the evidence, then say the effect. To check a source, compare it with another.
+Anyone can write anything on the internet. So before you use a fact, you must check it. A shopkeeper says: my shop is the best in town! Would you believe him? Maybe not, because he wants to sell to you.
+He only tells you one side. In the exam, you write: bias... may focus on only one point of view, or not contain full information.
+Next, an old bus timetable from last year. The buses have changed! In the exam, you write: age, or out of date. Good information is up to date.
+Now, ask three friends the same question. If all three say the same, you can trust it. In the exam, you write: reliability... it matches other sources.
+And a page about the wrong chapter does not help your homework. In the exam, you write: relevance... the information relates to the topic.
+How do you check? Like a detective. In the exam, you write: compare another source to see if the information matches.
+Then, check the age of the information is not out of date. And check the information relates to the subject.
+Copy these into your notes. The properties: bias, age, reliability, and relevance.
+And the checks: compare another source, check the age, check it relates to the subject.
+Now, the method. Step one. Name the property in trouble: bias, age, reliability or relevance.
+Step two. Say why it is a problem in this question. Use the clue in the question, like a date, or one-sided words.
+Step three. If it asks how to check, give a check, and then say what you are looking for. To see if...
+Exam trap! When the question asks for fake, or inaccurate information, do not write accuracy. The scheme does not accept it.
+And a check on its own is one mark. Add to see if, for the second mark.
+Now, a real exam question, from June twenty twenty-two, Paper one R. Describe one way Nihal could evaluate if a review is trustworthy. Trustworthy means you can believe it.
+Two marks: a check, then to see if. For example, compare with the reviews left by other users.
+That is the mark scheme.
+Your turn! November twenty twenty-four, Paper one. Explain one drawback to Peta of gathering information from a user-generated reference site. It is two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It is less reliable, or inaccurate, or biased. Because not all contributors are experts. A contributor is a person who adds to the site. Two marks! The first part is the problem, and the second part is the reason.
+Remember. Name the property, say why, and for a check add to see if. Bias, age, reliability, relevance.

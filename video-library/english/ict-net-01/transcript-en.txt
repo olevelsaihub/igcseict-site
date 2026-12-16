@@ -1,11 +1,22 @@
-Idea. Look at the devices around you. Your phone plays music through headphones with no wire. It pays in a shop by touching a reader. A television gets its programmes from a dish on the roof. Each is a connection type: a way for devices to send data to each other. Wired means a cable carries the data, such as USB or Ethernet. Wireless means there is no cable. Wi Fi, Bluetooth and NFC send data as radio waves. Infra red sends it as invisible light. Wi Fi has a long range and a high bandwidth. Bandwidth is how much data a link can carry each second. Bluetooth is short range and low power, so it suits headphones or a watch. Infra red needs a clear line of sight between the two devices. NFC works over a few centimetres and is used to pay by phone. Cellular means the mobile phone network. Three G, four G and five G need a SIM card. GPS only receives signals from satellites, so it does not get you online. Questions of this type ask you to name a connection type, pick the right one, or compare two.
-
-Method. Step one: read the device and the situation. Step two: choose from the list, and never repeat a technology the question already gives you. Step three: to compare, name a property that differs, such as range, line of sight or bandwidth, and then say what it means for the user. Here is the trap. If the question asks for a wireless type, a cable such as USB gets no mark. WPA and WEP are security, not connection types.
-
-Worked example. This is a real exam question from June twenty twenty five. Vasu pays for cloud based storage. Cloud storage means files kept on servers on the internet. The question asks why Bluetooth cannot be used to reach it. Two marks. First, where is cloud storage? On servers on the internet. So can Bluetooth reach the internet? Point one. Bluetooth cannot connect a device to the internet. On its own it only links nearby devices, such as a phone and headphones. Point two is the reason. Bluetooth is short range, and it does not use the protocols the internet needs. A protocol is an agreed set of rules for sending data. A tempting answer is that Bluetooth is too slow. Reject it. Speed is not the reason. Bluetooth cannot reach the internet at all. Here is the exam ready answer. Cloud storage is on servers on the internet. Bluetooth cannot connect a device to the internet, because it only works over short distances and does not use the protocols needed to reach it. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write faster or better with no property. That earns nothing. Name a property, such as range or bandwidth, then say what it means.
-
-Your turn. Now you try. This is from June twenty nineteen. Ruwan wears a smartwatch when he exercises, and a health monitor sends data to it by Bluetooth. Explain why Bluetooth rather than infra red is used. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Infra red needs a clear line of sight between the devices. Bluetooth does not, so the watch and monitor stay connected even when Ruwan moves his arm. Line of sight is not always possible when exercising, and that is the reason to give. A common wrong answer is that Bluetooth is faster. It names no property of the connection and does not answer why. It loses both marks. So remember the method. Read the situation, choose from the list, then give a property and what it means.
+Think about the charger cable of your phone. Data can travel along a cable like water in a pipe. In the exam, you write: USB. That is a wired connection.
+But music can reach your headphones with no cable at all. That is wireless. A wireless question never accepts a cable.
+In the exam, you write the wireless types. Wi-Fi, like the router at home. Bluetooth, like headphones.
+Infra-red, like a television remote. Near-field communication, N F C, like paying by touching a reader.
+A phone also uses the mobile phone network, with a SIM card. In the exam, you write: cellular network... three G, four G, or five G.
+And your television gets programmes from a roof antenna. You write: transmitter from the broadcaster... and an antenna connected to the television.
+Which is better, Wi-Fi or Bluetooth, for sending photos? Wi-Fi is like a wide road. Many cars fit at once, so big files such as photos arrive quickly. In the exam, you write: higher bandwidth. Bandwidth means how much data travels each second.
+Now a runner with a smartwatch. An infra-red remote needs you to point it straight at the television. In the exam, you write: infrared requires line of sight. Bluetooth does not, so the watch keeps working even when the runner moves his arm.
+Copy these exam words into your notes. Wireless: Wi-Fi, Bluetooth, infra-red, and near-field communication.
+Comparing: Wi-Fi has higher bandwidth. And infrared requires line of sight, but Bluetooth does not.
+Now, the method. Step one. Read the device and the situation in the question.
+Step two. Choose from the list. Never repeat a type the question already gave you. If it says Bluetooth and Wi-Fi are named, pick something else.
+Step three. To compare two, name a property that differs, then say what it means for the person.
+Exam trap! A wireless question never accepts a cable. Serial is not wireless.
+And W E P is security, not a connection type. It keeps a network private, it does not connect anything.
+Now, a real exam question, from June twenty twenty-two, Paper one. Give one reason why Wi-Fi is a better choice than Bluetooth for transferring files from her camera to her laptop. One mark.
+Photos are big files. Wi-Fi is the wide road. So the files arrive more quickly.
+That is the mark scheme.
+Your turn! From June twenty nineteen, Paper one. A smartwatch connects to a health monitor. Explain why Bluetooth rather than infrared is used for this transfer. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Infrared requires line of sight. Bluetooth does not. Which is not always possible when exercising. Two marks!
+Remember. Choose from the list. To compare, name a property, then say what it means.

@@ -1,52 +1,64 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:22.507
-Idea. At the school canteen you can pay with cash, with a card, or by tapping a phone. Online, people pay in similar ways. Payment methods include bank cards, third party payment services, contactless payment, payment wallets, gift cards and cryptocurrency. A third party service lets you pay without giving your card details to the seller.
+00:00:01.200 --> 00:00:15.865
+Think about paying at a shop. You hold your card near the machine... beep! Done. You did not even touch it. In the exam, you write: NFC. NFC is a contactless payment method.
 
-00:00:23.100 --> 00:00:35.066
-NFC means near field communication. You tap a card or phone on a reader. The two must be very close. It is quick, and for small amounts it often needs no PIN.
+00:00:16.465 --> 00:00:28.439
+And it is fast. In the exam, you write: users can scan or tap their card. They do not have to insert their card, and do not have to enter their PIN or code.
 
-00:00:35.650 --> 00:00:49.633
-Payments need protection. Websites use HTTPS or SSL, which encrypt the data sent between you and the site. Banks watch for unusual spending, use two factor checks and set spending limits.
+00:00:29.389 --> 00:00:43.201
+Online, you can pay in many ways, like at a big shop with many counters. In the exam, you write: credit or debit card... third party payment processor... and cryptocurrency.
 
-00:00:50.200 --> 00:01:10.138
-Be careful with names. NFC is a payment method. HTTPS and SSL protect payments. F T P, HTTP and V P N are not payment methods. Questions of this type ask you to state a method, explain a benefit or a risk, or discuss payment systems for eight marks.
+00:00:43.801 --> 00:00:53.798
+A gift card or a bank transfer also count. In the exam, you write: gift card or voucher... and bank transfer.
 
-00:01:11.250 --> 00:01:31.489
-Method. Step one, name the payment method. Step two, say how it works for the customer. Step three, give a protection or a risk. For eight marks, write a paragraph for each method named, with an advantage and a disadvantage, apply each to the customer, and finish with a conclusion that judges the best choice.
+00:00:54.748 --> 00:01:08.537
+Now, a worry. A thief could listen when you send your card number. So the shop uses a padlock on the website. In the exam, you write: HTTPS... and SSL.
 
-00:01:32.050 --> 00:01:41.361
-Here is the trap. Saying NFC is wireless is not enough. Say that the card must be very close to a reader, and that this makes payment quick.
+00:01:09.137 --> 00:01:18.424
+The details are scrambled. In the exam, you write: encryption for payments made online. And two factor authentication.
 
-00:01:42.500 --> 00:01:58.551
-Worked example. Here is a real exam question from November twenty twenty, on the regional paper. Deshan buys a computer game. He pays with a card using NFC. We must explain the risk to Deshan of using NFC. Two marks.
+00:01:19.024 --> 00:01:26.922
+The bank also watches for odd spending. In the exam, you write: monitoring payments... analysing patterns.
 
-00:01:59.150 --> 00:02:05.741
-Two marks means a risk and a result. The risk is one mark. What happens to Deshan is the other.
+00:01:29.322 --> 00:01:37.813
+Copy these into your notes. NFC: a contactless payment method. Scan or tap, with no PIN or code.
 
-00:02:06.300 --> 00:02:13.607
-Step two, the risk. If the card is lost or stolen, someone else can use it. They only have to tap it on a reader.
+00:01:38.413 --> 00:01:46.574
+Protection: HTTPS, encryption, and two factor authentication. The risk: he could lose money.
 
-00:02:14.200 --> 00:02:24.165
-Step three, the result. Small payments often need no PIN. So the finder can spend Deshan's money without his permission, until the card is blocked.
+00:01:48.974 --> 00:01:57.608
+Now, the method. Step one. Read the question slowly, and name the payment method, like NFC or a card.
 
-00:02:24.750 --> 00:02:34.445
-A tempting wrong route is to say hackers can attack the card from far away. NFC only works when the card is very close to a reader. Reject it.
+00:01:58.208 --> 00:02:07.678
+Step two. Say how it works for the customer. Think of the customer standing at the shop counter. Scan or tap, and no PIN needed.
 
-00:02:35.000 --> 00:02:53.111
-Here is the exam ready answer. If the card is lost or stolen, someone else could tap it on a reader. Small payments often need no PIN, so they could spend Deshan's money without his permission. This explanation is by olevels dot com, not an official mark scheme.
+00:02:08.278 --> 00:02:20.903
+Step three. Say what it protects, or what the risk is. Then give the reason with because. One point is worth one mark, so write two linked points for two marks.
 
-00:02:54.250 --> 00:03:10.921
-Common mistake. A common mistake is to confuse HTTP with HTTPS. HTTP is not secure. HTTPS and SSL encrypt payment data. And F T P and V P N are not payment methods at all.
+00:02:23.303 --> 00:02:38.365
+Exam trap! A multiple choice question asks which one is used as a payment method. F T P, H T T P and V P N are not payment methods. Only NFC is.
 
-00:03:12.050 --> 00:03:29.609
-Your turn. Now you try. This is from November twenty twenty. Deshan buys a music C D in a store, and pays with a card using NFC. Explain why NFC speeds up the payment process. Two marks. Write your answer, then choose Continue to Answer.
+00:02:38.965 --> 00:02:46.862
+And for a risk, the first mark is the loss. He could lose money. The second mark is the reason.
 
-00:03:30.750 --> 00:03:45.933
-Answer. Point one: Deshan only has to tap the card on the reader. He does not insert it or type a PIN. Point two: NFC is contactless, so nothing is inserted or entered, and the payment is completed in seconds.
+00:02:49.262 --> 00:03:02.836
+Now, a real exam question, from November twenty twenty, Paper one. Deshan pays with a card using NFC. Explain why NFC speeds up the payment process. Two marks.
 
-00:03:46.500 --> 00:04:03.423
-A common wrong answer is that NFC is quicker because it is faster technology. That only repeats the question and says nothing about what Deshan does differently. It loses the marks. Say that he taps, with no PIN, because the payment is contactless.
+00:03:03.436 --> 00:03:12.053
+Explain needs a point, and then a reason. The point: he can tap. The reason: NFC is contactless.
 
-00:04:04.000 --> 00:04:12.372
-So remember the method. Name the payment method. Say how it works. Then give a protection or a risk, and link it to the customer.
+00:03:12.653 --> 00:03:14.312
+That is the mark scheme.
+
+00:03:16.712 --> 00:03:26.267
+Your turn! The same story, from the regional Paper one R. Explain the risk to Deshan of using NFC. Two marks.
+
+00:03:26.867 --> 00:03:31.114
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:36.514 --> 00:03:49.209
+Answer. He could lose money, if someone uses his card without authorisation. That is because payments are not secured... authentication, like a PIN, is not required.
+
+00:03:49.809 --> 00:03:58.668
+Remember. NFC is a contactless payment method. Name the method, say what it does, then give the reason.

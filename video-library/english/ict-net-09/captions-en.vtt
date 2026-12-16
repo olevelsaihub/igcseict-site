@@ -1,52 +1,73 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:19.819
-Idea. Picture a school with a thousand students. Each one has a name and a number on an ID card. A network has the same job. Many devices are connected, and data must reach the right one. So devices are identified in three ways: an IP address, a MAC address, and a device name.
+00:00:01.200 --> 00:00:18.116
+Picture a school with a thousand students. Each one has an ID card, with a name and a number. A network is the same. Data must reach the right device. In the exam, you write: three ways to identify a device.
 
-00:00:20.400 --> 00:00:40.313
-MAC stands for Media Access Control. A MAC address is set by the manufacturer inside the network interface card, the part that connects a device to a network. It is fixed, and it is unique to that device. The first half shows the manufacturer. The second half shows the individual card.
+00:00:18.716 --> 00:00:25.775
+MAC means Media Access Control. It is stamped on the network card at the factory, like a number on a motorbike.
 
-00:00:40.900 --> 00:01:00.691
-An IP address stands for Internet Protocol. It is given to a device by the network, so it can change. It has two parts. The network part says which network. The host part says which device on that network. In one nine two dot one six eight dot one dot thirty four, the host part is thirty four.
+00:00:26.725 --> 00:00:37.276
+In the exam, you write: a MAC address is used to uniquely identify a Network Interface Controller. That is the network card inside the device.
 
-00:01:01.250 --> 00:01:21.505
-A device name is chosen by a person, so two devices can share a name. That makes it the least reliable. We identify devices so data goes to the right one, so unwanted devices can be blocked, and so activity can be tracked. Questions ask you to name identifiers, explain their parts, or compare them.
+00:00:37.876 --> 00:00:45.585
+In the exam, you write: via a number that has been allocated by the manufacturer... and cannot be changed.
 
-00:01:22.650 --> 00:01:41.681
-Method. Step one, name the identifier the question asks about. Step two, give its key fact: a MAC address is fixed and unique, an IP address is given and can change, a device name may repeat. Step three, for an explain question, add the word because and the result.
+00:00:46.185 --> 00:00:47.957
+The address has two halves.
 
-00:01:42.250 --> 00:01:52.723
-Here is the trap. Do not mix up MAC and IP. A MAC address is fixed to the card. An IP address is given by the network and can change.
+00:00:48.907 --> 00:01:01.971
+The first half is the manufacturer. The second half is the card. In the exam, you write: organisation or manufacturer identifier... and Network Interface Controller identifier.
 
-00:01:53.850 --> 00:02:07.373
-Worked example. Here is a real question from June twenty twenty four. Joe connects to the Internet. We must explain one benefit of using a MAC address rather than an IP address. Two marks.
+00:01:02.921 --> 00:01:18.470
+Now an IP address. Think of your home address. A street name, then a house number. An IP address has two parts too. In the exam, you write: Network ID... and Host or Device ID.
 
-00:02:07.950 --> 00:02:12.387
-Two marks means two linked points. First the benefit, then the reason.
+00:01:19.420 --> 00:01:31.747
+Why does a network need to know each device? In the exam, you write: security. Communication, which is transmitting data to the correct device. And logging.
 
-00:02:12.950 --> 00:02:18.355
-The benefit. A MAC address is a more reliable way to identify a device.
+00:01:32.347 --> 00:01:42.472
+A network operating system manages the users. In the exam, you write: users can be added or deleted, and user permissions can be edited.
 
-00:02:18.950 --> 00:02:29.913
-The reason. It is hard coded into the network interface card, so it is fixed and unique to that device. An IP address can be changed or given to another device.
+00:01:44.872 --> 00:01:54.926
+Copy these exam words into your notes. MAC: it uniquely identifies a card, it is allocated by the manufacturer, and it cannot be changed.
 
-00:02:30.500 --> 00:02:42.541
-A tempting wrong route is to write that a MAC address is more secure. It sounds good, but it gives no reason, so it earns nothing. Use more reliable, with hard coded as the reason.
+00:01:55.526 --> 00:02:04.668
+IP: Network ID, then Host or Device ID. And the reasons: security, communication, logging.
 
-00:02:43.100 --> 00:02:50.300
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+00:02:07.068 --> 00:02:15.428
+Now, the method. Step one. Name the identifier the question asks about. MAC, IP, or device name.
 
-00:02:51.400 --> 00:02:59.911
-Common mistake. A common mistake is to say MAC stands for machine access code. It stands for Media Access Control.
+00:02:16.028 --> 00:02:26.522
+Step two. Give its key fact. A MAC address is unique and cannot be changed. An IP address has a Network ID and a Host ID.
 
-00:03:01.050 --> 00:03:21.496
-Your turn. Now you try. This is from June twenty twenty three. Camille designs controllers for a games console. Here is an IP address. Part one is the first three numbers. Part two is the last number. State what the labelled parts are used for. Two marks. Write your answer, then choose Continue to Answer.
+00:02:27.122 --> 00:02:32.935
+Step three. For an explain question, add the because, and the result.
 
-00:03:22.600 --> 00:03:34.719
-Answer. Part one is the network ID. It identifies which network the device is on. Part two is the host ID. It identifies the individual device on that network.
+00:02:35.335 --> 00:02:41.612
+Exam trap! A MAC address is fixed. It must not be changed regularly.
 
-00:03:35.300 --> 00:03:45.080
-A common wrong answer is manufacturer and card. That describes the two halves of a MAC address, not an IP address, so it loses the marks.
+00:02:42.212 --> 00:02:51.815
+Second trap. Do not mix up the parts. Manufacturer belongs to a MAC address. Network ID belongs to an IP address.
 
-00:03:45.650 --> 00:03:52.411
-So remember: name the identifier, give its key fact, then add the reason or the meaning of its parts.
+00:02:54.215 --> 00:03:11.313
+Now, a real exam question, from June twenty twenty-two, Paper one R. Explain one advantage of using Media Access Control addresses rather than Internet Protocol addresses to identify devices on a local area network. Two marks.
+
+00:03:11.913 --> 00:03:16.889
+Point one. A MAC address is unique, and it cannot be changed.
+
+00:03:17.489 --> 00:03:21.409
+Point two. It is built into the network card at the factory.
+
+00:03:22.359 --> 00:03:26.595
+That is the mark scheme. Any two points earn the two marks.
+
+00:03:28.995 --> 00:03:45.520
+Your turn! A real question from June twenty twenty-three, Paper one. Here is an IP address. State what the labelled parts of this address are used for. Part one is the first three numbers. Part two is the last number. Two marks.
+
+00:03:46.120 --> 00:03:50.367
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:55.767 --> 00:04:04.571
+Answer. Part one is the Network ID. Part two is the Host or Device ID. Two marks!
+
+00:04:05.171 --> 00:04:16.867
+Remember. A MAC address uniquely identifies a card, and it cannot be changed. An IP address is a Network ID, plus a Host or Device ID.

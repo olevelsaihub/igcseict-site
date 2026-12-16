@@ -1,11 +1,20 @@
-Idea. Imagine a shop owner who remembers you. You walk in and she says, last time you liked the blue trainers. Websites can do the same thing. They use a cookie. A cookie is a small file saved on your device by your browser. It records things like the pages you viewed, your searches and your choices. A cookie can hold your location, your device type, your I P address and which adverts you clicked. The exam does not accept a MAC address as an example, so do not write it. When you buy, view or search for something, the site records it. This record is called transactional data. Transactional data is the record of what a user buys, views or searches. The site matches it with similar items, to give personalised results, recommendations and adverts. Every user has different cookies and a different history. So two people can search the same words and see different results. A football fan sees boots. A cook sees recipes. Questions of this type ask you to describe or explain how this data is used, and what it leads to.
-
-Method. Step one, find the data source in the question: cookies, purchase history or browsing history. Step two, say what it records, such as items viewed or searches. Step three, say how the site uses it, by matching it with similar content. Step four, state the result for the user or the company. Here is the trap. Cookies store data, and nothing more, earns almost nothing. The second mark is for how the data is used. So always add what the site does with it.
-
-Worked example. Here is a real exam question from November twenty twenty four. Stevie creates a website. We must explain one benefit to companies of using targeted advertising. Targeted advertising means adverts aimed at people likely to be interested. Two marks. Two marks means two linked points. One mark is for the benefit. The other mark is for the reason that makes it true. Step one, the benefit. Targeted adverts lower the company's costs, because the advertising money is used well. Step two, the reason. Cookies and browsing history show who is interested. The adverts go only to those users. So no money is spent on people who are unlikely to buy. A tempting wrong route is to write that users see adverts they like. That is a benefit to users. The question asks about companies, so it earns nothing. Reject it. Here is the exam ready answer. Targeted advertising lowers a company's costs, because adverts are shown only to users whose cookies and history suggest interest. So none of the budget is spent on people unlikely to buy. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to call cookies viruses or programs. They are neither. A cookie is only a small file of data, saved by the browser. It cannot run, and it cannot damage your device.
-
-Your turn. Now you try. This is from November twenty twenty four. Taylor accepts cookies. Explain why the use of cookies can limit information shown to users. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. Point one: cookies record what the user has viewed and searched for. Point two: the site then shows content that matches this past activity. So the user sees a narrower range of information, and fewer different views. A common wrong answer is just, cookies store data about the user. It never says what is limited, or why. That loses the mark. Always say that matching content means other content is not shown. So remember the method. Find the data source. Say what it records. Then say how it is used, and what that leads to.
+Think of a shopkeeper who knows you. You walk in, and he says, the usual? He remembers what you bought before, so he can help you faster.
+A website can remember you too. It saves a tiny file in your browser, the app you use to visit websites. In the exam, you write: cookies. Cookies are used for transaction tracking. A transaction is a purchase.
+What do cookies remember? In the exam, you write: products selected, purchase history, sites visited. This is called transactional data. It is a record of what you did online.
+The website uses it to suggest related products. And previous preferences, and payment details, speed up checkout. Checkout is the page where you pay, so you do not type everything again.
+Like a cricket fan who keeps seeing adverts for cricket bats. In the exam, you write: personalised, relevant, matched adverts, based on his past activity.
+And you can say no. In the exam, you write: opt out. Opt out means choose not to be tracked. Many websites ask you, when you first visit.
+Copy these exam words. Cookies: transaction tracking. They record user activity, and it is matched against similar content.
+Result: personalised results, from previous search history... and adverts based on past activity. And users can opt out.
+Now, the method. Step one. Look at the question, and name the data source. Cookies... or transactional data.
+Step two. Say how it is used. It is read, and matched against similar content.
+Step three. Say the result, and link it to the person in the question. The results are personalised, or the adverts are relevant.
+Exam trap! Be careful with the first mark. On a benefit question, do not write: he will see things he is interested in. That does not get the first mark. Write personalised, or relevant.
+And on an explain question, personalised is only one mark. The cause is the second mark.
+Now, a real exam question, from June twenty nineteen, Paper one. Zara enters the same search term as Ruwan but receives different results. Explain why Zara receives different results.
+Two marks, so a point and a because. Same search, different results. So the results are personalised. And what makes them personal? Cookies, and previous search history.
+That is the mark scheme.
+Your turn! A real question from November twenty twenty-three, Paper one. Describe one way the website can allow users to control the way their data is used.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Users should be offered the right to opt out... or prevent the use... of tracking or privacy features, such as cookies. Perfect!
+Remember. Name the data, say how it is used, and say the result. Cookies are used for transaction tracking. They make the results personalised, and users can opt out.

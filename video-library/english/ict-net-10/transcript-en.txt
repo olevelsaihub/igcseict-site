@@ -1,11 +1,24 @@
-Idea. Think of a post office. A sorting office reads the address on each parcel and sends it on its way. A network has its own hardware, the physical devices that carry data, and each piece has one job. Today we meet the router, gateway, switch, access point, booster and modem. A router reads the destination IP address of each data packet and forwards it along the best route, using a routing table. A gateway joins two networks of different types, such as a LAN and a WAN, and translates between their protocols. They are not the same device. A switch joins the devices inside a LAN and sends data only to the device that needs it. A wireless access point gives wireless devices a link into a wired network. A booster extends the range of a wireless signal. A modem connects a network to the line from the internet service provider. A network interface card lets a device connect. So to get a laptop online, you need a way into the network, a card, a router and a modem. Questions ask for a device's role, or which components are needed.
-
-Method. Step one, find the device the question names. Step two, state its main job. Step three, add how it does it, or what it joins. The first mark is the job, and the second mark is the detail. Here is the trap. Learners often swap these two, but a gateway is not a router. A router forwards packets by IP address. A gateway joins different types of network and translates between them.
-
-Worked example. Here is a real question from June twenty twenty five. Viren accesses data on a network. Describe the role of a gateway. Two marks. Two marks means two linked points, so we plan two sentences. First what it joins. Second what it does with the data. What it joins. A gateway joins two networks of different types, such as a home LAN and the internet, which is a WAN. What it does. It translates the data between the protocols used on the two networks, so that they can understand each other. A tempting wrong route is to say it sends data along the best route. That is the job of a router, not a gateway. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to name a device the question already gave. Suppose a laptop already uses a wireless access point, and you must state two additional components. Do not name the access point again. Name the router and the modem.
-
-Your turn. Now you try. This is from June twenty nineteen. Zara uses her tablet computer to watch television online. Describe the function of a router. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. The router receives data packets and reads the destination IP address of each one. It uses its routing table to forward each packet along the best route to its destination. A common wrong answer is a router routes data. That repeats the name and gives no job. Always say it reads the IP address and forwards the packet. So remember: find the device, state its main job, then add how it does it or what it joins. Never repeat a device that the question has already named.
+Think of a post office. A worker reads the address on each parcel, and sends it the quickest way. That is a router. In the exam, you write: it reads the packet header. A packet is a small piece of data, and the header holds its address.
+In the exam, you write: forwards the packet to its destination, using the quickest route.
+Now think of a border between two countries. The rules on each side are different. That is a gateway. In the exam, you write: it connects two networks of a different type.
+For example, your school network and the Internet. In the exam, you write: it connects a LAN to a WAN.
+Now think of a power strip. One plug, many sockets. That is a switch. In the exam, you write: it connects multiple devices.
+And a phone with no cable? It needs a wireless access point. In the exam, you write: to provide a wireless connection... to a network.
+What does a laptop need to get online? In the exam, you write: an Ethernet cable, and a network interface card.
+Then a router, a modem, and a gateway. The modem is the box that takes the line from your Internet provider.
+Copy these exam words into your notes. Router: forwards the packet to its destination, by the quickest route. Gateway: connects a LAN to a WAN.
+Switch: connects multiple devices. Wireless Access Point: a wireless connection to a network.
+Now, the method. Step one. Find the device the question names.
+Step two. Write its job. Not its name. The job of a router is to forward packets.
+Step three. Add the detail. What it joins, or which route it uses. That is the second mark.
+Step four. If the question says additional, do not name a device it has already given.
+Exam trap! Do not swap the gateway and the router. The quickest route is the router's job. The gateway connects a LAN to a WAN.
+Second trap. A network uses a router, and the question asks for additional components. Do not write the router again. Write a gateway, an Ethernet cable, a network interface card or a modem.
+Now, a real exam question, from June twenty nineteen, Paper one R. Describe the function of a gateway. Two marks.
+Mark one. It connects two networks. Mark two. They are of a different type.
+Or the same marks like this. It connects a LAN... to a WAN.
+That is the mark scheme.
+Your turn! A real question from June twenty nineteen, Paper one. Describe the function of a router. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. It forwards the packet to its destination... using the quickest route. Two marks!
+Remember. A router forwards packets by the quickest route. A gateway connects a LAN to a WAN.

@@ -1,11 +1,25 @@
-Idea. Think about a bank. Millions of customers use its system all day, and every payment must be dealt with quickly and safely. For this job the bank uses a mainframe. A mainframe is a very large, powerful computer that processes huge amounts of data for many users at the same time. Your own laptop is different. A personal computer is designed for one person to use for many different tasks. Laptops, desktops and tablets are all personal computers. A desktop replacement is a large, powerful laptop that does the job of a desktop but can still be carried. Now think about a microwave. Inside it is a tiny microprocessor, which is a processor on a single small chip. A microprocessor built into a product to do one fixed task is called an embedded system. Washing machines, alarm clocks, cameras and car engines all have one. A smartphone is not an embedded system, because it runs many different programs. Questions of this type ask you to match a computer to its job, give an example, or describe what the microprocessor does.
-
-Method. Step one: find the type of computer, or the job described. Step two: recall its key trait. Step three: for an embedded system, describe input, then processing, then output. Step four: give a real product as the example. Here is the trap. Do not describe what the product does. Say what the microprocessor does. Washing the clothes is the job of the machine, not of the microprocessor.
-
-Worked example. Here is a real exam question from June twenty twenty three. Asher uses digital devices in his home. We must describe the role of a microprocessor in an embedded system. Two marks. Picture a washing machine. A microprocessor in it does three jobs in order. It takes in data, it runs its program, and it sends out signals. We need two of these as two points. Point one. The microprocessor checks the inputs. Inputs are data from sensors and buttons, such as the water level or the programme the user pressed. Point two. It runs the stored program instructions, and then sends outputs to control the product. For example, it switches the motor or the heater on. A tempting wrong route is to say the embedded system is a small computer. That is true but it earns nothing, because the question asks for the role of the microprocessor. Reject it. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. One mark for checking the inputs. One mark for running the program and giving outputs.
-
-Common mistake. A common mistake is to give a smartphone as an example of an embedded system. A smartphone runs many different programs, so it is a personal computer. Choose a product that does one fixed task, such as a microwave.
-
-Your turn. Now you try. This is from June twenty twenty one. Hugh sells his music online and needs a computer to manage the purchase and delivery of audio files to customers. Explain why an embedded system is a poor choice. Write your answer, then choose Continue to Answer.
-
-Answer. An embedded system does one fixed task and has little processing power, so it can only run simple programs. It cannot carry out complex requests, such as taking orders, storing music files and sending downloads to customers. A common wrong answer is that an embedded system is too small. Small is not the reason. The marks are for saying it is limited and for the reason, little power and simple programs, so this answer loses them. So remember the method. Find the type or the job. Recall its key trait. Then link it to the situation, or describe input, process and output.
+Think about booking cricket match tickets. Thousands of fans press the button at the same moment. One very big computer must cope with all of them.
+In the exam, you write: mainframe. A mainframe is a huge, powerful computer. It would have the most processing power. Processing means working with data.
+Your own laptop is different. It is for one person. You do homework, watch videos, and chat. In the exam, you write: a computer designed for individual use and personal tasks.
+It can do many different jobs. In the exam, you write: a personal computer with multiple functions, performing a range of different tasks.
+And a big, powerful laptop that can still be carried? In the exam, you write: desktop replacement, a portable computer.
+Now think of a microwave. It has a tiny computer hidden inside. It only heats food. In the exam, you write: an embedded system forms part of another device.
+It does one job. Performs a single, dedicated, specific task. Dedicated means made for one job only.
+Examples? A washing machine. A microwave. A coffee machine.
+The tiny brain inside is a microprocessor. It is a chip. In the exam, you write: a device that controls what a computer does, taking an input, processing it to produce an output.
+In a camera it senses how bright it is, and sets how long the shutter stays open. In the exam, you write: sensing the light level... controlling the shutter speed.
+Copy these exam words. Mainframe: the most processing power. Personal computer: individual use, multiple functions.
+Embedded: forms part of another device, and performs a single task.
+Now, the method. Step one. Find the type of computer, or the job described.
+Step two. Recall its key trait. Most processing power... individual use... or one fixed task.
+Step three. For a microprocessor, write what it does in order. It checks the inputs, it runs the program, and it gives the outputs. Step four. Give a real product as the example.
+Exam trap! A smartphone is not an embedded system. Do not accept smartphone, or phone. A phone runs many programs. Choose a microwave.
+Also, multifunctional devices and computers are not accepted as examples. One fixed task is the key.
+Now, a real exam question, from June twenty twenty-three, Paper one R. Describe the role of a microprocessor in an embedded system. Two marks.
+Role means what it does. Think of the microwave. It checks the buttons, runs its program, and switches the heater on.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-one, Paper one. Hugh is choosing the computer to manage the purchase and delivery of audio files to customers. Explain why an embedded system is a poor choice. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. An embedded system cannot carry out complex requests. It can only carry out limited operations.
+Because it has less processing power. Perfect!
+Remember. Mainframe means the most processing power. Embedded means one fixed task, with a microprocessor that monitors inputs, runs the program, and gives outputs.

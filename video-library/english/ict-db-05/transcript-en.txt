@@ -1,11 +1,21 @@
-Idea. Imagine a list of three hundred students, and your teacher wants only the year ten students who play football. You pick out just the rows that match. In a database, that is called a query. A record is one row, such as one booking. A field is one column, such as the holiday date. A criterion is a condition a field must meet, such as ten nights. You build the query in design view, which is a grid with one column for each field. Criteria on the same row mean and, so every condition must be true. Criteria on different rows mean or. To sort, you set ascending, which is smallest or earliest first, or descending, which is the opposite. In Paper two you build the query, sort it, show only the fields asked for, and paste two screenshots into your evidence document.
-
-Method. Step one: create a query in design view, add the tables named, and check the join line. Step two: add the fields in the exact order given. A field used only for a condition or sort goes at the end, with Show unticked. Step three: type each criterion under its own field, all on one row. Step four: set the sort. Step five: save with the given name, take both screenshots, with the columns widened.
-
-Worked example. Here is a real task from June twenty twenty five. Kimora, who runs cruises, wants guests who booked a cruise in March, for ten nights, in a suite. The list shows four fields, sorted by holiday date. Five marks. First, the data we need. The holiday date and number of nights are in the BOOKING table. The cabin choice is in the GUEST table. The two tables are joined by GUEST ID. Now the grid. Add booking ID, cruise ID, email and last name, in that order. Then add holiday date, holiday length and cabin choice at the end, because they are needed for the conditions and the sort. Next, the criteria, all on one row. Under holiday date, type Between, then the first of March, And the thirty first of March, with each date inside hash signs. Under holiday length, type ten. Under cabin choice, type suite. A tempting wrong route is to type only greater than or equal to the first of March. That also finds every later month. Reject it. You need both ends of the month. Finally, set Sort to ascending under holiday date, and untick Show for the three extra fields. Save as MARCH QUERY, screenshot the design, run it, widen the columns, and screenshot the results. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. The most common mistake is putting each criterion on a different row. That means or, so the list shows every March booking, every ten night booking and every suite. The criteria marks are lost.
-
-Your turn. Now you try. This is from June twenty twenty three. Lucienne wants canal holidays booked for September twenty twenty three, with fewer than forty locks, booked for three nights. Show five fields in order, sorted by holiday date, newest first. Write your answer, then choose Continue to Answer.
-
-Answer. Join the tables on canal ID. Add the five fields in order, then holiday length, with Show unticked. On one row: Between the first and the thirtieth of September twenty twenty three under holiday date, less than forty under number of locks, and three under holiday length. Sort holiday date descending. A common wrong answer is less than or equal to forty for the locks. Fewer than forty does not include forty itself, so that criterion loses the mark. So remember the method. Add and join the tables, add the fields in order, put every criterion on one row, set the sort, and take both screenshots.
+Imagine the school office has a big register of every pupil. You ask: show me every child in Class Eight... who also plays cricket. Only the child who passes every rule steps forward.
+A query is exactly that: a question you ask a database. In the exam, you write: correct criteria. A criterion is one rule a record must pass. Criteria means more than one.
+The marks are given in steps. Write: award two marks for all three correct criteria.
+A query has a grid. Each column is one field, which is a heading like name or location. In the exam, you write: correct fields only. Show just the fields the question asks for. And fields in correct order... the same order as the question.
+Now sorting. Think of the class list on the notice board, Z at the top, A at the bottom. That is descending, from the end of the alphabet backwards. With numbers, it means the biggest first. In the exam, you write: sorted in descending order.
+Copy these exam words into your notes. Query: correct criteria... correct fields only... and fields in correct order.
+Then sorting: sorted in descending order... or, for a plain table, alphabetical order.
+Now, the method. Step one. Make a query, and add the tables the question names.
+Step two. Add only the fields asked, in the order asked. Type each criterion on the same row, so a record must pass them all.
+Step three. Set the sort on the field named. Then run the query, and check it.
+Exam trap! Sort the wrong way, and you lose the mark. Descending is the one asked.
+Second trap. The criteria are counted. Two right is one mark. One right... is no marks.
+Now, a real exam question, from November twenty twenty, Paper two. Lucia wants a list of accommodation that is in a yurt, available for three days, and located in Cornwall. Create a query using the accommodation and bookings tables. Two marks.
+Three rules, so three criteria. Look at the clues in the question, and type each in its own column, on the same row.
+The same task, next part. The list must show only these fields in this order: accommodation ref, maximum guests, and accommodation name. Be sorted in descending order of accommodation name. Three marks.
+So the grid has those three fields, in that order. And the sort is set on the last one.
+That is the mark scheme. Correct criteria... correct fields only... fields in correct order... and sorted in descending order.
+Your turn! A real question, from June twenty twenty-four, Paper two. Maria wants a list of cars that are large S U Vs, have automatic transmission, and are electric. Create a query on the cars and clients tables. Two marks.
+Say your three criteria. When you are ready, choose Continue to Answer.
+Answer. Three rules, three criteria. Large S U V... Automatic... and Electric. All three right gets two marks. Perfect!
+Remember. Correct criteria, correct fields only, fields in correct order. Then sort it the way the question says.

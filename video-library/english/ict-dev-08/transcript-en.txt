@@ -1,11 +1,24 @@
-Idea. Think about a school office. One person reads each instruction, does it, then moves on to the next one. In a computer, that person is the CPU. CPU stands for central processing unit, also called the processor. It carries out program instructions and processes data. The CPU works to a clock that ticks. Each tick is one cycle, and the speed is the number of cycles in one second. It is measured in hertz, written H z. One hertz is one cycle a second. A megahertz is a million. A gigahertz is a billion. A faster clock means more instructions every second. So programs open quicker, and games and video run more smoothly. But there are drawbacks: more heat, more power used, and a shorter battery life. Questions of this type ask you to state the function of the CPU, to convert a speed such as gigahertz into a number, or to explain what a faster processor means for the user.
-
-Method. Step one: read the unit, megahertz or gigahertz. Step two: convert. Multiply megahertz by a million, and gigahertz by a billion. Step three: write the answer in full numbers or in words. Step four: for effect questions, say more instructions per second, then the result for the user. Here is the trap. Do not write only faster or quicker. Say more instructions every second, and then say what the user notices.
-
-Worked example. Here is a real exam question from November twenty twenty five. Ed buys a tablet computer. We must describe what is meant by a clock speed of two point four gigahertz. Two marks. First read the unit. G means giga, which means billion. H z means per second. So two point four gigahertz means two point four billion cycles every second. Now convert. Multiply two point four by one billion. That gives two billion, four hundred million. In these questions, each cycle is one instruction. A tempting wrong route is to treat G as a million. That gives two point four million, which is a thousand times too small. Giga is a billion, so reject it. Check the marks. One mark for the number of cycles, two point four billion. One mark for saying every second. Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme. A clock speed of two point four gigahertz means the processor can carry out two point four billion cycles, or instructions, every second.
-
-Common mistake. A common mistake is to say a processor is measured in bytes or gigabytes. Those measure storage and memory. The speed of a processor is measured in hertz, which is cycles per second.
-
-Your turn. Now you try. This is from June twenty twenty three. Camille uses digital devices for work. State the number of instructions that can be executed every second by a three point two megahertz processor. Write your answer, then choose Continue to Answer.
-
-Answer. M means mega, which means million. So multiply three point two by one million. The answer is three million, two hundred thousand instructions every second. A common wrong answer is three point two billion. That treats mega as giga, so the number is a thousand times too big, and it loses the mark. Check the unit before you multiply. So remember the method. Read the unit. Convert by multiplying. Then write the answer in full, with per second.
+Think about a shopkeeper. A customer asks for something. He fetches it, works out the bill, and does the job.
+The brain of a computer works like that. In the exam, you write: the CPU is used to fetch, decode and execute data or instructions. Execute means carry out. Instructions are the steps a program gives.
+Every computer has one. In the exam, you write: processor.
+Now, how fast is the shopkeeper? Count how many jobs he finishes in one second. In the exam, you write: the number of clock cycles or instructions carried out per second.
+That speed is measured in hertz. In the exam, you write: Hz, MHz or GHz.
+But how many instructions is that? Mega means one million. Giga means one thousand million.
+A two point two G H z processor? In the exam, you write: two thousand two hundred million. 2,200,000,000.
+A three point two M H z processor? You write: 3,200,000.
+Why do we want a faster processor? In the exam, you write: programs run more quickly. A camera, for example, can take more photos per second, because it processes each image more quickly.
+But there is a drawback. It will reduce the battery life, because it uses more power. And the processor produces more heat.
+Copy these exam words. The CPU fetches, decodes and executes instructions.
+Speed is the number of cycles per second. Measured in Hz, MHz or GHz.
+Now, the method. Step one. Read what is asked. Is it the job of the CPU, or the speed?
+Step two. For a number, convert. Mega is six zeros. Giga is nine zeros.
+Step three. For a benefit, write more instructions per second, and then what the user sees. For a drawback, write more power or more heat.
+Exam trap! Which one is found in all computers? Not the keyboard. Some computers do not need one.
+Second trap. Do not write just three point two. Write the full number. For three point two M H z, the scheme gives three million, two hundred thousand.
+Now, a real exam question, from November twenty twenty-three, Paper one. State the number of instructions that can be executed every second by a three point five G H z processor. One mark.
+Giga means nine zeros. Three point five, then the zeros. Three thousand five hundred million.
+That is the mark scheme.
+Your turn! A real question, from June twenty nineteen, Paper one. The smartphone has a four G H z CPU. Describe the function of a CPU. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. One mark for the action. To fetch, decode, execute. One mark for what it works on. Data or instructions. Perfect!
+Remember. Speed is cycles per second. Giga is nine zeros. Mega is six zeros.

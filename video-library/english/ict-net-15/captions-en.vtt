@@ -1,52 +1,67 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:18.414
-Idea. Think of protecting a house. There is a gate with a guard, a smoke alarm, a spare key kept elsewhere, and a visitors book. Every network manager uses them. A network has four matching safeguards: a firewall, anti-malware software, a backup, and a transaction log.
+00:00:01.200 --> 00:00:14.235
+Think of your school gate. The guard has a list. Names on the list may come in. Names not on the list are stopped. A network needs a guard like that, for every piece of data coming in.
 
-00:00:19.000 --> 00:00:31.841
-A firewall checks data going into and out of a network, and blocks traffic that breaks its rules. It compares IP addresses, MAC addresses and ports with its lists of allowed and blocked ones.
+00:00:14.835 --> 00:00:34.025
+In the exam, you write: a firewall checks I P and mack addresses, or ports... against a blacklist and a whitelist. Data in the whitelist is allowed. Data in the blacklist is prevented. A port is a numbered door that data uses.
 
-00:00:32.400 --> 00:00:49.647
-Anti-malware software scans files and email attachments, then quarantines or removes malicious code. It must be kept up to date. A backup is a separate copy of data, so that it can be restored after deletion, a drive failure, or a flood.
+00:00:34.625 --> 00:00:37.566
+It can also block access to network ports.
 
-00:00:50.200 --> 00:01:05.271
-A transaction log records the changes made to data and the actions taken. It helps show that changes were authorised, and it helps recover data after a failure. Questions ask how a measure works, or which one fits a risk.
+00:00:38.516 --> 00:01:01.725
+Malware is a harmful program. Think of a doctor who checks you for germs, and keeps sick children away from the class. In the exam, you write: anti-virus... anti-spyware... and anti-adware. They check for, and quarantine, viruses. Quarantine means locking the bad file away.
 
-00:01:06.400 --> 00:01:25.694
-Method. Step one, name the measure that fits the risk. Step two, say what it does: a firewall checks traffic against rules, anti-malware scans and removes, a backup makes a second copy, a log records changes. Step three, say the result, and tie it to the risk in the question.
+00:01:02.675 --> 00:01:14.047
+Now your homework notebook. You photocopy it, and keep the copy at your grandmother's house. If the notebook is lost in a flood, or your little brother tears it, you copy it again.
 
-00:01:26.250 --> 00:01:37.940
-Here is the trap. If the question says passwords, PINs and biometrics are already given, do not use them again. Name something different, such as a firewall or a backup.
+00:01:14.647 --> 00:01:28.606
+In the exam, you write: a backup. The data can be restored from the backup. It is stored in the cloud, or offsite. Offsite means in a different place. Cloud means on the internet.
 
-00:01:39.050 --> 00:01:51.955
-Worked example. Here is a real question from November twenty twenty four. Peta studies online. Describe how a firewall prevents malware from being sent to devices in a network. Two marks.
+00:01:29.206 --> 00:01:36.765
+A backup helps prevent loss of data. And there are types: full, differential and incremental.
 
-00:01:52.550 --> 00:02:01.744
-Two marks means how it checks, and what it does with what it finds. A firewall is hardware or software that sits between the network and the internet.
+00:01:39.165 --> 00:01:45.456
+Copy these exam words into your notes. Firewall: block access to network ports.
 
-00:02:02.300 --> 00:02:08.176
-How it checks. The firewall checks all the incoming data against a set of security rules.
+00:01:46.056 --> 00:01:50.366
+Anti-malware: check for, and quarantine, viruses.
 
-00:02:08.750 --> 00:02:18.839
-What it blocks. It looks at the IP addresses and ports of the traffic, and blocks traffic from known harmful sources, so the malware cannot reach the devices.
+00:01:50.966 --> 00:01:54.340
+Backup: data can be restored from the backup.
 
-00:02:19.400 --> 00:02:31.494
-A tempting wrong route is to say a firewall stops viruses. It sounds right, but it gives no check and no rules. Removing viruses is the job of anti-malware. Reject it.
+00:01:56.740 --> 00:02:08.580
+Now, the method. Step one. Fit the measure to the risk. Bad traffic, firewall. Viruses, anti-malware. Lost data, backup.
 
-00:02:32.050 --> 00:02:39.250
-Here is the exam ready answer. This explanation is by olevels dot com, not an official mark scheme.
+00:02:09.180 --> 00:02:15.052
+Step two. Say what it does. The firewall checks addresses and ports.
 
-00:02:40.350 --> 00:02:55.122
-Common mistake. A common mistake is to describe a transaction log as a copy of the data. It is not, and that is why backups and logs are two separate measures. It records the changes made, so that they can be checked.
+00:02:15.652 --> 00:02:21.023
+Step three. Say the result. The suspicious traffic is blocked.
 
-00:02:56.250 --> 00:03:14.803
-Your turn. Now you try. This is from June twenty twenty two. Letta is at a hotel, and the network manager has administrator privileges. Explain one reason why the network manager should back up data regularly. Two marks. Write your answer, then choose Continue to Answer.
+00:02:23.423 --> 00:02:38.889
+Exam trap! If the question says passwords and biometrics are already used, do not write them again. They earn nothing. Write something else. Use a firewall... to block access to network ports.
 
-00:03:15.950 --> 00:03:27.485
-Answer. Regular backups mean a recent copy of the data exists. So if data is deleted, or a drive fails, the manager can restore it, and very little work is lost.
+00:02:39.489 --> 00:02:46.392
+And the word check on its own earns no mark. Say the blacklist and whitelist.
 
-00:03:28.050 --> 00:03:38.854
-A common wrong answer is that backups stop hackers getting the data. A backup does not stop anyone. It gives you a copy to restore, so that answer loses the mark.
+00:02:48.792 --> 00:03:04.917
+Now, a real exam question, from November twenty twenty-four, Paper one. Describe how a firewall prevents malware from being sent to devices in a network. Malware means a harmful program. Two marks.
 
-00:03:39.450 --> 00:03:49.664
-So remember: name the measure, say what it does, then say the result for the risk in the question. If it asks for other methods, never repeat the ones it gives.
+00:03:05.517 --> 00:03:15.497
+Two marks. How it checks, and what it does. It compares the data packets and addresses with its list. Then it blocks the suspicious traffic.
+
+00:03:16.097 --> 00:03:17.756
+That is the mark scheme.
+
+00:03:20.156 --> 00:03:27.207
+Your turn! Explain one reason why the network manager should back up data regularly. Two marks.
+
+00:03:27.807 --> 00:03:32.054
+Say your answer. When you are ready, choose Continue to Answer.
+
+00:03:37.454 --> 00:03:49.774
+Answer. It helps prevent loss of data... because data can be deleted accidentally. Two marks! The first mark names the gain. The second gives the cause.
+
+00:03:50.374 --> 00:03:59.789
+Remember. Fit the measure to the risk. A firewall blocks unauthorised traffic. A backup means data can be restored.

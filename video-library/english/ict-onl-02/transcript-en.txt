@@ -1,11 +1,23 @@
-Idea. Your front door has a lock, so only people with a key can come in. Computers need locks too. Access control means controlling who can get into a device, an account or a file. There are several methods: passwords, PINs, biometrics, two step checks, CAPTCHA tests and file permissions. A strong password has at least eight characters. It mixes upper and lower case letters, numbers and symbols. It is not a common word or a personal detail. A single dictionary word, such as aeroplane, is weak. A PIN works by comparison. The system stores the PIN. The number you enter is compared with it. Access is allowed only if they match. Biometrics use a unique body feature, such as a fingerprint or face. Compare biometrics with passwords. A password needs no extra hardware, and can be changed if it is stolen. A biometric is hard to copy or steal, but it needs a scanner and it cannot be changed. Questions of this type ask how a method protects data, or which is better.
-
-Method. Step one, name the access method. Step two, say what the user gives: something known, something held, or something physical. Step three, explain the check. For permissions, name the right, such as read only, and say what others can and cannot do. For compare questions, give an advantage with a reason. Here is the trap. Never say biometrics cannot be hacked. They are harder to copy, but not impossible. Choose careful words.
-
-Worked example. Here is a real exam question from June twenty twenty five. Viren is choosing a new laptop. He ensures data is secure. We must explain one reason why biometrics are more secure than passwords. Two marks. The command word is explain, so I need a reason and a cause. One linked sentence will do. Step two, the advantage. Biometrics are harder to copy or steal than a typed password. Step three, the cause. Biometrics use a unique physical feature of the user, such as a fingerprint or a face. That is why they are hard to copy. A tempting wrong route is to write that biometrics are better. It is the question's own word, with no reason. Reject it. Here is the exam ready answer. Biometrics are harder to copy or steal than a password, because they use a unique physical feature of the user, such as a fingerprint or face. This explanation is by olevels dot com, not an official mark scheme.
-
-Common mistake. A common mistake is to write only that a strong password is long. You must give detail. At least eight characters, a mix of upper and lower case letters, numbers and symbols, and not a common word. Each separate feature earns a mark.
-
-Your turn. Now you try. This is from June twenty twenty five, the regional paper. Vasu ensures data is secure. Explain one advantage of using passwords rather than biometrics. Two marks. Write your answer, then choose Continue to Answer.
-
-Answer. The advantage: passwords need no extra hardware. The cause: they are typed on the keyboard, but biometrics need a scanner. Another correct pair is that a password can be changed if it is stolen, but a fingerprint cannot be changed. A common wrong answer is that passwords are more secure. That is the opposite of the usual view, and it has no cause, so the mark is lost. Choose cost, hardware or being able to change it. So remember the method. Name the method. Say what the user gives and how the check works. Then give the reason with because.
+Think about your front door. It has a lock, so only people with a key can come in. A computer needs a lock too! In the exam, you write: Password.
+A strong password is not easy to guess. In the exam, you write: minimum eight characters. And a mixture of letters and numbers.
+Your pet's name is easy to guess. In the exam, you write: not a recognisable word or name.
+A phone also has a PIN. The phone keeps your secret number. When you type a number, it checks yours against the secret one. In the exam, you write: PIN is stored.
+Then the phone compares. In the exam, you write: user input is compared. If it is a match, data is accessible. If not... no data access.
+What if you use your own body? Your finger and your face are only yours. In the exam, you write: fingerprint recognition... and facial recognition.
+Banks also send a code to your phone. Only you hold that phone. In the exam, you write: a second form of authentication. Authentication means proving who you are.
+In class, the teacher lets you read the notice board, but not change it. In the exam, you write: read-only access. Users cannot alter, edit or delete the data.
+But if everyone can write, someone can spoil it. In the exam, you write: accidental, malicious or unauthorised changes.
+Copy these into your notes. Strong password: minimum eight characters, a mixture of letters and numbers, not a recognisable word.
+PIN: the input is compared... and access only on a match.
+Now, the method. Step one. Name the method, like password, PIN, or fingerprint recognition.
+Step two. Say how the check works. The input is compared, and access is allowed only on a match.
+Step three. Give the reason, with the word because. Say what it stops.
+Exam trap! Memorable is not a feature of a strong password. An easy to remember password is easy to guess.
+And a CAPTCHA test is for humans. In the exam, you write: human readable, not machine readable.
+Now, a real exam question, from June twenty twenty-two, Paper one. Give two features of a strong password. Two marks.
+Two features means two marks. I think of length... and of the mix of characters.
+That is the mark scheme.
+Your turn! A real question, from June twenty twenty-five, the regional Paper one R. Explain one advantage of using passwords rather than biometrics. Two marks.
+Say your answer. When you are ready, choose Continue to Answer.
+Answer. Passwords are easier to manage, because passwords can be updated or changed. Biometrics are fixed. They cannot be changed.
+Remember. Name the method, then say how the check works. Always give the reason with because.
