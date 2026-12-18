@@ -5,11 +5,11 @@
   window.olvICTVideosLoaded = true;
   const base = '/igcseict/video-library/';
   const style = document.createElement('link');
-  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=9f79aa38ec'; document.head.append(style);
+  style.rel = 'stylesheet'; style.href = base + 'student-videos.css?v=788444ac7b'; document.head.append(style);
   const chapterPlayerReady = new Promise(resolve => {
     if (window.olvCreateChapterPlayer) { resolve(window.olvCreateChapterPlayer); return; }
     const script = document.createElement('script');
-    script.src = base + 'chapter-player.js?v=9f79aa38ec';
+    script.src = base + 'chapter-player.js?v=788444ac7b';
     script.onload = () => resolve(window.olvCreateChapterPlayer);
     script.onerror = () => resolve(null);
     document.head.append(script);
@@ -19,11 +19,17 @@
   function loadGuidedPlayer() {
     guidedAssets ||= chapterPlayerReady.then(() => new Promise(resolve => {
       if (window.olvMountGuidedPlayer) { resolve(window.olvMountGuidedPlayer); return; }
-      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=9f79aa38ec'; document.head.append(css);
-      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=9f79aa38ec';
+      const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = base + 'guided-player.css?v=788444ac7b'; document.head.append(css);
+      const script = document.createElement('script'); script.src = base + 'guided-player.js?v=788444ac7b';
       script.onload = () => resolve(window.olvMountGuidedPlayer); script.onerror = () => resolve(null); document.head.append(script);
     }));
     return guidedAssets;
+  }
+  let quizAssets;
+  function loadQuiz() {
+    const add = src => new Promise(resolve => { const el = document.createElement('script'); el.src = base + src; el.onload = el.onerror = () => resolve(); document.head.append(el); });
+    quizAssets ||= (window.TeachMeEngine ? Promise.resolve() : add('quiz-engine.js?v=788444ac7b')).then(() => window.olvVideoQuiz ? null : add('video-questions.js?v=788444ac7b'));
+    return quizAssets;
   }
   let catalogue, serial = 0;
   const clock = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
@@ -103,9 +109,12 @@
       let chapterPlayer, guidedPlayer, guidedMount, selection = 0;
       const ensureGuided = () => {
         if (!lesson.guidedSteps) return Promise.resolve(null);
-        guidedMount ||= loadGuidedPlayer().then(mount => {
+        guidedMount ||= loadGuidedPlayer().then(async mount => {
           if (!mount || !dialog.isConnected) return null;
-          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus});
+          // Teach Me questions (the reference course rules): the video stops at each one until it is answered right.
+          const quiz = await loadQuiz().then(() => window.olvLoadVideoQuiz ? window.olvLoadVideoQuiz(lesson.id, dialog.dataset.videoLanguage || 'en', lesson.guidedSteps) : null).catch(() => null);
+          if (!dialog.isConnected) return null;
+          guidedPlayer = mount(video, lesson.guidedSteps, {status:seekStatus, quiz});
           return guidedPlayer;
         });
         return guidedMount;

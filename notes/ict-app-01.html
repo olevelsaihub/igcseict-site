@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reviewing your work · ICT notes · olevels.com</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--logo:url(/igcseict/teach-me/assets/brand/olevels-logo.png)}
+:root{--coral:#E4464F;--coral-ink:#C8323D;--navy:#3B465A;--ink:#1F2533;--muted:#5A6478;--blue:#2E86C1;--blue-50:#E3F3FC;
+ --green:#1F8F5F;--green-50:#E4F6EC;--red:#C8323D;--hand:'Kalam','Comic Sans MS',cursive;--script:'Caveat','Kalam',cursive;--ui:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#F3F0E8;color:var(--ink)}
+.wrap{max-width:960px;margin:0 auto;padding:18px 12px 40px}
+.paper{position:relative;font-family:var(--hand);font-size:21px;line-height:1.45;background-color:#FFFDF6;border:1px solid #ECE6D6;border-radius:14px;padding:6px 18px 28px;
+ background-image:linear-gradient(90deg,transparent 46px,#F6C7CB 46px,#F6C7CB 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px);
+ box-shadow:0 18px 40px -28px rgba(31,37,51,.45)}
+@media (min-width:700px){.paper{padding-left:70px;padding-right:30px}}
+@media (max-width:699px){.paper{background-image:repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px)}}
+.paper p{margin:.3rem 0}
+.mark{position:absolute;left:50%;transform:translateX(-50%);width:86%;max-width:760px;aspect-ratio:640/250;opacity:.25;pointer-events:none;z-index:0;background:var(--logo) center/contain no-repeat}
+.sec>*:not(.mark){position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 0;flex-wrap:wrap}
+.top img{height:32px}
+.crumb{font-family:var(--ui);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.crumb b{color:var(--coral-ink)}
+.titlerow{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+h1{font-family:var(--script);font-weight:700;font-size:clamp(44px,8vw,64px);line-height:1;margin:14px 0 0;color:var(--navy)}
+.scrib{position:relative;display:inline-block}.scrib svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
+.fcbtn{font-family:var(--ui);font-weight:700;font-size:15px;border-radius:9999px;padding:10px 20px;background:var(--coral);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+ box-shadow:0 6px 14px -8px rgba(200,50,61,.8)}
+.fcbtn:hover{background:var(--coral-ink)}
+.fcbtn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.endrow{margin-top:26px;display:flex;justify-content:center}
+.sec{margin-top:30px;position:relative}
+h2{font-family:var(--script);font-weight:700;font-size:clamp(32px,5.5vw,40px);line-height:1.05;margin:0 0 6px;color:var(--navy);display:flex;align-items:center;gap:12px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--coral);color:var(--coral-ink);display:grid;place-items:center;font-family:var(--hand);font-weight:700;font-size:20px;transform:rotate(-6deg)}
+.kw{list-style:none;margin:0;padding:0}
+.kw li{padding:2px 0}.kw li b.w{color:var(--c)}
+.rule{margin-top:8px;border-left:6px solid var(--green);background:var(--green-50);border-radius:6px;padding:6px 12px}
+.sticky{position:relative;margin:14px 0 8px;background:#FFF27A;padding:18px 20px 14px;border-radius:2px;max-width:680px;box-shadow:0 10px 18px -10px rgba(31,37,51,.35);transform:rotate(-.6deg)}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(2deg);background:rgba(228,70,79,.35)}
+.sticky p{margin:0;font-size:23px;line-height:1.4}
+.hl{background:linear-gradient(transparent 55%,rgba(228,70,79,.35) 55%);font-weight:700}
+.fig{margin:10px 0 0}
+.fig svg{width:100%;height:auto;display:block}
+.fig.wide svg{max-width:620px;margin:0 auto}
+.fig.wide{overflow-x:auto}@media (max-width:620px){.fig.wide svg{min-width:560px}}
+.formula{display:grid;grid-template-columns:1fr 200px;gap:16px;align-items:center}
+@media (max-width:620px){.formula{grid-template-columns:1fr}.formula .fig{max-width:200px}}
+.fbig{font-size:26px;font-weight:700;color:var(--navy);border:3px solid var(--navy);border-radius:12px 16px 12px 18px;background:#fff;padding:8px 16px;display:inline-block}
+.fbig small{display:block;font-size:19px;font-weight:400;color:var(--muted)}
+.flist{list-style:none;margin:8px 0 0;padding:0}.flist li{padding:2px 0}
+.flist li::before{content:"\2192  ";color:var(--coral-ink);font-weight:700}
+.chainrule{font-weight:700;color:var(--coral-ink)}
+.chain{margin-top:12px}
+.chain h3{font-family:var(--script);font-size:30px;margin:0;color:var(--navy);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chain h3 .tag{font-family:var(--ui);font-size:13px;font-weight:700;background:var(--coral);color:#fff;border-radius:8px;padding:3px 9px}
+.chain h3 small{font-family:var(--hand);font-size:17px;color:var(--muted);font-weight:400}
+.chain ol{list-style:none;margin:2px 0 0;padding:0;counter-reset:c}
+.chain li{counter-increment:c;display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:start;padding:2px 0}
+.chain li::before{content:counter(c);width:28px;height:28px;margin-top:3px;border-radius:50%;background:var(--blue-50);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px}
+.chain li.star span{background:#FFF8C5;border-radius:6px;padding:0 4px}
+.chain li.star span::after{content:" \2605";color:var(--coral-ink)}
+.worked{margin:6px 0 0 42px;border:2px dashed #B9C3D3;border-radius:10px;padding:6px 12px;background:#fff}
+.worked b.e{font-family:var(--ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+.compare{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two>div{background:#fff;border:2px solid #E2E5EA;border-radius:12px;padding:8px 14px}
+.two h4{margin:0;font-family:var(--script);font-size:28px}
+.graph{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:center}
+@media (max-width:700px){.graph{grid-template-columns:1fr}}
+.gkey{list-style:none;margin:0;padding:0}
+.gkey li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:3px 0}
+.gkey b.l{width:28px;height:28px;border-radius:50%;background:#FFF27A;border:2px solid var(--ink);display:grid;place-items:center;font-size:15px}
+.traps{list-style:none;margin:0;padding:0}
+.traps li{padding:3px 0}
+.traps .x{color:var(--red);font-weight:700}.traps s{color:var(--red);text-decoration-color:rgba(200,50,61,.6);text-decoration-thickness:2px}
+.traps .ok{color:var(--green);font-weight:700}
+.foot{margin-top:26px;text-align:center;font-family:var(--ui);font-size:12px;color:var(--muted)}
+/* flashcards page */
+.fc{margin-top:22px;display:grid;justify-items:center;gap:14px}
+.fc-count{font-family:var(--ui);font-size:14px;color:var(--muted);font-weight:600}
+.card{width:min(100%,600px);min-height:260px;perspective:1200px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.card .in{position:relative;width:100%;min-height:260px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px 28px 40px;display:grid;place-items:center;text-align:center;font-size:27px;line-height:1.35;
+ box-shadow:0 12px 24px -16px rgba(31,37,51,.5)}
+.card .front{background:#fff;border:3px solid var(--navy);color:var(--navy);font-weight:700}
+.card .back{background:#FFF27A;border:3px solid var(--ink);transform:rotateY(180deg)}
+.card .face small{position:absolute;bottom:12px;left:0;right:0;font-family:var(--ui);font-size:12px;color:var(--muted);font-weight:600}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:var(--ui);font-weight:600;font-size:15px;border-radius:9999px;padding:10px 20px;cursor:pointer;background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.again{border-color:var(--red);color:var(--red)}.btn.got{border-color:var(--green);color:#fff;background:var(--green)}
+.fc-done{font-size:26px;text-align:center;color:var(--green);font-weight:700}
+@media print{
+ @page{size:A4;margin:12mm}
+ .paper{zoom:.7;border:0;box-shadow:none;padding-bottom:0}
+ .fcbtn,.endrow{display:none!important}
+ .foot{margin-top:8px}.sec{margin-top:22px}
+ body{background:#fff}.wrap{padding:0;max-width:none}
+ h2,.chain h3,.chainrule{break-after:avoid}.chain,.fig,.graph,.sticky,.formula,.two{break-inside:avoid}
+ .sticky{transform:none}
+}
+</style>
+<style id="olv-student-visibility">[data-olv-placeholder],[data-olv-access="teacher"],.ms,#msimg,#mspdf{display:none!important}</style>
+<script id="olv-student-guard">
+(function(){
+ const file=/(?:^|[\/\s_.-])(?:mark[\s_-]*schemes?|answers?|solutions?|ms)(?:[/\s_.-]|$)|(?:^|\/)story(?:book|figs|text|[-.])/i;
+ const student=/(?:^|\/)workbooks\/types\/[a-z0-9-]+-ms\.pdf$/i;
+ const label=/mark\s*schemes?|marking\s*schemes?|answer\s*(?:key|sheet)s?|^(?:[✅📄\s]*)(?:answers?|solutions?|marks)(?:\s*(?:PDF|\(teacher.*\)))?$|(?:show|reveal|view)\b.{0,25}\b(?:answer|solution)s?/i;
+ function forbidden(el){
+  if(el.hasAttribute('data-olv-placeholder'))return false;
+  if(el.getAttribute('data-olv-access')==='teacher')return true;
+  if(el.tagName==='BUTTON'&&(el.hasAttribute('data-show-response')||el.hasAttribute('data-download-paper')))return false;
+  if(el.tagName==='A'){try{if(student.test(decodeURIComponent(new URL(el.getAttribute('href')||'',document.baseURI).pathname)))return false;}catch(_){}}
+  if(el.tagName==='DETAILS'){if(el.hasAttribute('data-student-response'))return false;const s=el.querySelector('summary');return s&&label.test(s.textContent);}
+  if((el.tagName==='A'||el.tagName==='BUTTON')&&label.test(el.textContent.trim()))return true;
+  return ['href','src','data-src','data'].some(k=>{let v=el.getAttribute(k);if(!v)return false;try{const q=decodeURIComponent(new URL(v,document.baseURI).pathname);return file.test(q)&&!student.test(q);}catch(_){return true;}});
+ }
+ function clean(root){
+  const els=[];if(root.nodeType===1)els.push(root);
+  if(root.querySelectorAll)els.push(...root.querySelectorAll('a,button,details,img,source,iframe,object,embed,[data-olv-access]'));
+  els.forEach(el=>{if(!forbidden(el))return;el.hidden=true;el.setAttribute('data-olv-placeholder','');el.style.setProperty('display','none','important');
+   ['href','src','data-src','data','srcset','onclick'].forEach(k=>el.removeAttribute(k));el.replaceChildren();});
+ }
+ new MutationObserver(rows=>rows.forEach(r=>{if(r.type==='attributes')clean(r.target);else r.addedNodes.forEach(clean);})).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href','src','data-src','data-olv-access']});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>clean(document));else clean(document);
+})();
+</script>
+</head><body><div class="wrap"><main class="paper"><div class="top"><div class="crumb"><b>Type 1</b> · Applying ICT · Block 20 · asked 12 times</div><img src="/igcseict/teach-me/assets/brand/olevels-logo.png" alt="olevels.com School"></div><div class="titlerow"><h1><span class="scrib">Reviewing your work<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M3 9 C 60 2, 120 13, 180 6 S 260 4, 297 8" stroke="#E4464F" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span></h1><a class="fcbtn" href="ict-app-01-flashcards.html">&#127183; Do flashcards of this</a></div><section class="sec" id="s1"><div class="mark" aria-hidden="true" style="top:20px"></div><h2><span class="num">1</span>Key words</h2><ul class="kw"><li style="--c:#C8323D"><b class="w">weakness</b> = (= a fault) a <b>specific fault</b> in the product, such as clashing colours.</li><li style="--c:#1F8F5F"><b class="w">improvement</b> = a <b>change</b> that fixes the fault.</li><li style="--c:#2E86C1"><b class="w">justify</b> = (= give a reason) say <b>how</b> the change helps the reader.</li><li style="--c:#7C3AED"><b class="w">house style</b> = the same <b>fonts, colours and layout</b> on every page.</li><li style="--c:#D97706"><b class="w">proofreading</b> = reading your work to find errors a spell checker misses.</li><li style="--c:#3B465A"><b class="w">Save As</b> = saves under a <b>new filename</b> and keeps the original.</li><li style="--c:#C8323D"><b class="w">EVIDENCE</b> = the document where answers go. <b>Resave</b> it.</li></ul><p class="rule">Give one <b>specific</b> point. Then add <b>because</b> and say how it helps.</p></section><section class="sec" id="s2"><div class="mark" aria-hidden="true" style="top:200px"></div><h2><span class="num">2</span>The idea</h2><div class="sticky"><p>Name the exact fault, change or reason.</p><p>Then say how it helps the reader or the file.</p><p><span class="hl">&ldquo;Make it better&rdquo; earns no mark.</span></p></div></section><section class="sec" id="s3"><div class="mark" aria-hidden="true" style="top:120px"></div><h2><span class="num">3</span>Exam answers</h2><p class="chainrule">One specific point, then <b>because</b> and the result. Type it in EVIDENCE. Resave.</p><div class="chain"><h3><span class="tag">A</span>Weakness, improvement, or how your change helped<small>(1 or 2 marks: change + how it helps)</small></h3><ol><li class="star"><span>A <b>specific improvement</b>: colours, fonts, size, image, a link, headings.</span></li><li class="star"><span>A <b>reason</b> it helps: <b>clearer</b>, <b>easier to read</b>, better balanced.</span></li><li class="star"><span>A <b>real weakness</b>: pixelated (= blocky) image, text hard to read, poor contrast, big empty gap.</span></li><li class=""><span>A <b>second different</b> weakness, if two are asked.</span></li><li class=""><span>Compare with the design: say how yours is <b>similar or different</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">B</span>Why save under a different filename (Save As)?<small>(2 marks: reason + purpose)</small></h3><ol><li class="star"><span>The <b>original still exists</b> and is <b>not overwritten</b> (not replaced).</span></li><li class="star"><span>Purpose: <b>go back to the original</b>, edit again, or keep a version history.</span></li><li class=""><span>Save As lets you change the <b>name, location or format</b>.</span></li></ol><div class="worked"><b class="e">Example</b>&ldquo;Explain one reason why the filename should differ from the original image filename.&rdquo; (2)<br>The <b>original image still exists</b>. So I can <b>go back to it</b>. I can redo the edit, or edit it another way.</div></div><div class="chain"><h3><span class="tag">C</span>Why is proofreading still needed?<small>(1 or 2 marks: reason + why missed)</small></h3><ol><li class="star"><span>A reason: <b>names</b>, a <b>wrong word in context</b>, bad spelling, <b>other language</b>.</span></li><li class="star"><span>Why: the software accepts a word <b>spelt correctly but wrong</b>, such as their and there.</span></li><li class=""><span>Another reason: check the work is <b>accurate</b> (= correct) and <b>consistent</b> (= the same throughout).</span></li><li class=""><span>A name like PaperBase is flagged: <b>not in the dictionary</b>, or it expects a <b>space</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">D</span>Why save often, use folders and sensible names?<small>(1 or 2 marks: reason (+ explanation))</small></h3><ol><li class="star"><span>Saving often <b>avoids losing work</b>.</span></li><li class="star"><span>Folders keep <b>related work together</b> or in order.</span></li><li class="star"><span>So files are <b>easier to find later</b>, and others can understand.</span></li><li class=""><span>Sensible file names make the file <b>easy to find again</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">E</span>Why use a house style?<small>(1 mark)</small></h3><ol><li class="star"><span><b>Consistent layout</b>: every slide looks the same.</span></li><li class="star"><span>It shows the <b>brand</b> or <b>visual identity</b>.</span></li></ol></div><div class="chain"><h3><span class="tag">F</span>Other short written parts (recall)<small>(1 or 2 marks)</small></h3><ol><li class=""><span>Table: information is <b>more organised</b>, so <b>easier to read</b>.</span></li><li class=""><span>Mail merge: <b>saves time</b> or fewer errors. The letter is made <b>once</b>, sent to all.</span></li><li class=""><span>Letter conventions: <b>consistent layout</b> or more formal.</span></li><li class=""><span>Validation check: <b>range</b>, presence, type or length.</span></li><li class=""><span>Relationship: <b>fewer errors</b>, because data is <b>stored once and linked by keys</b>.</span></li></ol></div></section><section class="sec" id="s4"><h2><span class="num">4</span>Don't write</h2><ul class="traps"><li><span class="x">&#10007;</span> <s>&ldquo;It looks bad.&rdquo;</s> <span class="ok">&#10003;</span> Name the fault: the <b>image is pixelated</b> or the text is <b>hard to read</b>.</li><li><span class="x">&#10007;</span> <s>An improvement with <b>no reason</b>.</s> <span class="ok">&#10003;</span> Add <b>because</b> it is easier to read.</li><li><span class="x">&#10007;</span> <s>&ldquo;Spell checkers find every mistake.&rdquo;</s> <span class="ok">&#10003;</span> They miss <b>correctly spelt wrong words</b>.</li><li><span class="x">&#10007;</span> <s>&ldquo;The new name is easy to find.&rdquo; for Save As</s> <span class="ok">&#10003;</span> Say the <b>original file still exists</b>.</li><li><span class="x">&#10007;</span> <s>An improvement you did not make in your file.</s> <span class="ok">&#10003;</span> Write about the <b>change you made</b>.</li></ul></section><div class="endrow"><a class="fcbtn" href="ict-app-01-flashcards.html">&#127183; Do flashcards of this</a></div><p class="foot">&copy; 2026 olevels.com School</p></main></div></body></html>

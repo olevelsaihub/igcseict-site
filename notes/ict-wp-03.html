@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Business letters and mail merge · ICT notes · olevels.com</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--logo:url(/igcseict/teach-me/assets/brand/olevels-logo.png)}
+:root{--coral:#E4464F;--coral-ink:#C8323D;--navy:#3B465A;--ink:#1F2533;--muted:#5A6478;--blue:#2E86C1;--blue-50:#E3F3FC;
+ --green:#1F8F5F;--green-50:#E4F6EC;--red:#C8323D;--hand:'Kalam','Comic Sans MS',cursive;--script:'Caveat','Kalam',cursive;--ui:Poppins,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#F3F0E8;color:var(--ink)}
+.wrap{max-width:960px;margin:0 auto;padding:18px 12px 40px}
+.paper{position:relative;font-family:var(--hand);font-size:21px;line-height:1.45;background-color:#FFFDF6;border:1px solid #ECE6D6;border-radius:14px;padding:6px 18px 28px;
+ background-image:linear-gradient(90deg,transparent 46px,#F6C7CB 46px,#F6C7CB 48px,transparent 48px),repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px);
+ box-shadow:0 18px 40px -28px rgba(31,37,51,.45)}
+@media (min-width:700px){.paper{padding-left:70px;padding-right:30px}}
+@media (max-width:699px){.paper{background-image:repeating-linear-gradient(180deg,transparent 0 31px,#E7ECF5 31px 32px)}}
+.paper p{margin:.3rem 0}
+.mark{position:absolute;left:50%;transform:translateX(-50%);width:86%;max-width:760px;aspect-ratio:640/250;opacity:.25;pointer-events:none;z-index:0;background:var(--logo) center/contain no-repeat}
+.sec>*:not(.mark){position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 0;flex-wrap:wrap}
+.top img{height:32px}
+.crumb{font-family:var(--ui);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.crumb b{color:var(--coral-ink)}
+.titlerow{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+h1{font-family:var(--script);font-weight:700;font-size:clamp(44px,8vw,64px);line-height:1;margin:14px 0 0;color:var(--navy)}
+.scrib{position:relative;display:inline-block}.scrib svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
+.fcbtn{font-family:var(--ui);font-weight:700;font-size:15px;border-radius:9999px;padding:10px 20px;background:var(--coral);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+ box-shadow:0 6px 14px -8px rgba(200,50,61,.8)}
+.fcbtn:hover{background:var(--coral-ink)}
+.fcbtn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.endrow{margin-top:26px;display:flex;justify-content:center}
+.sec{margin-top:30px;position:relative}
+h2{font-family:var(--script);font-weight:700;font-size:clamp(32px,5.5vw,40px);line-height:1.05;margin:0 0 6px;color:var(--navy);display:flex;align-items:center;gap:12px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;border:3px solid var(--coral);color:var(--coral-ink);display:grid;place-items:center;font-family:var(--hand);font-weight:700;font-size:20px;transform:rotate(-6deg)}
+.kw{list-style:none;margin:0;padding:0}
+.kw li{padding:2px 0}.kw li b.w{color:var(--c)}
+.rule{margin-top:8px;border-left:6px solid var(--green);background:var(--green-50);border-radius:6px;padding:6px 12px}
+.sticky{position:relative;margin:14px 0 8px;background:#FFF27A;padding:18px 20px 14px;border-radius:2px;max-width:680px;box-shadow:0 10px 18px -10px rgba(31,37,51,.35);transform:rotate(-.6deg)}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;transform:translateX(-50%) rotate(2deg);background:rgba(228,70,79,.35)}
+.sticky p{margin:0;font-size:23px;line-height:1.4}
+.hl{background:linear-gradient(transparent 55%,rgba(228,70,79,.35) 55%);font-weight:700}
+.fig{margin:10px 0 0}
+.fig svg{width:100%;height:auto;display:block}
+.fig.wide svg{max-width:620px;margin:0 auto}
+.fig.wide{overflow-x:auto}@media (max-width:620px){.fig.wide svg{min-width:560px}}
+.formula{display:grid;grid-template-columns:1fr 200px;gap:16px;align-items:center}
+@media (max-width:620px){.formula{grid-template-columns:1fr}.formula .fig{max-width:200px}}
+.fbig{font-size:26px;font-weight:700;color:var(--navy);border:3px solid var(--navy);border-radius:12px 16px 12px 18px;background:#fff;padding:8px 16px;display:inline-block}
+.fbig small{display:block;font-size:19px;font-weight:400;color:var(--muted)}
+.flist{list-style:none;margin:8px 0 0;padding:0}.flist li{padding:2px 0}
+.flist li::before{content:"\2192  ";color:var(--coral-ink);font-weight:700}
+.chainrule{font-weight:700;color:var(--coral-ink)}
+.chain{margin-top:12px}
+.chain h3{font-family:var(--script);font-size:30px;margin:0;color:var(--navy);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.chain h3 .tag{font-family:var(--ui);font-size:13px;font-weight:700;background:var(--coral);color:#fff;border-radius:8px;padding:3px 9px}
+.chain h3 small{font-family:var(--hand);font-size:17px;color:var(--muted);font-weight:400}
+.chain ol{list-style:none;margin:2px 0 0;padding:0;counter-reset:c}
+.chain li{counter-increment:c;display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:start;padding:2px 0}
+.chain li::before{content:counter(c);width:28px;height:28px;margin-top:3px;border-radius:50%;background:var(--blue-50);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:700;font-size:15px}
+.chain li.star span{background:#FFF8C5;border-radius:6px;padding:0 4px}
+.chain li.star span::after{content:" \2605";color:var(--coral-ink)}
+.worked{margin:6px 0 0 42px;border:2px dashed #B9C3D3;border-radius:10px;padding:6px 12px;background:#fff}
+.worked b.e{font-family:var(--ui);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block}
+.compare{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two>div{background:#fff;border:2px solid #E2E5EA;border-radius:12px;padding:8px 14px}
+.two h4{margin:0;font-family:var(--script);font-size:28px}
+.graph{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:center}
+@media (max-width:700px){.graph{grid-template-columns:1fr}}
+.gkey{list-style:none;margin:0;padding:0}
+.gkey li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:3px 0}
+.gkey b.l{width:28px;height:28px;border-radius:50%;background:#FFF27A;border:2px solid var(--ink);display:grid;place-items:center;font-size:15px}
+.traps{list-style:none;margin:0;padding:0}
+.traps li{padding:3px 0}
+.traps .x{color:var(--red);font-weight:700}.traps s{color:var(--red);text-decoration-color:rgba(200,50,61,.6);text-decoration-thickness:2px}
+.traps .ok{color:var(--green);font-weight:700}
+.foot{margin-top:26px;text-align:center;font-family:var(--ui);font-size:12px;color:var(--muted)}
+/* flashcards page */
+.fc{margin-top:22px;display:grid;justify-items:center;gap:14px}
+.fc-count{font-family:var(--ui);font-size:14px;color:var(--muted);font-weight:600}
+.card{width:min(100%,600px);min-height:260px;perspective:1200px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.card .in{position:relative;width:100%;min-height:260px;transition:transform .5s;transform-style:preserve-3d}
+.card.flip .in{transform:rotateY(180deg)}
+.card .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:24px 28px 40px;display:grid;place-items:center;text-align:center;font-size:27px;line-height:1.35;
+ box-shadow:0 12px 24px -16px rgba(31,37,51,.5)}
+.card .front{background:#fff;border:3px solid var(--navy);color:var(--navy);font-weight:700}
+.card .back{background:#FFF27A;border:3px solid var(--ink);transform:rotateY(180deg)}
+.card .face small{position:absolute;bottom:12px;left:0;right:0;font-family:var(--ui);font-size:12px;color:var(--muted);font-weight:600}
+.fc-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{font-family:var(--ui);font-weight:600;font-size:15px;border-radius:9999px;padding:10px 20px;cursor:pointer;background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.again{border-color:var(--red);color:var(--red)}.btn.got{border-color:var(--green);color:#fff;background:var(--green)}
+.fc-done{font-size:26px;text-align:center;color:var(--green);font-weight:700}
+@media print{
+ @page{size:A4;margin:12mm}
+ .paper{zoom:.7;border:0;box-shadow:none;padding-bottom:0}
+ .fcbtn,.endrow{display:none!important}
+ .foot{margin-top:8px}.sec{margin-top:22px}
+ body{background:#fff}.wrap{padding:0;max-width:none}
+ h2,.chain h3,.chainrule{break-after:avoid}.chain,.fig,.graph,.sticky,.formula,.two{break-inside:avoid}
+ .sticky{transform:none}
+}
+</style>
+<style id="olv-student-visibility">[data-olv-placeholder],[data-olv-access="teacher"],.ms,#msimg,#mspdf{display:none!important}</style>
+<script id="olv-student-guard">
+(function(){
+ const file=/(?:^|[\/\s_.-])(?:mark[\s_-]*schemes?|answers?|solutions?|ms)(?:[/\s_.-]|$)|(?:^|\/)story(?:book|figs|text|[-.])/i;
+ const student=/(?:^|\/)workbooks\/types\/[a-z0-9-]+-ms\.pdf$/i;
+ const label=/mark\s*schemes?|marking\s*schemes?|answer\s*(?:key|sheet)s?|^(?:[✅📄\s]*)(?:answers?|solutions?|marks)(?:\s*(?:PDF|\(teacher.*\)))?$|(?:show|reveal|view)\b.{0,25}\b(?:answer|solution)s?/i;
+ function forbidden(el){
+  if(el.hasAttribute('data-olv-placeholder'))return false;
+  if(el.getAttribute('data-olv-access')==='teacher')return true;
+  if(el.tagName==='BUTTON'&&(el.hasAttribute('data-show-response')||el.hasAttribute('data-download-paper')))return false;
+  if(el.tagName==='A'){try{if(student.test(decodeURIComponent(new URL(el.getAttribute('href')||'',document.baseURI).pathname)))return false;}catch(_){}}
+  if(el.tagName==='DETAILS'){if(el.hasAttribute('data-student-response'))return false;const s=el.querySelector('summary');return s&&label.test(s.textContent);}
+  if((el.tagName==='A'||el.tagName==='BUTTON')&&label.test(el.textContent.trim()))return true;
+  return ['href','src','data-src','data'].some(k=>{let v=el.getAttribute(k);if(!v)return false;try{const q=decodeURIComponent(new URL(v,document.baseURI).pathname);return file.test(q)&&!student.test(q);}catch(_){return true;}});
+ }
+ function clean(root){
+  const els=[];if(root.nodeType===1)els.push(root);
+  if(root.querySelectorAll)els.push(...root.querySelectorAll('a,button,details,img,source,iframe,object,embed,[data-olv-access]'));
+  els.forEach(el=>{if(!forbidden(el))return;el.hidden=true;el.setAttribute('data-olv-placeholder','');el.style.setProperty('display','none','important');
+   ['href','src','data-src','data','srcset','onclick'].forEach(k=>el.removeAttribute(k));el.replaceChildren();});
+ }
+ new MutationObserver(rows=>rows.forEach(r=>{if(r.type==='attributes')clean(r.target);else r.addedNodes.forEach(clean);})).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['href','src','data-src','data-olv-access']});
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>clean(document));else clean(document);
+})();
+</script>
+</head><body><div class="wrap"><main class="paper"><div class="top"><div class="crumb"><b>Type 1</b> · Word processing · Block 20 · asked 3 times</div><img src="/igcseict/teach-me/assets/brand/olevels-logo.png" alt="olevels.com School"></div><div class="titlerow"><h1><span class="scrib">Business letters and mail merge<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M3 9 C 60 2, 120 13, 180 6 S 260 4, 297 8" stroke="#E4464F" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span></h1><a class="fcbtn" href="ict-wp-03-flashcards.html">&#127183; Do flashcards of this</a></div><section class="sec" id="s1"><div class="mark" aria-hidden="true" style="top:20px"></div><h2><span class="num">1</span>Key words</h2><ul class="kw"><li style="--c:#3B465A"><b class="w">conventions</b> = (= standard rules) the standard places for logo, date, subject, greeting and close.</li><li style="--c:#2E86C1"><b class="w">salutation</b> = the greeting, such as Dear Mr Khan.</li><li style="--c:#D97706"><b class="w">complimentary close</b> = (= the ending) Yours sincerely (name known) or Yours faithfully (Sir or Madam).</li><li style="--c:#7C3AED"><b class="w">mail merge</b> = joins a letter to a data source. One letter for <b>each record</b>.</li><li style="--c:#1F8F5F"><b class="w">merge field</b> = a placeholder filled from the data source.</li><li style="--c:#3B465A"><b class="w">data source</b> = the table or sheet that holds the names and addresses.</li></ul><p class="rule">Never type names by hand. Insert a <b>merge field</b> for each bracket.</p></section><section class="sec" id="s2"><div class="mark" aria-hidden="true" style="top:200px"></div><h2><span class="num">2</span>The idea</h2><div class="sticky"><p>Add each <b>convention</b> in its usual place.</p><p>Insert a <b>merge field</b> for every bracket. Then merge.</p><p><span class="hl">Check there are no brackets left.</span></p></div></section><section class="sec" id="s3"><div class="mark" aria-hidden="true" style="top:120px"></div><h2><span class="num">3</span>Exam answers</h2><p class="chainrule">Letters: one mark for each item. Written: benefit, then <b>so</b> why it helps.</p><div class="chain"><h3><span class="tag">A</span>Edit the letter before merging<small>(7 marks: one for each item)</small></h3><ol><li class="star"><span><b>Logo inserted in header</b> on the right.</span></li><li class="star"><span><b>Date inserted</b> in a suitable place.</span></li><li class="star"><span><b>Suitable subject</b> between Dear and the letter body.</span></li><li class=""><span><b>Bullets added</b> to the discount information.</span></li><li class="star"><span><b>Appropriate complimentary close</b> (e.g. Yours sincerely).</span></li><li class=""><span><b>Correct close</b>: Yours sincerely.</span></li><li class=""><span><b>Sender name</b> and <b>job role</b>: Brogan Saravanan, Manager.</span></li></ol><div class="worked"><b class="e">Example</b>&ldquo;Edit the letter.&rdquo; (7)<br>Logo <b>header, right</b>. Date <b>above greeting</b>. Subject <b>under greeting</b>. Bullets. <b>Yours sincerely</b>, Brogan Saravanan, <b>Manager</b>.</div></div><div class="chain"><h3><span class="tag">B</span>Add the merge fields<small>(3 marks: one for each group)</small></h3><ol><li class="star"><span><b>TITLE, LNAME, FNAME</b> placed correctly.</span></li><li class="star"><span><b>ADDR1, ADDR2, PCODE</b> placed correctly.</span></li><li class="star"><span><b>PARTYTYPE</b> placed correctly.</span></li><li class=""><span>Resave the letter <b>showing the fields</b>. Save a PDF.</span></li></ol></div><div class="chain"><h3><span class="tag">C</span>Merge and check<small>(3 marks)</small></h3><ol><li class="star"><span><b>All 3 merged letters</b> shown.</span></li><li class="star"><span><b>Placeholders and brackets removed</b>.</span></li><li class="star"><span><b>Spaces between merge fields</b> are correct.</span></li><li class=""><span>Save as the name asked and as a PDF.</span></li></ol></div><div class="chain"><h3><span class="tag">D</span>Short written questions<small>(1 or 2 marks: advantage, then reason)</small></h3><ol><li class="star"><span>Mail merge advantage: <b>saves time</b> or <b>fewer errors</b> or <b>consistent</b>.</span></li><li class="star"><span>Linked reason: <b>write the letter once</b>, <b>details come from the table</b>.</span></li><li class=""><span>Conventions: <b>consistent layout</b> or <b>more formal</b>.</span></li><li class=""><span>Accuracy facility: <b>spell check</b>, <b>grammar check</b> or <b>proofreading</b>.</span></li><li class=""><span><b>Data</b> is raw (= not yet processed) or unorganised facts. <b>Information</b> is processed data that has meaning.</span></li><li class=""><span>Sensible filename: <b>easier to find the file later</b>.</span></li><li class=""><span>Comment on design: a <b>suitable comparison</b>, <b>similar or different</b>.</span></li></ol></div></section><section class="sec" id="s4"><h2><span class="num">4</span>Don't write</h2><ul class="traps"><li><span class="x">&#10007;</span> <s>Typing each name and address by hand.</s> <span class="ok">&#10003;</span> Insert a <b>merge field</b> for each one.</li><li><span class="x">&#10007;</span> <s>The bracket left next to the merge field.</s> <span class="ok">&#10003;</span> Delete the <b>bracket text</b>. Check the merged letters.</li><li><span class="x">&#10007;</span> <s>The logo on the wrong side of the header.</s> <span class="ok">&#10003;</span> Put it on the side the task <b>states</b>.</li><li><span class="x">&#10007;</span> <s>&ldquo;Mail merge saves paper.&rdquo;</s> <span class="ok">&#10003;</span> <b>Saves time</b> or <b>fewer errors</b>, with the reason.</li><li><span class="x">&#10007;</span> <s>&ldquo;Mail merge is quick.&rdquo; with no reason</s> <span class="ok">&#10003;</span> Add why: <b>written once</b>, details come from the table.</li><li><span class="x">&#10007;</span> <s>Merging every record when a selection is asked.</s> <span class="ok">&#10003;</span> Filter the <b>recipients</b> first.</li></ul></section><div class="endrow"><a class="fcbtn" href="ict-wp-03-flashcards.html">&#127183; Do flashcards of this</a></div><p class="foot">&copy; 2026 olevels.com School</p></main></div></body></html>

@@ -1,5 +1,5 @@
-import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=9f79aa38ec';
-import { checkWrittenAnswer } from './written-response-core.mjs?v=9f79aa38ec';
+import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=788444ac7b';
+import { checkWrittenAnswer } from './written-response-core.mjs?v=788444ac7b';
 
 const storageKey = 'igcseict-practice-results-v1';
 const markingApi = '/igcseict/';
